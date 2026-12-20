@@ -1,0 +1,6 @@
+# PyTorch는 CUDA 버전에 맞게 https://pytorch.org 안내대로 먼저 설치 (개발 환경: torch 2.11.0+cu128)
+transformers>=5.27
+sentence-transformers>=6.3
+gradio>=6.34
+pillow>=13.0
+numpy>=2.5

@@ -1,0 +1,735 @@
+{
+ "n01": {
+  "query": "김 붙은 삼각 주먹밥",
+  "by_cond": {
+   "N. 파일명만": [
+    "foozle/Fire_Ball/001.png",
+    "prehistoric-platformer/fx/effects/1.png",
+    "prehistoric-platformer/fx/effects/2.png",
+    "prehistoric-platformer/fx/effects/3.png",
+    "prehistoric-platformer/fx/effects/4.png"
+   ],
+   "D. 번역→so400m": [
+    "보류/western-fps-2d/background-elements/cactus-2.png",
+    "cs5475/explosions/explosion-toxic-48.png",
+    "cs5475/explosions/explosion-toxic-64.png",
+    "rpg-battle-system/item/65.png",
+    "보류/western-fps-2d/background-elements/bush.png"
+   ],
+   "I. 최종": [
+    "보류/western-fps-2d/background-elements/cactus-2.png",
+    "cs5475/explosions/explosion-toxic-48.png",
+    "cs5475/explosions/explosion-toxic-64.png",
+    "rpg-battle-system/item/65.png",
+    "보류/western-fps-2d/background-elements/bush.png"
+   ]
+  },
+  "numbers": {
+   "foozle/Fire_Ball/001.png": 1,
+   "prehistoric-platformer/fx/effects/1.png": 2,
+   "prehistoric-platformer/fx/effects/2.png": 3,
+   "prehistoric-platformer/fx/effects/3.png": 4,
+   "prehistoric-platformer/fx/effects/4.png": 5,
+   "보류/western-fps-2d/background-elements/cactus-2.png": 6,
+   "cs5475/explosions/explosion-toxic-48.png": 7,
+   "cs5475/explosions/explosion-toxic-64.png": 8,
+   "rpg-battle-system/item/65.png": 9,
+   "보류/western-fps-2d/background-elements/bush.png": 10
+  }
+ },
+ "n02": {
+  "query": "술집에 놓을 피아노",
+  "by_cond": {
+   "N. 파일명만": [
+    "prehistoric-platformer/hud/bar-end.png",
+    "prehistoric-platformer/hud/bar-middle.png",
+    "prehistoric-platformer/hud/bar-start.png",
+    "prehistoric-platformer/hud/health-bar-backgound.png",
+    "prehistoric-platformer/hud/health-bar-preview.png"
+   ],
+   "D. 번역→so400m": [
+    "보류/western-fps-2d/background-elements/piano.png",
+    "보류/western-fps-2d/background-elements/3D-wall/wall-texture-6.png",
+    "보류/backgrounds/layers/87.png",
+    "medieval-fantasy/items/wood-chest-open.png",
+    "medieval-fantasy/items/gold-chest-open.png"
+   ],
+   "I. 최종": [
+    "보류/western-fps-2d/background-elements/piano.png",
+    "prehistoric-platformer/hud/health-bar-top-1.png",
+    "prehistoric-platformer/hud/health-bar-top-2.png",
+    "보류/space-shooter/hud/health-bar.png",
+    "medieval-fantasy/items/wood-chest-open.png"
+   ]
+  },
+  "numbers": {
+   "prehistoric-platformer/hud/bar-end.png": 1,
+   "prehistoric-platformer/hud/bar-middle.png": 2,
+   "prehistoric-platformer/hud/bar-start.png": 3,
+   "prehistoric-platformer/hud/health-bar-backgound.png": 4,
+   "prehistoric-platformer/hud/health-bar-preview.png": 5,
+   "보류/western-fps-2d/background-elements/piano.png": 6,
+   "보류/western-fps-2d/background-elements/3D-wall/wall-texture-6.png": 7,
+   "보류/backgrounds/layers/87.png": 8,
+   "medieval-fantasy/items/wood-chest-open.png": 9,
+   "medieval-fantasy/items/gold-chest-open.png": 10,
+   "prehistoric-platformer/hud/health-bar-top-1.png": 11,
+   "prehistoric-platformer/hud/health-bar-top-2.png": 12,
+   "보류/space-shooter/hud/health-bar.png": 13
+  }
+ },
+ "n03": {
+  "query": "동물",
+  "by_cond": {
+   "N. 파일명만": [
+    "medieval-fantasy/animals/0-animals.png",
+    "medieval-fantasy/animals/1.png",
+    "medieval-fantasy/animals/2.png",
+    "medieval-fantasy/animals/3.png",
+    "medieval-fantasy/animals/4.png"
+   ],
+   "D. 번역→so400m": [
+    "rpg-battle-system/monster/boar.png",
+    "prehistoric-platformer/monsters/turtle-1.png",
+    "rpg-battle-system/monster/boar/sprite-sheet-239x178.png",
+    "prehistoric-platformer/monsters/turtle-2.png",
+    "보류/western-fps-2d/animals/3.png"
+   ],
+   "I. 최종": [
+    "보류/western-fps-2d/animals/3.png",
+    "medieval-fantasy/animals/6.png",
+    "보류/western-fps-2d/animals/5.png",
+    "medieval-fantasy/animals/0-animals.png",
+    "medieval-fantasy/animals/4.png"
+   ]
+  },
+  "numbers": {
+   "medieval-fantasy/animals/0-animals.png": 1,
+   "medieval-fantasy/animals/1.png": 2,
+   "medieval-fantasy/animals/2.png": 3,
+   "medieval-fantasy/animals/3.png": 4,
+   "medieval-fantasy/animals/4.png": 5,
+   "rpg-battle-system/monster/boar.png": 6,
+   "prehistoric-platformer/monsters/turtle-1.png": 7,
+   "rpg-battle-system/monster/boar/sprite-sheet-239x178.png": 8,
+   "prehistoric-platformer/monsters/turtle-2.png": 9,
+   "보류/western-fps-2d/animals/3.png": 10,
+   "medieval-fantasy/animals/6.png": 11,
+   "보류/western-fps-2d/animals/5.png": 12
+  }
+ },
+ "n04": {
+  "query": "땅을 뚫고 솟는 바위 가시",
+  "by_cond": {
+   "N. 파일명만": [
+    "foozle/Earth_Spike/004.png",
+    "foozle/Rocks/008.png",
+    "ninja-adventure/items/ice-spike.png",
+    "ninja-adventure/items/scroll-rock.png",
+    "prehistoric-platformer/background-elements/rock-1.png"
+   ],
+   "D. 번역→so400m": [
+    "foozle/Earth_Spike/004.png",
+    "보류/backgrounds/layers/65.png",
+    "보류/backgrounds/backgrounds/12.png",
+    "foozle/Rocks/008.png",
+    "보류/backgrounds/layers/100.png"
+   ],
+   "I. 최종": [
+    "foozle/Earth_Spike/004.png",
+    "foozle/Rocks/008.png",
+    "보류/western-fps-2d/background-elements/rock-2.png",
+    "보류/western-fps-2d/background-elements/rock-background.png",
+    "prehistoric-platformer/background-elements/rock-3.png"
+   ]
+  },
+  "numbers": {
+   "foozle/Earth_Spike/004.png": 1,
+   "foozle/Rocks/008.png": 2,
+   "ninja-adventure/items/ice-spike.png": 3,
+   "ninja-adventure/items/scroll-rock.png": 4,
+   "prehistoric-platformer/background-elements/rock-1.png": 5,
+   "보류/backgrounds/layers/65.png": 6,
+   "보류/backgrounds/backgrounds/12.png": 7,
+   "보류/backgrounds/layers/100.png": 8,
+   "보류/western-fps-2d/background-elements/rock-2.png": 9,
+   "보류/western-fps-2d/background-elements/rock-background.png": 10,
+   "prehistoric-platformer/background-elements/rock-3.png": 11
+  }
+ },
+ "n05": {
+  "query": "빨간 하트 아이콘",
+  "by_cond": {
+   "N. 파일명만": [
+    "medieval-fantasy/hud/empty-heart.png",
+    "ninja-adventure/hud/heart.png",
+    "ninja-adventure/items/heart.png"
+   ],
+   "D. 번역→so400m": [
+    "ninja-adventure/hud/heart.png",
+    "medieval-fantasy/hud/full-heart.png",
+    "보류/western-fps-2d/item/cards/icon-2.png",
+    "보류/western-fps-2d/item/cards/little-icon-2.png",
+    "ninja-adventure/items/heart.png"
+   ],
+   "I. 최종": [
+    "ninja-adventure/hud/heart.png",
+    "medieval-fantasy/hud/full-heart.png",
+    "ninja-adventure/items/heart.png",
+    "보류/western-fps-2d/item/cards/icon-2.png",
+    "보류/western-fps-2d/item/cards/little-icon-2.png"
+   ]
+  },
+  "numbers": {
+   "medieval-fantasy/hud/empty-heart.png": 1,
+   "ninja-adventure/hud/heart.png": 2,
+   "ninja-adventure/items/heart.png": 3,
+   "medieval-fantasy/hud/full-heart.png": 4,
+   "보류/western-fps-2d/item/cards/icon-2.png": 5,
+   "보류/western-fps-2d/item/cards/little-icon-2.png": 6
+  }
+ },
+ "n06": {
+  "query": "엄니 달린 멧돼지 몬스터",
+  "by_cond": {
+   "N. 파일명만": [
+    "medieval-fantasy/monsters/bat.png",
+    "medieval-fantasy/monsters/cyclop.png",
+    "medieval-fantasy/monsters/dragon.png",
+    "medieval-fantasy/monsters/goblin.png",
+    "medieval-fantasy/monsters/king skeleton.png"
+   ],
+   "D. 번역→so400m": [
+    "rpg-battle-system/monster/boar.png",
+    "rpg-battle-system/monster/boar/sprite-sheet-239x178.png",
+    "medieval-fantasy/animals/6.png",
+    "ninja-adventure/monsters/8.png",
+    "prehistoric-platformer/monsters/bat-1.png"
+   ],
+   "I. 최종": [
+    "rpg-battle-system/monster/boar.png",
+    "rpg-battle-system/monster/boar/sprite-sheet-239x178.png",
+    "ninja-adventure/monsters/8.png",
+    "prehistoric-platformer/monsters/bat-1.png",
+    "ninja-adventure/monsters/11.png"
+   ]
+  },
+  "numbers": {
+   "medieval-fantasy/monsters/bat.png": 1,
+   "medieval-fantasy/monsters/cyclop.png": 2,
+   "medieval-fantasy/monsters/dragon.png": 3,
+   "medieval-fantasy/monsters/goblin.png": 4,
+   "medieval-fantasy/monsters/king skeleton.png": 5,
+   "rpg-battle-system/monster/boar.png": 6,
+   "rpg-battle-system/monster/boar/sprite-sheet-239x178.png": 7,
+   "medieval-fantasy/animals/6.png": 8,
+   "ninja-adventure/monsters/8.png": 9,
+   "prehistoric-platformer/monsters/bat-1.png": 10,
+   "ninja-adventure/monsters/11.png": 11
+  }
+ },
+ "n07": {
+  "query": "무덤 앞 비석",
+  "by_cond": {
+   "N. 파일명만": [
+    "prehistoric-platformer/fx/effects/1.png",
+    "prehistoric-platformer/fx/effects/2.png",
+    "prehistoric-platformer/fx/effects/3.png",
+    "prehistoric-platformer/fx/effects/4.png",
+    "prehistoric-platformer/fx/effects/smoke.png"
+   ],
+   "D. 번역→so400m": [
+    "medieval-fantasy/background-elements/14.png",
+    "보류/western-fps-2d/background-elements/grave-2.png",
+    "보류/western-fps-2d/item/weapons/8-in-game.png",
+    "보류/western-fps-2d/background-elements/grave-1.png",
+    "보류/western-fps-2d/background-elements/grave-3.png"
+   ],
+   "I. 최종": [
+    "보류/western-fps-2d/background-elements/grave-2.png",
+    "medieval-fantasy/background-elements/14.png",
+    "보류/western-fps-2d/background-elements/grave-1.png",
+    "보류/western-fps-2d/background-elements/grave-3.png",
+    "보류/western-fps-2d/item/weapons/8-in-game.png"
+   ]
+  },
+  "numbers": {
+   "prehistoric-platformer/fx/effects/1.png": 1,
+   "prehistoric-platformer/fx/effects/2.png": 2,
+   "prehistoric-platformer/fx/effects/3.png": 3,
+   "prehistoric-platformer/fx/effects/4.png": 4,
+   "prehistoric-platformer/fx/effects/smoke.png": 5,
+   "medieval-fantasy/background-elements/14.png": 6,
+   "보류/western-fps-2d/background-elements/grave-2.png": 7,
+   "보류/western-fps-2d/item/weapons/8-in-game.png": 8,
+   "보류/western-fps-2d/background-elements/grave-1.png": 9,
+   "보류/western-fps-2d/background-elements/grave-3.png": 10
+  }
+ },
+ "n08": {
+  "query": "타격 순간 하얗게 튀는 불꽃",
+  "by_cond": {
+   "N. 파일명만": [
+    "cs5475/explosions/explosion-fire-32-a.png",
+    "cs5475/explosions/explosion-fire-32-b.png",
+    "cs5475/explosions/explosion-fire-48-a.png",
+    "cs5475/explosions/explosion-fire-48-b.png",
+    "cs5475/explosions/explosion-fire-64-a.png"
+   ],
+   "D. 번역→so400m": [
+    "cs5475/explosions/explosion-frost-32.png",
+    "보류/top-down-shooter/weapons/shoot/12.png",
+    "rpg-battle-system/fx/13.png",
+    "보류/top-down-shooter/effects/1.png",
+    "보류/space-shooter/items/gem-4.png"
+   ],
+   "I. 최종": [
+    "cs5475/explosions/explosion-frost-32.png",
+    "cs5475/explosions/explosion-fire-64-b.png",
+    "cs5475/explosions/explosion-gold-48.png",
+    "cs5475/explosions/explosion-fire-64-a.png",
+    "cs5475/explosions/explosion-fire-48-a.png"
+   ]
+  },
+  "numbers": {
+   "cs5475/explosions/explosion-fire-32-a.png": 1,
+   "cs5475/explosions/explosion-fire-32-b.png": 2,
+   "cs5475/explosions/explosion-fire-48-a.png": 3,
+   "cs5475/explosions/explosion-fire-48-b.png": 4,
+   "cs5475/explosions/explosion-fire-64-a.png": 5,
+   "cs5475/explosions/explosion-frost-32.png": 6,
+   "보류/top-down-shooter/weapons/shoot/12.png": 7,
+   "rpg-battle-system/fx/13.png": 8,
+   "보류/top-down-shooter/effects/1.png": 9,
+   "보류/space-shooter/items/gem-4.png": 10,
+   "cs5475/explosions/explosion-fire-64-b.png": 11,
+   "cs5475/explosions/explosion-gold-48.png": 12
+  }
+ },
+ "n09": {
+  "query": "초록색 선인장",
+  "by_cond": {
+   "N. 파일명만": [
+    "보류/western-fps-2d/background-elements/cactus-1.png",
+    "보류/western-fps-2d/background-elements/cactus-2.png",
+    "보류/western-fps-2d/background-elements/cactus-3.png",
+    "보류/western-fps-2d/hud/icons/cactus.png"
+   ],
+   "D. 번역→so400m": [
+    "보류/western-fps-2d/background-elements/cactus-1.png",
+    "보류/western-fps-2d/background-elements/cactus-3.png",
+    "보류/western-fps-2d/hud/icons/cactus.png",
+    "보류/western-fps-2d/background-elements/bush.png",
+    "보류/backgrounds/layers/49.png"
+   ],
+   "I. 최종": [
+    "보류/western-fps-2d/background-elements/cactus-1.png",
+    "보류/western-fps-2d/background-elements/cactus-3.png",
+    "보류/western-fps-2d/hud/icons/cactus.png",
+    "보류/western-fps-2d/background-elements/cactus-2.png",
+    "보류/western-fps-2d/background-elements/bush.png"
+   ]
+  },
+  "numbers": {
+   "보류/western-fps-2d/background-elements/cactus-1.png": 1,
+   "보류/western-fps-2d/background-elements/cactus-2.png": 2,
+   "보류/western-fps-2d/background-elements/cactus-3.png": 3,
+   "보류/western-fps-2d/hud/icons/cactus.png": 4,
+   "보류/western-fps-2d/background-elements/bush.png": 5,
+   "보류/backgrounds/layers/49.png": 6
+  }
+ },
+ "n10": {
+  "query": "두 바퀴 자전거",
+  "by_cond": {
+   "N. 파일명만": [
+    "보류/western-fps-2d/item/wheel.png"
+   ],
+   "D. 번역→so400m": [
+    "보류/western-fps-2d/item/wheel.png",
+    "cs5475/hit-sparks/hit-spark-white-32.png",
+    "cs5475/hit-sparks/hit-spark-arcane-32.png",
+    "cs5475/hit-sparks/hit-spark-32-b.png",
+    "cs5475/hit-sparks/hit-spark-32-a.png"
+   ],
+   "I. 최종": [
+    "보류/western-fps-2d/item/wheel.png",
+    "prehistoric-platformer/characters/npc/boy-1.png",
+    "보류/western-fps-2d/background-elements/chariot.png",
+    "보류/western-fps-2d/item/weapons/3-in-game.png",
+    "ninja-adventure/characters/8.png"
+   ]
+  },
+  "numbers": {
+   "보류/western-fps-2d/item/wheel.png": 1,
+   "cs5475/hit-sparks/hit-spark-white-32.png": 2,
+   "cs5475/hit-sparks/hit-spark-arcane-32.png": 3,
+   "cs5475/hit-sparks/hit-spark-32-b.png": 4,
+   "cs5475/hit-sparks/hit-spark-32-a.png": 5,
+   "prehistoric-platformer/characters/npc/boy-1.png": 6,
+   "보류/western-fps-2d/background-elements/chariot.png": 7,
+   "보류/western-fps-2d/item/weapons/3-in-game.png": 8,
+   "ninja-adventure/characters/8.png": 9
+  }
+ },
+ "n11": {
+  "query": "해산물",
+  "by_cond": {
+   "N. 파일명만": [
+    "prehistoric-platformer/background-elements/sea-1.png"
+   ],
+   "D. 번역→so400m": [
+    "medieval-fantasy/monsters/leonard.png",
+    "보류/space-shooter/ships/9.png",
+    "rpg-battle-system/item/58.png",
+    "보류/space-shooter/ships/10.png",
+    "prehistoric-platformer/items/44.png"
+   ],
+   "I. 최종": [
+    "ninja-adventure/items/food/fish.png",
+    "medieval-fantasy/monsters/leonard.png",
+    "보류/space-shooter/ships/9.png",
+    "rpg-battle-system/item/58.png",
+    "보류/space-shooter/ships/10.png"
+   ]
+  },
+  "numbers": {
+   "prehistoric-platformer/background-elements/sea-1.png": 1,
+   "medieval-fantasy/monsters/leonard.png": 2,
+   "보류/space-shooter/ships/9.png": 3,
+   "rpg-battle-system/item/58.png": 4,
+   "보류/space-shooter/ships/10.png": 5,
+   "prehistoric-platformer/items/44.png": 6,
+   "ninja-adventure/items/food/fish.png": 7
+  }
+ },
+ "n12": {
+  "query": "입 벌리는 미믹",
+  "by_cond": {
+   "N. 파일명만": [
+    "prehistoric-platformer/fx/effects/1.png",
+    "prehistoric-platformer/fx/effects/2.png",
+    "prehistoric-platformer/fx/effects/3.png",
+    "prehistoric-platformer/fx/effects/4.png",
+    "prehistoric-platformer/fx/effects/smoke.png"
+   ],
+   "D. 번역→so400m": [
+    "보류/top-down-shooter/characters/robot/leg.png",
+    "ninja-adventure/weapons/bow.png",
+    "보류/space-shooter/shots/9.png",
+    "보류/top-down-shooter/characters/head/8.png",
+    "ninja-adventure/fx/17.png"
+   ],
+   "I. 최종": [
+    "rpg-battle-system/monster/mimic/sprite-sheet-2-231x172.png",
+    "rpg-battle-system/monster/mimic/sprite-sheet-231x172.png",
+    "보류/top-down-shooter/characters/robot/leg.png",
+    "ninja-adventure/weapons/bow.png",
+    "rpg-battle-system/monster/chest.png"
+   ]
+  },
+  "numbers": {
+   "prehistoric-platformer/fx/effects/1.png": 1,
+   "prehistoric-platformer/fx/effects/2.png": 2,
+   "prehistoric-platformer/fx/effects/3.png": 3,
+   "prehistoric-platformer/fx/effects/4.png": 4,
+   "prehistoric-platformer/fx/effects/smoke.png": 5,
+   "보류/top-down-shooter/characters/robot/leg.png": 6,
+   "ninja-adventure/weapons/bow.png": 7,
+   "보류/space-shooter/shots/9.png": 8,
+   "보류/top-down-shooter/characters/head/8.png": 9,
+   "ninja-adventure/fx/17.png": 10,
+   "rpg-battle-system/monster/mimic/sprite-sheet-2-231x172.png": 11,
+   "rpg-battle-system/monster/mimic/sprite-sheet-231x172.png": 12,
+   "rpg-battle-system/monster/chest.png": 13
+  }
+ },
+ "n13": {
+  "query": "바닥에서 물기둥이 솟구치는 스킬",
+  "by_cond": {
+   "N. 파일명만": [
+    "foozle/Water/006.png",
+    "foozle/Water_Geyser/006.png",
+    "ninja-adventure/items/water-pot.png",
+    "prehistoric-platformer/fx/effects/1.png",
+    "prehistoric-platformer/fx/effects/2.png"
+   ],
+   "D. 번역→so400m": [
+    "foozle/Water_Geyser/006.png",
+    "foozle/Icons/tile008.png",
+    "보류/backgrounds/layers/105.png",
+    "보류/space-shooter/shots/8.png",
+    "보류/backgrounds/layers/31.png"
+   ],
+   "I. 최종": [
+    "foozle/Water_Geyser/006.png",
+    "foozle/Icons/tile008.png",
+    "보류/backgrounds/layers/105.png",
+    "보류/space-shooter/shots/8.png",
+    "foozle/Water/006.png"
+   ]
+  },
+  "numbers": {
+   "foozle/Water/006.png": 1,
+   "foozle/Water_Geyser/006.png": 2,
+   "ninja-adventure/items/water-pot.png": 3,
+   "prehistoric-platformer/fx/effects/1.png": 4,
+   "prehistoric-platformer/fx/effects/2.png": 5,
+   "foozle/Icons/tile008.png": 6,
+   "보류/backgrounds/layers/105.png": 7,
+   "보류/space-shooter/shots/8.png": 8,
+   "보류/backgrounds/layers/31.png": 9
+  }
+ },
+ "n14": {
+  "query": "해골 표시 있는 나무통",
+  "by_cond": {
+   "N. 파일명만": [
+    "medieval-fantasy/items/barrel.png",
+    "보류/western-fps-2d/background-elements/barrel.png",
+    "보류/western-fps-2d/background-elements/explosive-barrel.png",
+    "보류/western-fps-2d/background-elements/skull.png",
+    "보류/western-fps-2d/hud/icons/barrel.png"
+   ],
+   "D. 번역→so400m": [
+    "보류/western-fps-2d/background-elements/explosive-barrel.png",
+    "보류/western-fps-2d/hud/icons/barrel.png",
+    "보류/western-fps-2d/background-elements/barrel.png",
+    "medieval-fantasy/monsters/skeleton.png",
+    "ninja-adventure/monsters/19.png"
+   ],
+   "I. 최종": [
+    "보류/western-fps-2d/background-elements/explosive-barrel.png",
+    "보류/western-fps-2d/hud/icons/barrel.png",
+    "보류/western-fps-2d/background-elements/barrel.png",
+    "medieval-fantasy/items/barrel.png",
+    "medieval-fantasy/monsters/skeleton.png"
+   ]
+  },
+  "numbers": {
+   "medieval-fantasy/items/barrel.png": 1,
+   "보류/western-fps-2d/background-elements/barrel.png": 2,
+   "보류/western-fps-2d/background-elements/explosive-barrel.png": 3,
+   "보류/western-fps-2d/background-elements/skull.png": 4,
+   "보류/western-fps-2d/hud/icons/barrel.png": 5,
+   "medieval-fantasy/monsters/skeleton.png": 6,
+   "ninja-adventure/monsters/19.png": 7
+  }
+ },
+ "n15": {
+  "query": "주황색 닌자",
+  "by_cond": {
+   "N. 파일명만": [
+    "ninja-adventure/background-elements/snow.png",
+    "ninja-adventure/background-elements/tileset.png",
+    "ninja-adventure/characters/1.png",
+    "ninja-adventure/characters/2.png",
+    "ninja-adventure/characters/3.png"
+   ],
+   "D. 번역→so400m": [
+    "ninja-adventure/characters/faceset/7.png",
+    "medieval-fantasy/characters/0-characters.png",
+    "medieval-fantasy/characters/6.png",
+    "보류/western-fps-2d/hud/facesets/22.png",
+    "rpg-battle-system/char/bowman/sprite-sheet-b-158x173.png"
+   ],
+   "I. 최종": [
+    "ninja-adventure/characters/faceset/7.png",
+    "ninja-adventure/characters/8.png",
+    "ninja-adventure/characters/1.png",
+    "ninja-adventure/characters/22.png",
+    "ninja-adventure/monsters/13.png"
+   ]
+  },
+  "numbers": {
+   "ninja-adventure/background-elements/snow.png": 1,
+   "ninja-adventure/background-elements/tileset.png": 2,
+   "ninja-adventure/characters/1.png": 3,
+   "ninja-adventure/characters/2.png": 4,
+   "ninja-adventure/characters/3.png": 5,
+   "ninja-adventure/characters/faceset/7.png": 6,
+   "medieval-fantasy/characters/0-characters.png": 7,
+   "medieval-fantasy/characters/6.png": 8,
+   "보류/western-fps-2d/hud/facesets/22.png": 9,
+   "rpg-battle-system/char/bowman/sprite-sheet-b-158x173.png": 10,
+   "ninja-adventure/characters/8.png": 11,
+   "ninja-adventure/characters/22.png": 12,
+   "ninja-adventure/monsters/13.png": 13
+  }
+ },
+ "n16": {
+  "query": "갈색 나무통",
+  "by_cond": {
+   "N. 파일명만": [
+    "medieval-fantasy/items/barrel.png",
+    "보류/western-fps-2d/background-elements/barrel.png",
+    "보류/western-fps-2d/background-elements/explosive-barrel.png",
+    "보류/western-fps-2d/hud/icons/barrel.png"
+   ],
+   "D. 번역→so400m": [
+    "보류/western-fps-2d/background-elements/barrel.png",
+    "보류/western-fps-2d/background-elements/explosive-barrel.png",
+    "보류/western-fps-2d/hud/icons/barrel.png",
+    "보류/top-down-shooter/hud/ammo-empty.png",
+    "보류/top-down-shooter/characters/body/2.png"
+   ],
+   "I. 최종": [
+    "보류/western-fps-2d/background-elements/barrel.png",
+    "보류/western-fps-2d/background-elements/explosive-barrel.png",
+    "보류/western-fps-2d/hud/icons/barrel.png",
+    "medieval-fantasy/items/barrel.png",
+    "보류/top-down-shooter/hud/ammo-empty.png"
+   ]
+  },
+  "numbers": {
+   "medieval-fantasy/items/barrel.png": 1,
+   "보류/western-fps-2d/background-elements/barrel.png": 2,
+   "보류/western-fps-2d/background-elements/explosive-barrel.png": 3,
+   "보류/western-fps-2d/hud/icons/barrel.png": 4,
+   "보류/top-down-shooter/hud/ammo-empty.png": 5,
+   "보류/top-down-shooter/characters/body/2.png": 6
+  }
+ },
+ "n17": {
+  "query": "구름 사이로 나는 프로펠러 헬기",
+  "by_cond": {
+   "N. 파일명만": [
+    "prehistoric-platformer/background-elements/cloud-1.png"
+   ],
+   "D. 번역→so400m": [
+    "보류/backgrounds/backgrounds/31.png",
+    "보류/backgrounds/layers/18.png",
+    "보류/top-down-shooter/weapons/6.png",
+    "보류/backgrounds/layers/30.png",
+    "보류/backgrounds/layers/21.png"
+   ],
+   "I. 최종": [
+    "보류/top-down-shooter/weapons/6.png",
+    "ninja-adventure/monsters/9.png",
+    "rpg-battle-system/fx/13.png",
+    "보류/backgrounds/backgrounds/31.png",
+    "prehistoric-platformer/fx/effects/1.png"
+   ]
+  },
+  "numbers": {
+   "prehistoric-platformer/background-elements/cloud-1.png": 1,
+   "보류/backgrounds/backgrounds/31.png": 2,
+   "보류/backgrounds/layers/18.png": 3,
+   "보류/top-down-shooter/weapons/6.png": 4,
+   "보류/backgrounds/layers/30.png": 5,
+   "보류/backgrounds/layers/21.png": 6,
+   "ninja-adventure/monsters/9.png": 7,
+   "rpg-battle-system/fx/13.png": 8,
+   "prehistoric-platformer/fx/effects/1.png": 9
+  }
+ },
+ "n18": {
+  "query": "순간이동 포탈 열리는 효과",
+  "by_cond": {
+   "N. 파일명만": [
+    "foozle/Portal/009.png",
+    "prehistoric-platformer/fx/effects/1.png",
+    "prehistoric-platformer/fx/effects/2.png",
+    "prehistoric-platformer/fx/effects/3.png",
+    "prehistoric-platformer/fx/effects/4.png"
+   ],
+   "D. 번역→so400m": [
+    "보류/space-shooter/effects/shield-1.png",
+    "rpg-battle-system/fx/1-b.png",
+    "보류/top-down-shooter/weapons/shoot/10.png",
+    "cs5475/magic/magic-arcane-64.png",
+    "보류/western-fps-2d/item/weapons/bullet-3.png"
+   ],
+   "I. 최종": [
+    "보류/space-shooter/effects/shield-1.png",
+    "보류/top-down-shooter/effects/2.png",
+    "rpg-battle-system/fx/1-b.png",
+    "보류/top-down-shooter/weapons/shoot/10.png",
+    "cs5475/magic/magic-arcane-64.png"
+   ]
+  },
+  "numbers": {
+   "foozle/Portal/009.png": 1,
+   "prehistoric-platformer/fx/effects/1.png": 2,
+   "prehistoric-platformer/fx/effects/2.png": 3,
+   "prehistoric-platformer/fx/effects/3.png": 4,
+   "prehistoric-platformer/fx/effects/4.png": 5,
+   "보류/space-shooter/effects/shield-1.png": 6,
+   "rpg-battle-system/fx/1-b.png": 7,
+   "보류/top-down-shooter/weapons/shoot/10.png": 8,
+   "cs5475/magic/magic-arcane-64.png": 9,
+   "보류/western-fps-2d/item/weapons/bullet-3.png": 10,
+   "보류/top-down-shooter/effects/2.png": 11
+  }
+ },
+ "n19": {
+  "query": "초밥",
+  "by_cond": {
+   "N. 파일명만": [
+    "ninja-adventure/items/food/sushi-2.png",
+    "prehistoric-platformer/fx/effects/1.png",
+    "prehistoric-platformer/fx/effects/2.png",
+    "prehistoric-platformer/fx/effects/3.png",
+    "prehistoric-platformer/fx/effects/4.png"
+   ],
+   "D. 번역→so400m": [
+    "ninja-adventure/items/food/sushi.png",
+    "medieval-fantasy/items/wood-chest-close.png",
+    "보류/top-down-shooter/weapons/shoot/Bomb.png",
+    "prehistoric-platformer/items/43.png",
+    "보류/western-fps-2d/fx/smoke-1.png"
+   ],
+   "I. 최종": [
+    "ninja-adventure/items/food/sushi.png",
+    "prehistoric-platformer/fx/effects/smoke.png",
+    "medieval-fantasy/items/wood-chest-close.png",
+    "보류/top-down-shooter/weapons/shoot/Bomb.png",
+    "prehistoric-platformer/items/43.png"
+   ]
+  },
+  "numbers": {
+   "ninja-adventure/items/food/sushi-2.png": 1,
+   "prehistoric-platformer/fx/effects/1.png": 2,
+   "prehistoric-platformer/fx/effects/2.png": 3,
+   "prehistoric-platformer/fx/effects/3.png": 4,
+   "prehistoric-platformer/fx/effects/4.png": 5,
+   "ninja-adventure/items/food/sushi.png": 6,
+   "medieval-fantasy/items/wood-chest-close.png": 7,
+   "보류/top-down-shooter/weapons/shoot/Bomb.png": 8,
+   "prehistoric-platformer/items/43.png": 9,
+   "보류/western-fps-2d/fx/smoke-1.png": 10,
+   "prehistoric-platformer/fx/effects/smoke.png": 11
+  }
+ },
+ "n20": {
+  "query": "초록 거북이",
+  "by_cond": {
+   "N. 파일명만": [
+    "prehistoric-platformer/monsters/turtle-1.png",
+    "prehistoric-platformer/monsters/turtle-2.png"
+   ],
+   "D. 번역→so400m": [
+    "medieval-fantasy/animals/1.png",
+    "prehistoric-platformer/fx/particles/leaf-4.png",
+    "ninja-adventure/monsters/6.png",
+    "prehistoric-platformer/fx/particles/leaf-3.png",
+    "prehistoric-platformer/monsters/turtle-2.png"
+   ],
+   "I. 최종": [
+    "medieval-fantasy/animals/1.png",
+    "prehistoric-platformer/monsters/turtle-1.png",
+    "prehistoric-platformer/monsters/turtle-2.png",
+    "prehistoric-platformer/fx/particles/leaf-4.png",
+    "ninja-adventure/monsters/6.png"
+   ]
+  },
+  "numbers": {
+   "prehistoric-platformer/monsters/turtle-1.png": 1,
+   "prehistoric-platformer/monsters/turtle-2.png": 2,
+   "medieval-fantasy/animals/1.png": 3,
+   "prehistoric-platformer/fx/particles/leaf-4.png": 4,
+   "ninja-adventure/monsters/6.png": 5,
+   "prehistoric-platformer/fx/particles/leaf-3.png": 6
+  }
+ }
+}

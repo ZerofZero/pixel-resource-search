@@ -1,0 +1,5288 @@
+{
+ "A. 한국어 → CLIP": {
+  "hit": 0.7551020408163265,
+  "groups": 5.0,
+  "detail": [
+   {
+    "id": "q01",
+    "query": "불덩이",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/fx/9.png",
+     "foozle/Icons/tile000.png",
+     "foozle/Fire_Ball/001.png",
+     "medieval-fantasy/items/element/1.png",
+     "medieval-fantasy/items/element/elements.png"
+    ]
+   },
+   {
+    "id": "q02",
+    "query": "불꽃이 터지는 이펙트",
+    "hit": false,
+    "top": [
+     "보류/western-fps-2d/fx/5.png",
+     "foozle/Icons/tile000.png",
+     "rpg-battle-system/fx/3-b.png",
+     "보류/backgrounds/layers/7.png",
+     "보류/top-down-shooter/weapons/shoot/8.png"
+    ]
+   },
+   {
+    "id": "q03",
+    "query": "번개 이펙트",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/fx/2.png",
+     "보류/backgrounds/layers/83.png",
+     "medieval-fantasy/items/element/3.png",
+     "보류/space-shooter/shots/8.png",
+     "prehistoric-platformer/items/9.png"
+    ]
+   },
+   {
+    "id": "q04",
+    "query": "초록색 십자 회복 이펙트",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/fx/7-b.png",
+     "medieval-fantasy/items/projectile/3.png",
+     "cs5475/explosions/explosion-toxic-48.png",
+     "prehistoric-platformer/fx/particles/snow-particle-1.png",
+     "prehistoric-platformer/fx/particles/leaf-3.png"
+    ]
+   },
+   {
+    "id": "q05",
+    "query": "빨간 십자 회복 이펙트",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/fx/7.png",
+     "medieval-fantasy/hud/2.png",
+     "보류/western-fps-2d/item/cards/little-icon-3.png",
+     "보류/western-fps-2d/particles/spark.png",
+     "보류/western-fps-2d/particles/blood-1.png"
+    ]
+   },
+   {
+    "id": "q06",
+    "query": "할퀴는 발톱 자국",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/fx/10.png",
+     "rpg-battle-system/item/18.png",
+     "보류/western-fps-2d/animals/4.png",
+     "ninja-adventure/fx/16.png",
+     "prehistoric-platformer/items/41.png"
+    ]
+   },
+   {
+    "id": "q07",
+    "query": "칼로 베는 검기 이펙트",
+    "hit": false,
+    "top": [
+     "보류/western-fps-2d/fx/3.png",
+     "보류/western-fps-2d/hud/health-bar.png",
+     "보류/space-shooter/effects/fx-4.png",
+     "보류/western-fps-2d/hud/cursor.png",
+     "medieval-fantasy/fx/3.png"
+    ]
+   },
+   {
+    "id": "q08",
+    "query": "초승달 모양 보라색 베기",
+    "hit": true,
+    "top": [
+     "보류/space-shooter/backgrounds/moon.png",
+     "rpg-battle-system/fx/4-b.png",
+     "보류/space-shooter/backgrounds/4.png",
+     "보류/space-shooter/shots/9.png",
+     "보류/top-down-shooter/characters/body/1.png"
+    ]
+   },
+   {
+    "id": "q09",
+    "query": "연기",
+    "hit": true,
+    "top": [
+     "보류/backgrounds/layers/61.png",
+     "rpg-battle-system/fx/13.png",
+     "prehistoric-platformer/background-elements/mountain-2.png",
+     "보류/backgrounds/backgrounds/23.png",
+     "cs5475/explosions/explosion-frost-64.png"
+    ]
+   },
+   {
+    "id": "q10",
+    "query": "물결치는 수면",
+    "hit": false,
+    "top": [
+     "보류/backgrounds/layers/47.png",
+     "보류/western-fps-2d/hud/facesets/15.png",
+     "보류/backgrounds/layers/56.png",
+     "보류/backgrounds/layers/11.png",
+     "보류/backgrounds/layers/10.png"
+    ]
+   },
+   {
+    "id": "q11",
+    "query": "얼음",
+    "hit": true,
+    "top": [
+     "cs5475/explosions/explosion-frost-32.png",
+     "prehistoric-platformer/items/30.png",
+     "medieval-fantasy/fx/7.png",
+     "보류/top-down-shooter/weapons/shoot/12.png",
+     "ninja-adventure/hud/arrow.png"
+    ]
+   },
+   {
+    "id": "q12",
+    "query": "성스러운 십자가 빛",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/fx/12.png",
+     "보류/western-fps-2d/background-elements/grave-3.png",
+     "medieval-fantasy/fx/10.png",
+     "ninja-adventure/fx/5.png",
+     "rpg-battle-system/HUD/menu-item.png"
+    ]
+   },
+   {
+    "id": "q13",
+    "query": "빛나는 원형 고리 이펙트",
+    "hit": false,
+    "top": [
+     "ninja-adventure/fx/1.png",
+     "보류/western-fps-2d/item/weapons/bullet-5.png",
+     "cs5475/hit-sparks/hit-spark-white-32.png",
+     "cs5475/magic/magic-arcane-48.png",
+     "보류/top-down-shooter/weapons/shoot/10.png"
+    ]
+   },
+   {
+    "id": "q14",
+    "query": "빨간 회복 물약",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/47.png",
+     "rpg-battle-system/item/10.png",
+     "보류/top-down-shooter/effects/alert-sign.png",
+     "보류/top-down-shooter/hud/life-rectangle.png",
+     "medieval-fantasy/items/weapon/4.png"
+    ]
+   },
+   {
+    "id": "q15",
+    "query": "파란 물약",
+    "hit": true,
+    "top": [
+     "foozle/Icons/tile002.png",
+     "rpg-battle-system/item/12.png",
+     "보류/western-fps-2d/particles/bottle-4.png",
+     "보류/western-fps-2d/background-elements/bottle-2.png",
+     "rpg-battle-system/item/36.png"
+    ]
+   },
+   {
+    "id": "q16",
+    "query": "투구",
+    "hit": false,
+    "top": [
+     "rpg-battle-system/item/56.png",
+     "ninja-adventure/monsters/7.png",
+     "보류/western-fps-2d/hud/icons/dollars-bag.png",
+     "prehistoric-platformer/hud/health-bar-top-2.png",
+     "보류/top-down-shooter/weapons/shoot/12.png"
+    ]
+   },
+   {
+    "id": "q17",
+    "query": "갑옷",
+    "hit": true,
+    "top": [
+     "medieval-fantasy/background-elements/14.png",
+     "보류/western-fps-2d/item/weapons/1-in-game.png",
+     "rpg-battle-system/monster/giant/sprite-sheet-2-385x318.png",
+     "rpg-battle-system/item/70.png",
+     "rpg-battle-system/char/warrior2.png"
+    ]
+   },
+   {
+    "id": "q18",
+    "query": "신발",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/3.png",
+     "보류/western-fps-2d/item/boot.png",
+     "prehistoric-platformer/items/16.png",
+     "prehistoric-platformer/fx/particles/wood-particle-2.png",
+     "rpg-battle-system/item/54.png"
+    ]
+   },
+   {
+    "id": "q19",
+    "query": "단검",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/78.png",
+     "rpg-battle-system/item/32.png",
+     "medieval-fantasy/items/weapon/11.png",
+     "medieval-fantasy/items/weapon/2.png",
+     "보류/western-fps-2d/item/weapons/6-icon.png"
+    ]
+   },
+   {
+    "id": "q20",
+    "query": "활",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/34.png",
+     "보류/western-fps-2d/item/weapons/5-in-game.png",
+     "보류/top-down-shooter/hud/wrench.png",
+     "prehistoric-platformer/items/20.png",
+     "rpg-battle-system/char/bowman/sprite-sheet-b-158x173.png"
+    ]
+   },
+   {
+    "id": "q21",
+    "query": "창",
+    "hit": false,
+    "top": [
+     "보류/western-fps-2d/background-elements/3D-wall/wall-texture-2.png",
+     "보류/backgrounds/backgrounds/29.png",
+     "보류/backgrounds/layers/77.png",
+     "medieval-fantasy/items/gold-chest-open.png",
+     "보류/western-fps-2d/background-elements/crate-1.png"
+    ]
+   },
+   {
+    "id": "q22",
+    "query": "반지",
+    "hit": true,
+    "top": [
+     "prehistoric-platformer/items/6.png",
+     "rpg-battle-system/item/68.png",
+     "ninja-adventure/fx/2.png",
+     "prehistoric-platformer/fx/effects/4.png",
+     "rpg-battle-system/item/39.png"
+    ]
+   },
+   {
+    "id": "q23",
+    "query": "목걸이",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/39.png",
+     "rpg-battle-system/item/68.png",
+     "rpg-battle-system/item/79.png",
+     "rpg-battle-system/item/74.png",
+     "rpg-battle-system/item/66.png"
+    ]
+   },
+   {
+    "id": "q24",
+    "query": "마법책",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/40.png",
+     "rpg-battle-system/item/62.png",
+     "foozle/Icons/tile006.png",
+     "보류/western-fps-2d/hud/icons/door.png",
+     "보류/western-fps-2d/particles/rock-1.png"
+    ]
+   },
+   {
+    "id": "q25",
+    "query": "두루마리",
+    "hit": false,
+    "top": [
+     "prehistoric-platformer/hud/health-bar-top-2.png",
+     "prehistoric-platformer/background-elements/fire.png",
+     "보류/backgrounds/backgrounds/38.png",
+     "prehistoric-platformer/characters/npc/blacksmith.png",
+     "보류/western-fps-2d/background-elements/grave-2.png"
+    ]
+   },
+   {
+    "id": "q26",
+    "query": "마법사 모자",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/44.png",
+     "ninja-adventure/monsters/18.png",
+     "medieval-fantasy/items/15.png",
+     "rpg-battle-system/char/Wizard/sprite-sheet-b-161x106.png",
+     "rpg-battle-system/char/Wizard.png"
+    ]
+   },
+   {
+    "id": "q27",
+    "query": "방패",
+    "hit": true,
+    "top": [
+     "medieval-fantasy/items/emblem/1.png",
+     "medieval-fantasy/items/4.png",
+     "medieval-fantasy/items/emblem/all.png",
+     "medieval-fantasy/items/5.png",
+     "rpg-battle-system/item/66.png"
+    ]
+   },
+   {
+    "id": "q28",
+    "query": "빵",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/14.png",
+     "보류/western-fps-2d/background-elements/rock-5.png",
+     "ninja-adventure/items/food/onigiri.png",
+     "ninja-adventure/items/food/beaf.png",
+     "prehistoric-platformer/fx/particles/rock-particle-1.png"
+    ]
+   },
+   {
+    "id": "q29",
+    "query": "열쇠",
+    "hit": true,
+    "top": [
+     "prehistoric-platformer/items/23.png",
+     "보류/western-fps-2d/hud/icons/key.png",
+     "보류/western-fps-2d/item/key-silver.png",
+     "prehistoric-platformer/items/item.png",
+     "prehistoric-platformer/items/1.png"
+    ]
+   },
+   {
+    "id": "q30",
+    "query": "금화",
+    "hit": true,
+    "top": [
+     "보류/western-fps-2d/item/coin.png",
+     "prehistoric-platformer/items/11.png",
+     "rpg-battle-system/item/19.png",
+     "ninja-adventure/items/food/noodle.png",
+     "ninja-adventure/items/food/calamari.png"
+    ]
+   },
+   {
+    "id": "q31",
+    "query": "보석",
+    "hit": true,
+    "top": [
+     "보류/space-shooter/shots/2.png",
+     "보류/western-fps-2d/item/rubis.png",
+     "medieval-fantasy/items/gold-&-gem/gem-1.png",
+     "foozle/Icons/tile002.png",
+     "rpg-battle-system/item/57.png"
+    ]
+   },
+   {
+    "id": "q32",
+    "query": "보물상자",
+    "hit": false,
+    "top": [
+     "보류/western-fps-2d/hud/icons/dollars-bag.png",
+     "보류/western-fps-2d/characters/17.png",
+     "prehistoric-platformer/characters/npc/blacksmith.png",
+     "보류/western-fps-2d/hud/facesets/13.png",
+     "rpg-battle-system/item/24.png"
+    ]
+   },
+   {
+    "id": "q33",
+    "query": "트로피 컵",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/26.png",
+     "보류/top-down-shooter/effects/alert-sign.png",
+     "보류/top-down-shooter/weapons/attach-to-body/6.png",
+     "medieval-fantasy/items/gold-&-gem/gold-cup.png",
+     "ninja-adventure/items/food/noodle.png"
+    ]
+   },
+   {
+    "id": "q34",
+    "query": "표창",
+    "hit": false,
+    "top": [
+     "prehistoric-platformer/hud/health-bar-top-2.png",
+     "medieval-fantasy/items/4.png",
+     "medieval-fantasy/items/emblem/1.png",
+     "prehistoric-platformer/hud/health-bar-top-1.png",
+     "medieval-fantasy/items/emblem/all.png"
+    ]
+   },
+   {
+    "id": "q35",
+    "query": "도끼",
+    "hit": true,
+    "top": [
+     "보류/western-fps-2d/item/weapons/9-icon.png",
+     "prehistoric-platformer/items/14.png",
+     "medieval-fantasy/items/weapon/5.png",
+     "prehistoric-platformer/items/13.png",
+     "보류/western-fps-2d/hud/icons/flag.png"
+    ]
+   },
+   {
+    "id": "q36",
+    "query": "망치",
+    "hit": false,
+    "top": [
+     "medieval-fantasy/items/weapon/6.png",
+     "prehistoric-platformer/items/13.png",
+     "medieval-fantasy/items/weapon/5.png",
+     "ninja-adventure/weapons/katana.png",
+     "prehistoric-platformer/items/14.png"
+    ]
+   },
+   {
+    "id": "q37",
+    "query": "나무 상자",
+    "hit": true,
+    "top": [
+     "보류/western-fps-2d/item/ammo.png",
+     "보류/western-fps-2d/hud/icons/door.png",
+     "보류/western-fps-2d/background-elements/3D-table/table-texture.png",
+     "medieval-fantasy/items/gold-chest-open.png",
+     "보류/space-shooter/items/crate-1.png"
+    ]
+   },
+   {
+    "id": "q38",
+    "query": "드래곤",
+    "hit": true,
+    "top": [
+     "medieval-fantasy/monsters/dragon.png",
+     "prehistoric-platformer/monsters/dragon-2.png",
+     "rpg-battle-system/monster/dragon/sprite-sheet-2-258x209.png",
+     "ninja-adventure/monsters/6.png",
+     "prehistoric-platformer/monsters/pterodactyl-2.png"
+    ]
+   },
+   {
+    "id": "q39",
+    "query": "해골 병사",
+    "hit": true,
+    "top": [
+     "medieval-fantasy/monsters/skeleton.png",
+     "rpg-battle-system/monster/yeti.png",
+     "ninja-adventure/characters/faceset/23.png",
+     "rpg-battle-system/char/warrior/sprite-sheet-2-240x104.png",
+     "ninja-adventure/characters/23.png"
+    ]
+   },
+   {
+    "id": "q40",
+    "query": "박쥐",
+    "hit": true,
+    "top": [
+     "medieval-fantasy/monsters/bat.png",
+     "ninja-adventure/weapons/axe.png",
+     "prehistoric-platformer/monsters/pterodactyl-1.png",
+     "prehistoric-platformer/items/46.png",
+     "prehistoric-platformer/items/50.png"
+    ]
+   },
+   {
+    "id": "q41",
+    "query": "슬라임",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/monster/slime/sprite-sheet-141x107.png",
+     "ninja-adventure/monsters/7.png",
+     "rpg-battle-system/monster/octopus.png",
+     "rpg-battle-system/monster/bat/sprite-sheet-121x89.png",
+     "ninja-adventure/monsters/18.png"
+    ]
+   },
+   {
+    "id": "q42",
+    "query": "뱀",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/monster/snake/sprite-sheet-2-147x94.png",
+     "medieval-fantasy/monsters/snake.png",
+     "ninja-adventure/monsters/6.png",
+     "prehistoric-platformer/items/46.png",
+     "보류/top-down-shooter/characters/robot/leg.png"
+    ]
+   },
+   {
+    "id": "q43",
+    "query": "유령",
+    "hit": false,
+    "top": [
+     "ninja-adventure/monsters/7.png",
+     "rpg-battle-system/monster/slime/sprite-sheet-141x107.png",
+     "보류/top-down-shooter/weapons/attach-to-body/example.png",
+     "보류/top-down-shooter/characters/example.png",
+     "rpg-battle-system/item/45.png"
+    ]
+   },
+   {
+    "id": "q44",
+    "query": "버섯 몬스터",
+    "hit": true,
+    "top": [
+     "보류/space-shooter/ships/10.png",
+     "rpg-battle-system/monster/mushroom/sprite-sheet-192x163.png",
+     "ninja-adventure/monsters/15.png",
+     "medieval-fantasy/background-elements/6.png",
+     "medieval-fantasy/background-elements/2.png"
+    ]
+   },
+   {
+    "id": "q45",
+    "query": "티라노사우루스",
+    "hit": true,
+    "top": [
+     "prehistoric-platformer/monsters/tyrannosaurus-2.png",
+     "prehistoric-platformer/monsters/mini-tyrannosaurus-1.png",
+     "prehistoric-platformer/monsters/lizard-1.png",
+     "prehistoric-platformer/monsters/mini-tyrannosaurus-2.png",
+     "prehistoric-platformer/monsters/dragon-1.png"
+    ]
+   },
+   {
+    "id": "q46",
+    "query": "마법사 캐릭터",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/char/Wizard.png",
+     "rpg-battle-system/char/Wizard/sprite-sheet-161x106.png",
+     "rpg-battle-system/char/Wizard/sprite-sheet-b-161x106.png",
+     "보류/western-fps-2d/characters/20.png",
+     "rpg-battle-system/char/paladin.png"
+    ]
+   },
+   {
+    "id": "q47",
+    "query": "활 쏘는 궁수",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/char/bowman/sprite-sheet-b-158x173.png",
+     "보류/western-fps-2d/item/weapons/5-in-game.png",
+     "rpg-battle-system/char/bowman.png",
+     "rpg-battle-system/item/34.png",
+     "ninja-adventure/items/arrow.png"
+    ]
+   },
+   {
+    "id": "q48",
+    "query": "갑옷 입은 성기사",
+    "hit": false,
+    "top": [
+     "medieval-fantasy/background-elements/14.png",
+     "rpg-battle-system/char/warrior2.png",
+     "rpg-battle-system/char/warrior2/sprite-sheet-183-123.png",
+     "rpg-battle-system/monster/giant/sprite-sheet-2-385x318.png",
+     "rpg-battle-system/char/warrior/sprite-sheet-240x104.png"
+    ]
+   },
+   {
+    "id": "q49",
+    "query": "바람 소용돌이 이펙트",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/fx/14.png",
+     "foozle/Icons/tile009.png",
+     "foozle/Wind/002.png",
+     "foozle/Portal/009.png",
+     "foozle/Tornado/003.png"
+    ]
+   }
+  ]
+ },
+ "B. 영어 → CLIP": {
+  "hit": 0.8775510204081632,
+  "groups": 5.0,
+  "detail": [
+   {
+    "id": "q01",
+    "query": "pixel art of fireball",
+    "hit": true,
+    "top": [
+     "보류/top-down-shooter/weapons/shoot/9.png",
+     "보류/top-down-shooter/effects/explosion.png",
+     "보류/top-down-shooter/effects/4.png",
+     "보류/top-down-shooter/weapons/shoot/8.png",
+     "ninja-adventure/items/fireball.png"
+    ]
+   },
+   {
+    "id": "q02",
+    "query": "pixel art of fire burst effect",
+    "hit": true,
+    "top": [
+     "보류/top-down-shooter/weapons/shoot/8.png",
+     "보류/western-fps-2d/fx/2.png",
+     "cs5475/explosions/explosion-fire-48-b.png",
+     "보류/top-down-shooter/effects/4.png",
+     "foozle/Fire_Ball/001.png"
+    ]
+   },
+   {
+    "id": "q03",
+    "query": "pixel art of lightning bolt effect",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/fx/2.png",
+     "medieval-fantasy/items/element/3.png",
+     "prehistoric-platformer/items/9.png",
+     "보류/backgrounds/layers/83.png",
+     "보류/space-shooter/shots/8.png"
+    ]
+   },
+   {
+    "id": "q04",
+    "query": "pixel art of green plus heal effect",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/fx/7-b.png",
+     "prehistoric-platformer/fx/particles/leaf-3.png",
+     "cs5475/explosions/explosion-toxic-48.png",
+     "medieval-fantasy/items/projectile/3.png",
+     "cs5475/explosions/explosion-toxic-64.png"
+    ]
+   },
+   {
+    "id": "q05",
+    "query": "pixel art of red plus heal effect",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/fx/7.png",
+     "보류/western-fps-2d/item/cards/little-icon-3.png",
+     "보류/western-fps-2d/item/cards/icon-3.png",
+     "보류/western-fps-2d/particles/blood-1.png",
+     "medieval-fantasy/hud/2.png"
+    ]
+   },
+   {
+    "id": "q06",
+    "query": "pixel art of claw scratch effect",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/fx/10.png",
+     "ninja-adventure/fx/20.png",
+     "보류/top-down-shooter/weapons/shoot/bullets.png",
+     "보류/top-down-shooter/weapons/shoot/5.png",
+     "ninja-adventure/fx/11.png"
+    ]
+   },
+   {
+    "id": "q07",
+    "query": "pixel art of sword slash effect",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/fx/5-b.png",
+     "rpg-battle-system/fx/4-b.png",
+     "보류/western-fps-2d/fx/5.png",
+     "ninja-adventure/fx/19.png",
+     "ninja-adventure/fx/6.png"
+    ]
+   },
+   {
+    "id": "q08",
+    "query": "pixel art of purple crescent slash",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/fx/4-b.png",
+     "보류/space-shooter/backgrounds/moon.png",
+     "보류/top-down-shooter/weapons/shoot/5.png",
+     "보류/top-down-shooter/weapons/shoot/bullets.png",
+     "보류/space-shooter/shots/9.png"
+    ]
+   },
+   {
+    "id": "q09",
+    "query": "pixel art of smoke puff",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/fx/13.png",
+     "prehistoric-platformer/fx/effects/2.png",
+     "cs5475/explosions/explosion-frost-64.png",
+     "ninja-adventure/fx/19.png",
+     "ninja-adventure/items/ice-spike.png"
+    ]
+   },
+   {
+    "id": "q10",
+    "query": "pixel art of water surface wave",
+    "hit": false,
+    "top": [
+     "보류/backgrounds/layers/4.png",
+     "보류/backgrounds/layers/74.png",
+     "보류/backgrounds/layers/56.png",
+     "보류/backgrounds/layers/8.png",
+     "보류/backgrounds/layers/31.png"
+    ]
+   },
+   {
+    "id": "q11",
+    "query": "pixel art of ice",
+    "hit": true,
+    "top": [
+     "cs5475/explosions/explosion-frost-32.png",
+     "medieval-fantasy/items/element/6.png",
+     "cs5475/hit-sparks/hit-spark-frost-32.png",
+     "rpg-battle-system/item/80.png",
+     "보류/top-down-shooter/weapons/shoot/12.png"
+    ]
+   },
+   {
+    "id": "q12",
+    "query": "pixel art of holy cross light",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/fx/12.png",
+     "ninja-adventure/fx/5.png",
+     "보류/western-fps-2d/background-elements/grave-3.png",
+     "cs5475/hit-sparks/hit-spark-32-a.png",
+     "보류/backgrounds/backgrounds/39.png"
+    ]
+   },
+   {
+    "id": "q13",
+    "query": "pixel art of glowing ring effect",
+    "hit": false,
+    "top": [
+     "ninja-adventure/fx/2.png",
+     "보류/western-fps-2d/item/weapons/bullet-1.png",
+     "보류/top-down-shooter/weapons/shoot/10.png",
+     "cs5475/magic/magic-holy-48.png",
+     "보류/western-fps-2d/item/weapons/bullet-2.png"
+    ]
+   },
+   {
+    "id": "q14",
+    "query": "pixel art of red health potion",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/47.png",
+     "rpg-battle-system/item/10.png",
+     "ninja-adventure/weapons/hammer.png",
+     "보류/top-down-shooter/effects/alert-sign.png",
+     "medieval-fantasy/items/weapon/4.png"
+    ]
+   },
+   {
+    "id": "q15",
+    "query": "pixel art of blue potion",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/12.png",
+     "foozle/Icons/tile008.png",
+     "rpg-battle-system/item/36.png",
+     "보류/western-fps-2d/background-elements/bottle-2.png",
+     "ninja-adventure/items/water-pot.png"
+    ]
+   },
+   {
+    "id": "q16",
+    "query": "pixel art of helmet",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/1.png",
+     "ninja-adventure/characters/faceset/18.png",
+     "ninja-adventure/characters/18.png",
+     "보류/western-fps-2d/item/weapons/1-in-game.png",
+     "medieval-fantasy/background-elements/15.png"
+    ]
+   },
+   {
+    "id": "q17",
+    "query": "pixel art of armor",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/70.png",
+     "ninja-adventure/characters/faceset/18.png",
+     "rpg-battle-system/item/2.png",
+     "ninja-adventure/characters/15.png",
+     "보류/western-fps-2d/item/weapons/1-in-game.png"
+    ]
+   },
+   {
+    "id": "q18",
+    "query": "pixel art of boots",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/3.png",
+     "보류/western-fps-2d/item/boot.png",
+     "prehistoric-platformer/fx/particles/wood-particle-2.png",
+     "prehistoric-platformer/items/16.png",
+     "rpg-battle-system/item/54.png"
+    ]
+   },
+   {
+    "id": "q19",
+    "query": "pixel art of dagger",
+    "hit": true,
+    "top": [
+     "보류/western-fps-2d/item/weapons/6-in-game.png",
+     "rpg-battle-system/item/33.png",
+     "보류/western-fps-2d/item/weapons/6-icon.png",
+     "ninja-adventure/fx/6.png",
+     "rpg-battle-system/item/67.png"
+    ]
+   },
+   {
+    "id": "q20",
+    "query": "pixel art of bow",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/34.png",
+     "보류/top-down-shooter/hud/wrench.png",
+     "보류/western-fps-2d/item/weapons/5-in-game.png",
+     "prehistoric-platformer/items/20.png",
+     "rpg-battle-system/item/35.png"
+    ]
+   },
+   {
+    "id": "q21",
+    "query": "pixel art of spear",
+    "hit": true,
+    "top": [
+     "보류/western-fps-2d/item/weapons/arrow.png",
+     "rpg-battle-system/item/35.png",
+     "rpg-battle-system/item/46.png",
+     "보류/western-fps-2d/hud/ammo-6.png",
+     "prehistoric-platformer/items/12.png"
+    ]
+   },
+   {
+    "id": "q22",
+    "query": "pixel art of ring",
+    "hit": false,
+    "top": [
+     "prehistoric-platformer/items/6.png",
+     "ninja-adventure/fx/2.png",
+     "보류/western-fps-2d/item/weapons/bullet-1.png",
+     "medieval-fantasy/items/3.png",
+     "rpg-battle-system/item/39.png"
+    ]
+   },
+   {
+    "id": "q23",
+    "query": "pixel art of necklace",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/39.png",
+     "rpg-battle-system/item/68.png",
+     "rpg-battle-system/item/74.png",
+     "medieval-fantasy/items/3.png",
+     "보류/western-fps-2d/item/horseshoe.png"
+    ]
+   },
+   {
+    "id": "q24",
+    "query": "pixel art of spell book",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/40.png",
+     "foozle/Icons/tile006.png",
+     "rpg-battle-system/item/62.png",
+     "보류/top-down-shooter/hud/part-1.png",
+     "보류/western-fps-2d/hud/icons/door.png"
+    ]
+   },
+   {
+    "id": "q25",
+    "query": "pixel art of scroll",
+    "hit": true,
+    "top": [
+     "ninja-adventure/items/scroll-empty.png",
+     "rpg-battle-system/item/25.png",
+     "rpg-battle-system/item/22.png",
+     "보류/western-fps-2d/hud/map-tileset-32x32.png",
+     "보류/top-down-shooter/hud/life-box.png"
+    ]
+   },
+   {
+    "id": "q26",
+    "query": "pixel art of wizard hat",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/44.png",
+     "foozle/Earth_Spike/004.png",
+     "medieval-fantasy/characters/10.png",
+     "medieval-fantasy/characters/9.png",
+     "medieval-fantasy/characters/7.png"
+    ]
+   },
+   {
+    "id": "q27",
+    "query": "pixel art of shield",
+    "hit": true,
+    "top": [
+     "medieval-fantasy/items/emblem/1.png",
+     "medieval-fantasy/items/4.png",
+     "rpg-battle-system/item/66.png",
+     "medieval-fantasy/items/5.png",
+     "rpg-battle-system/item/74.png"
+    ]
+   },
+   {
+    "id": "q28",
+    "query": "pixel art of bread",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/14.png",
+     "보류/western-fps-2d/background-elements/rock-5.png",
+     "ninja-adventure/items/food/beaf.png",
+     "ninja-adventure/items/food/onigiri.png",
+     "보류/space-shooter/shots/12.png"
+    ]
+   },
+   {
+    "id": "q29",
+    "query": "pixel art of key",
+    "hit": true,
+    "top": [
+     "prehistoric-platformer/items/23.png",
+     "보류/western-fps-2d/hud/icons/key.png",
+     "보류/western-fps-2d/item/key-silver.png",
+     "prehistoric-platformer/items/item.png",
+     "prehistoric-platformer/items/1.png"
+    ]
+   },
+   {
+    "id": "q30",
+    "query": "pixel art of gold coin",
+    "hit": true,
+    "top": [
+     "보류/western-fps-2d/item/coin.png",
+     "rpg-battle-system/item/19.png",
+     "prehistoric-platformer/items/39.png",
+     "prehistoric-platformer/items/11.png",
+     "prehistoric-platformer/hud/inventory-left.png"
+    ]
+   },
+   {
+    "id": "q31",
+    "query": "pixel art of gem",
+    "hit": true,
+    "top": [
+     "보류/western-fps-2d/item/rubis.png",
+     "medieval-fantasy/items/gold-&-gem/gem-1.png",
+     "보류/space-shooter/shots/2.png",
+     "보류/space-shooter/shots/1.png",
+     "보류/top-down-shooter/characters/turret/base.png"
+    ]
+   },
+   {
+    "id": "q32",
+    "query": "pixel art of treasure chest",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/chest/sprite-sheet-2-127x88.png",
+     "prehistoric-platformer/items/chest.png",
+     "rpg-battle-system/monster/chest.png",
+     "medieval-fantasy/items/gold-chest-close.png",
+     "보류/western-fps-2d/hud/icons/chest.png"
+    ]
+   },
+   {
+    "id": "q33",
+    "query": "pixel art of golden cup trophy",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/26.png",
+     "medieval-fantasy/items/gold-&-gem/gold-cup.png",
+     "prehistoric-platformer/items/1.png",
+     "prehistoric-platformer/items/item.png",
+     "보류/western-fps-2d/hud/ammo-2.png"
+    ]
+   },
+   {
+    "id": "q34",
+    "query": "pixel art of shuriken",
+    "hit": true,
+    "top": [
+     "ninja-adventure/hud/shuriken.png",
+     "ninja-adventure/items/shuriken.png",
+     "보류/western-fps-2d/fx/4.png",
+     "cs5475/hit-sparks/hit-spark-24.png",
+     "cs5475/hit-sparks/hit-spark-32-a.png"
+    ]
+   },
+   {
+    "id": "q35",
+    "query": "pixel art of axe",
+    "hit": true,
+    "top": [
+     "prehistoric-platformer/items/14.png",
+     "보류/western-fps-2d/item/weapons/9-icon.png",
+     "보류/western-fps-2d/hud/icons/flag.png",
+     "medieval-fantasy/items/weapon/5.png",
+     "prehistoric-platformer/items/13.png"
+    ]
+   },
+   {
+    "id": "q36",
+    "query": "pixel art of hammer",
+    "hit": false,
+    "top": [
+     "medieval-fantasy/items/weapon/6.png",
+     "보류/western-fps-2d/hud/icons/flag.png",
+     "prehistoric-platformer/items/14.png",
+     "prehistoric-platformer/items/13.png",
+     "prehistoric-platformer/items/1.png"
+    ]
+   },
+   {
+    "id": "q37",
+    "query": "pixel art of wooden crate",
+    "hit": true,
+    "top": [
+     "보류/western-fps-2d/item/ammo.png",
+     "보류/western-fps-2d/background-elements/water-trough.png",
+     "보류/western-fps-2d/background-elements/3D-wall/wall-texture-3.png",
+     "보류/space-shooter/items/crate-1.png",
+     "보류/western-fps-2d/background-elements/3D-table/table-texture.png"
+    ]
+   },
+   {
+    "id": "q38",
+    "query": "pixel art of dragon",
+    "hit": true,
+    "top": [
+     "medieval-fantasy/monsters/dragon.png",
+     "prehistoric-platformer/monsters/dragon-2.png",
+     "prehistoric-platformer/monsters/pterodactyl-1.png",
+     "rpg-battle-system/monster/dragon/sprite-sheet-258x209 - Copie.png",
+     "medieval-fantasy/items/emblem/4.png"
+    ]
+   },
+   {
+    "id": "q39",
+    "query": "pixel art of skeleton",
+    "hit": true,
+    "top": [
+     "ninja-adventure/characters/faceset/23.png",
+     "ninja-adventure/characters/23.png",
+     "medieval-fantasy/monsters/skeleton.png",
+     "rpg-battle-system/monster/yeti.png",
+     "prehistoric-platformer/items/15.png"
+    ]
+   },
+   {
+    "id": "q40",
+    "query": "pixel art of bat",
+    "hit": true,
+    "top": [
+     "ninja-adventure/weapons/axe.png",
+     "medieval-fantasy/monsters/bat.png",
+     "ninja-adventure/fx/17.png",
+     "ninja-adventure/monsters/13.png",
+     "prehistoric-platformer/items/29.png"
+    ]
+   },
+   {
+    "id": "q41",
+    "query": "pixel art of slime",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/monster/slime/sprite-sheet-2-141x107.png",
+     "ninja-adventure/monsters/7.png",
+     "보류/space-shooter/shots/5.png",
+     "rpg-battle-system/monster/octopus.png",
+     "ninja-adventure/items/food/octopus.png"
+    ]
+   },
+   {
+    "id": "q42",
+    "query": "pixel art of snake",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/monster/snake/sprite-sheet-2-147x94.png",
+     "ninja-adventure/monsters/6.png",
+     "medieval-fantasy/monsters/snake.png",
+     "ninja-adventure/monsters/20.png",
+     "medieval-fantasy/characters/8.png"
+    ]
+   },
+   {
+    "id": "q43",
+    "query": "pixel art of ghost",
+    "hit": false,
+    "top": [
+     "medieval-fantasy/fx/9.png",
+     "ninja-adventure/characters/23.png",
+     "ninja-adventure/monsters/7.png",
+     "rpg-battle-system/item/45.png",
+     "보류/space-shooter/ships/5.png"
+    ]
+   },
+   {
+    "id": "q44",
+    "query": "pixel art of mushroom monster",
+    "hit": true,
+    "top": [
+     "ninja-adventure/monsters/15.png",
+     "medieval-fantasy/characters/6.png",
+     "medieval-fantasy/characters/0-characters.png",
+     "보류/western-fps-2d/hud/facesets/10.png",
+     "rpg-battle-system/monster/mushroom/sprite-sheet-192x163.png"
+    ]
+   },
+   {
+    "id": "q45",
+    "query": "pixel art of tyrannosaurus dinosaur",
+    "hit": true,
+    "top": [
+     "prehistoric-platformer/monsters/tyrannosaurus-2.png",
+     "prehistoric-platformer/monsters/lizard-1.png",
+     "prehistoric-platformer/monsters/mini-tyrannosaurus-1.png",
+     "prehistoric-platformer/monsters/mini-tyrannosaurus-2.png",
+     "ninja-adventure/characters/dog.png"
+    ]
+   },
+   {
+    "id": "q46",
+    "query": "pixel art of wizard character",
+    "hit": true,
+    "top": [
+     "medieval-fantasy/characters/10.png",
+     "medieval-fantasy/characters/9.png",
+     "rpg-battle-system/char/Wizard.png",
+     "rpg-battle-system/char/Wizard/sprite-sheet-161x106.png",
+     "medieval-fantasy/characters/7.png"
+    ]
+   },
+   {
+    "id": "q47",
+    "query": "pixel art of archer character",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/char/bowman/sprite-sheet-b-158x173.png",
+     "rpg-battle-system/char/bowman.png",
+     "ninja-adventure/characters/faceset/17.png",
+     "보류/western-fps-2d/item/weapons/5-in-game.png",
+     "보류/western-fps-2d/characters/18.png"
+    ]
+   },
+   {
+    "id": "q48",
+    "query": "pixel art of paladin knight",
+    "hit": false,
+    "top": [
+     "rpg-battle-system/char/warrior2.png",
+     "medieval-fantasy/background-elements/14.png",
+     "rpg-battle-system/char/warrior/faceset-b.png",
+     "rpg-battle-system/char/warrior2/sprite-sheet-183-123.png",
+     "rpg-battle-system/char/warrior/sprite-sheet-240x104.png"
+    ]
+   },
+   {
+    "id": "q49",
+    "query": "pixel art of wind swirl effect",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/fx/14-b.png",
+     "foozle/Icons/tile009.png",
+     "ninja-adventure/fx/14.png",
+     "ninja-adventure/fx/9.png",
+     "보류/western-fps-2d/fx/smoke-1.png"
+    ]
+   }
+  ]
+ },
+ "D. 한국어 → 번역 → CLIP": {
+  "hit": 0.8367346938775511,
+  "groups": 5.0,
+  "detail": [
+   {
+    "id": "q01",
+    "query": "pixel art of fireball",
+    "hit": true,
+    "top": [
+     "보류/top-down-shooter/weapons/shoot/9.png",
+     "보류/top-down-shooter/effects/explosion.png",
+     "보류/top-down-shooter/effects/4.png",
+     "보류/top-down-shooter/weapons/shoot/8.png",
+     "ninja-adventure/items/fireball.png"
+    ]
+   },
+   {
+    "id": "q02",
+    "query": "pixel art of explosion effect",
+    "hit": true,
+    "top": [
+     "cs5475/hit-sparks/hit-spark-fire-48.png",
+     "cs5475/explosions/explosion-fire-48-b.png",
+     "rpg-battle-system/fx/13.png",
+     "cs5475/explosions/explosion-fire-64-b.png",
+     "cs5475/explosions/explosion-gold-48.png"
+    ]
+   },
+   {
+    "id": "q03",
+    "query": "pixel art of lightning effect",
+    "hit": true,
+    "top": [
+     "보류/backgrounds/layers/83.png",
+     "rpg-battle-system/fx/2.png",
+     "medieval-fantasy/items/element/3.png",
+     "prehistoric-platformer/items/9.png",
+     "보류/space-shooter/shots/8.png"
+    ]
+   },
+   {
+    "id": "q04",
+    "query": "pixel art of green cross heal effect",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/fx/7-b.png",
+     "rpg-battle-system/fx/12-b.png",
+     "cs5475/explosions/explosion-toxic-48.png",
+     "prehistoric-platformer/fx/particles/leaf-3.png",
+     "medieval-fantasy/items/projectile/3.png"
+    ]
+   },
+   {
+    "id": "q05",
+    "query": "pixel art of red cross heal effect",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/fx/7.png",
+     "보류/western-fps-2d/item/cards/little-icon-3.png",
+     "medieval-fantasy/hud/2.png",
+     "보류/western-fps-2d/item/cards/icon-3.png",
+     "보류/western-fps-2d/particles/blood-1.png"
+    ]
+   },
+   {
+    "id": "q06",
+    "query": "pixel art of claw scratch mark",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/fx/10.png",
+     "prehistoric-platformer/items/41.png",
+     "ninja-adventure/fx/20.png",
+     "ninja-adventure/fx/16.png",
+     "보류/top-down-shooter/weapons/shoot/bullets.png"
+    ]
+   },
+   {
+    "id": "q07",
+    "query": "pixel art of sword slash effect",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/fx/5-b.png",
+     "rpg-battle-system/fx/4-b.png",
+     "보류/western-fps-2d/fx/5.png",
+     "ninja-adventure/fx/19.png",
+     "ninja-adventure/fx/6.png"
+    ]
+   },
+   {
+    "id": "q08",
+    "query": "pixel art of purple slicing crescent moon effect",
+    "hit": true,
+    "top": [
+     "보류/space-shooter/backgrounds/moon.png",
+     "rpg-battle-system/fx/4-b.png",
+     "보류/top-down-shooter/weapons/shoot/5.png",
+     "보류/top-down-shooter/weapons/shoot/bullets.png",
+     "보류/space-shooter/shots/9.png"
+    ]
+   },
+   {
+    "id": "q09",
+    "query": "pixel art of smoke effect",
+    "hit": true,
+    "top": [
+     "cs5475/explosions/explosion-frost-64.png",
+     "rpg-battle-system/fx/13.png",
+     "rpg-battle-system/fx/1-b.png",
+     "ninja-adventure/fx/19.png",
+     "보류/backgrounds/layers/61.png"
+    ]
+   },
+   {
+    "id": "q10",
+    "query": "pixel art of water ripple effect",
+    "hit": false,
+    "top": [
+     "보류/space-shooter/effects/shield-1.png",
+     "rpg-battle-system/fx/1-b.png",
+     "보류/backgrounds/layers/74.png",
+     "보류/backgrounds/layers/40.png",
+     "보류/backgrounds/layers/47.png"
+    ]
+   },
+   {
+    "id": "q11",
+    "query": "pixel art of ice effect",
+    "hit": true,
+    "top": [
+     "medieval-fantasy/fx/7.png",
+     "cs5475/hit-sparks/hit-spark-frost-32.png",
+     "cs5475/explosions/explosion-frost-32.png",
+     "prehistoric-platformer/items/27.png",
+     "medieval-fantasy/fx/9.png"
+    ]
+   },
+   {
+    "id": "q12",
+    "query": "pixel art of holy cross light effect",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/fx/12.png",
+     "ninja-adventure/fx/5.png",
+     "보류/western-fps-2d/background-elements/grave-3.png",
+     "prehistoric-platformer/fx/particles/snow-particle-6.png",
+     "medieval-fantasy/fx/10.png"
+    ]
+   },
+   {
+    "id": "q13",
+    "query": "pixel art of glowing circular ring effect",
+    "hit": false,
+    "top": [
+     "ninja-adventure/fx/2.png",
+     "보류/western-fps-2d/item/weapons/bullet-5.png",
+     "보류/top-down-shooter/weapons/shoot/10.png",
+     "보류/western-fps-2d/item/weapons/bullet-2.png",
+     "ninja-adventure/fx/9.png"
+    ]
+   },
+   {
+    "id": "q14",
+    "query": "pixel art of red healing potion",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/10.png",
+     "rpg-battle-system/item/47.png",
+     "ninja-adventure/weapons/hammer.png",
+     "보류/top-down-shooter/effects/alert-sign.png",
+     "medieval-fantasy/items/weapon/4.png"
+    ]
+   },
+   {
+    "id": "q15",
+    "query": "pixel art of blue potion",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/12.png",
+     "foozle/Icons/tile008.png",
+     "rpg-battle-system/item/36.png",
+     "보류/western-fps-2d/background-elements/bottle-2.png",
+     "ninja-adventure/items/water-pot.png"
+    ]
+   },
+   {
+    "id": "q16",
+    "query": "pixel art of helmet",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/1.png",
+     "ninja-adventure/characters/faceset/18.png",
+     "ninja-adventure/characters/18.png",
+     "보류/western-fps-2d/item/weapons/1-in-game.png",
+     "medieval-fantasy/background-elements/15.png"
+    ]
+   },
+   {
+    "id": "q17",
+    "query": "pixel art of armor",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/70.png",
+     "ninja-adventure/characters/faceset/18.png",
+     "rpg-battle-system/item/2.png",
+     "ninja-adventure/characters/15.png",
+     "보류/western-fps-2d/item/weapons/1-in-game.png"
+    ]
+   },
+   {
+    "id": "q18",
+    "query": "pixel art of footwear",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/3.png",
+     "보류/western-fps-2d/item/boot.png",
+     "prehistoric-platformer/fx/particles/wood-particle-2.png",
+     "prehistoric-platformer/items/16.png",
+     "rpg-battle-system/item/54.png"
+    ]
+   },
+   {
+    "id": "q19",
+    "query": "pixel art of dagger",
+    "hit": true,
+    "top": [
+     "보류/western-fps-2d/item/weapons/6-in-game.png",
+     "rpg-battle-system/item/33.png",
+     "보류/western-fps-2d/item/weapons/6-icon.png",
+     "ninja-adventure/fx/6.png",
+     "rpg-battle-system/item/67.png"
+    ]
+   },
+   {
+    "id": "q20",
+    "query": "pixel art of bow",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/34.png",
+     "보류/top-down-shooter/hud/wrench.png",
+     "보류/western-fps-2d/item/weapons/5-in-game.png",
+     "prehistoric-platformer/items/20.png",
+     "rpg-battle-system/item/35.png"
+    ]
+   },
+   {
+    "id": "q21",
+    "query": "pixel art of arrow",
+    "hit": false,
+    "top": [
+     "rpg-battle-system/item/35.png",
+     "보류/western-fps-2d/item/weapons/arrow.png",
+     "ninja-adventure/items/arrow.png",
+     "보류/western-fps-2d/hud/icons/arrow.png",
+     "medieval-fantasy/hud/1.png"
+    ]
+   },
+   {
+    "id": "q22",
+    "query": "pixel art of ring",
+    "hit": false,
+    "top": [
+     "prehistoric-platformer/items/6.png",
+     "ninja-adventure/fx/2.png",
+     "보류/western-fps-2d/item/weapons/bullet-1.png",
+     "medieval-fantasy/items/3.png",
+     "rpg-battle-system/item/39.png"
+    ]
+   },
+   {
+    "id": "q23",
+    "query": "pixel art of necklace",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/39.png",
+     "rpg-battle-system/item/68.png",
+     "rpg-battle-system/item/74.png",
+     "medieval-fantasy/items/3.png",
+     "보류/western-fps-2d/item/horseshoe.png"
+    ]
+   },
+   {
+    "id": "q24",
+    "query": "pixel art of magic book effect",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/62.png",
+     "rpg-battle-system/item/40.png",
+     "foozle/Icons/tile006.png",
+     "prehistoric-platformer/hud/inventory-case.png",
+     "ninja-adventure/items/scroll-thunder.png"
+    ]
+   },
+   {
+    "id": "q25",
+    "query": "pixel art of scroll",
+    "hit": true,
+    "top": [
+     "ninja-adventure/items/scroll-empty.png",
+     "rpg-battle-system/item/25.png",
+     "rpg-battle-system/item/22.png",
+     "보류/western-fps-2d/hud/map-tileset-32x32.png",
+     "보류/top-down-shooter/hud/life-box.png"
+    ]
+   },
+   {
+    "id": "q26",
+    "query": "pixel art of wizard hat",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/44.png",
+     "foozle/Earth_Spike/004.png",
+     "medieval-fantasy/characters/10.png",
+     "medieval-fantasy/characters/9.png",
+     "medieval-fantasy/characters/7.png"
+    ]
+   },
+   {
+    "id": "q27",
+    "query": "pixel art of shield",
+    "hit": true,
+    "top": [
+     "medieval-fantasy/items/emblem/1.png",
+     "medieval-fantasy/items/4.png",
+     "rpg-battle-system/item/66.png",
+     "medieval-fantasy/items/5.png",
+     "rpg-battle-system/item/74.png"
+    ]
+   },
+   {
+    "id": "q28",
+    "query": "pixel art of bread",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/14.png",
+     "보류/western-fps-2d/background-elements/rock-5.png",
+     "ninja-adventure/items/food/beaf.png",
+     "ninja-adventure/items/food/onigiri.png",
+     "보류/space-shooter/shots/12.png"
+    ]
+   },
+   {
+    "id": "q29",
+    "query": "pixel art of key",
+    "hit": true,
+    "top": [
+     "prehistoric-platformer/items/23.png",
+     "보류/western-fps-2d/hud/icons/key.png",
+     "보류/western-fps-2d/item/key-silver.png",
+     "prehistoric-platformer/items/item.png",
+     "prehistoric-platformer/items/1.png"
+    ]
+   },
+   {
+    "id": "q30",
+    "query": "pixel art of gold coin effect",
+    "hit": false,
+    "top": [
+     "보류/western-fps-2d/item/weapons/bullet-1.png",
+     "prehistoric-platformer/hud/inventory-left.png",
+     "prehistoric-platformer/hud/inventory-right.png",
+     "prehistoric-platformer/items/39.png",
+     "ninja-adventure/fx/2.png"
+    ]
+   },
+   {
+    "id": "q31",
+    "query": "pixel art of gem effect",
+    "hit": true,
+    "top": [
+     "보류/space-shooter/shots/2.png",
+     "보류/western-fps-2d/item/rubis.png",
+     "보류/top-down-shooter/characters/turret/base.png",
+     "medieval-fantasy/items/gold-&-gem/gem-1.png",
+     "보류/space-shooter/shots/7.png"
+    ]
+   },
+   {
+    "id": "q32",
+    "query": "pixel art of treasure chest",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/chest/sprite-sheet-2-127x88.png",
+     "prehistoric-platformer/items/chest.png",
+     "rpg-battle-system/monster/chest.png",
+     "medieval-fantasy/items/gold-chest-close.png",
+     "보류/western-fps-2d/hud/icons/chest.png"
+    ]
+   },
+   {
+    "id": "q33",
+    "query": "pixel art of trophy cup",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/26.png",
+     "medieval-fantasy/items/gold-&-gem/gold-cup.png",
+     "prehistoric-platformer/items/1.png",
+     "prehistoric-platformer/items/item.png",
+     "보류/western-fps-2d/hud/ammo-2.png"
+    ]
+   },
+   {
+    "id": "q34",
+    "query": "pixel art of shuriken",
+    "hit": true,
+    "top": [
+     "ninja-adventure/hud/shuriken.png",
+     "ninja-adventure/items/shuriken.png",
+     "보류/western-fps-2d/fx/4.png",
+     "cs5475/hit-sparks/hit-spark-24.png",
+     "cs5475/hit-sparks/hit-spark-32-a.png"
+    ]
+   },
+   {
+    "id": "q35",
+    "query": "pixel art of axe",
+    "hit": true,
+    "top": [
+     "prehistoric-platformer/items/14.png",
+     "보류/western-fps-2d/item/weapons/9-icon.png",
+     "보류/western-fps-2d/hud/icons/flag.png",
+     "medieval-fantasy/items/weapon/5.png",
+     "prehistoric-platformer/items/13.png"
+    ]
+   },
+   {
+    "id": "q36",
+    "query": "pixel art of hammer effect",
+    "hit": false,
+    "top": [
+     "cs5475/hit-sparks/hit-spark-fire-48.png",
+     "medieval-fantasy/items/weapon/6.png",
+     "rpg-battle-system/item/77.png",
+     "prehistoric-platformer/items/14.png",
+     "cs5475/magic/magic-fire-48.png"
+    ]
+   },
+   {
+    "id": "q37",
+    "query": "pixel art of wood crate",
+    "hit": true,
+    "top": [
+     "보류/western-fps-2d/item/ammo.png",
+     "보류/western-fps-2d/background-elements/3D-wall/wall-texture-3.png",
+     "보류/western-fps-2d/background-elements/water-trough.png",
+     "보류/space-shooter/items/crate-1.png",
+     "보류/western-fps-2d/background-elements/3D-wall/wall-texture-1.png"
+    ]
+   },
+   {
+    "id": "q38",
+    "query": "pixel art of dragon",
+    "hit": true,
+    "top": [
+     "medieval-fantasy/monsters/dragon.png",
+     "prehistoric-platformer/monsters/dragon-2.png",
+     "prehistoric-platformer/monsters/pterodactyl-1.png",
+     "rpg-battle-system/monster/dragon/sprite-sheet-258x209 - Copie.png",
+     "medieval-fantasy/items/emblem/4.png"
+    ]
+   },
+   {
+    "id": "q39",
+    "query": "pixel art of skull soldier",
+    "hit": true,
+    "top": [
+     "ninja-adventure/characters/23.png",
+     "medieval-fantasy/monsters/skeleton.png",
+     "ninja-adventure/characters/faceset/23.png",
+     "보류/western-fps-2d/background-elements/explosive-barrel.png",
+     "medieval-fantasy/monsters/king skeleton.png"
+    ]
+   },
+   {
+    "id": "q40",
+    "query": "pixel art of bat",
+    "hit": true,
+    "top": [
+     "ninja-adventure/weapons/axe.png",
+     "medieval-fantasy/monsters/bat.png",
+     "ninja-adventure/fx/17.png",
+     "ninja-adventure/monsters/13.png",
+     "prehistoric-platformer/items/29.png"
+    ]
+   },
+   {
+    "id": "q41",
+    "query": "pixel art of slime",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/monster/slime/sprite-sheet-2-141x107.png",
+     "ninja-adventure/monsters/7.png",
+     "보류/space-shooter/shots/5.png",
+     "rpg-battle-system/monster/octopus.png",
+     "ninja-adventure/items/food/octopus.png"
+    ]
+   },
+   {
+    "id": "q42",
+    "query": "pixel art of snake",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/monster/snake/sprite-sheet-2-147x94.png",
+     "ninja-adventure/monsters/6.png",
+     "medieval-fantasy/monsters/snake.png",
+     "ninja-adventure/monsters/20.png",
+     "medieval-fantasy/characters/8.png"
+    ]
+   },
+   {
+    "id": "q43",
+    "query": "pixel art of ghost",
+    "hit": false,
+    "top": [
+     "medieval-fantasy/fx/9.png",
+     "ninja-adventure/characters/23.png",
+     "ninja-adventure/monsters/7.png",
+     "rpg-battle-system/item/45.png",
+     "보류/space-shooter/ships/5.png"
+    ]
+   },
+   {
+    "id": "q44",
+    "query": "pixel art of mushroom monster",
+    "hit": true,
+    "top": [
+     "ninja-adventure/monsters/15.png",
+     "medieval-fantasy/characters/6.png",
+     "medieval-fantasy/characters/0-characters.png",
+     "보류/western-fps-2d/hud/facesets/10.png",
+     "rpg-battle-system/monster/mushroom/sprite-sheet-192x163.png"
+    ]
+   },
+   {
+    "id": "q45",
+    "query": "pixel art of tyrannosaurus",
+    "hit": true,
+    "top": [
+     "prehistoric-platformer/monsters/tyrannosaurus-2.png",
+     "prehistoric-platformer/monsters/lizard-1.png",
+     "prehistoric-platformer/monsters/mini-tyrannosaurus-1.png",
+     "prehistoric-platformer/monsters/mini-tyrannosaurus-2.png",
+     "ninja-adventure/characters/dog.png"
+    ]
+   },
+   {
+    "id": "q46",
+    "query": "pixel art of mage character",
+    "hit": true,
+    "top": [
+     "medieval-fantasy/characters/9.png",
+     "rpg-battle-system/char/Wizard.png",
+     "medieval-fantasy/characters/10.png",
+     "rpg-battle-system/char/Wizard/sprite-sheet-161x106.png",
+     "rpg-battle-system/char/Wizard/sprite-sheet-b-161x106.png"
+    ]
+   },
+   {
+    "id": "q47",
+    "query": "pixel art of archer shooting arrow",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/char/bowman/sprite-sheet-b-158x173.png",
+     "보류/western-fps-2d/item/weapons/5-in-game.png",
+     "rpg-battle-system/char/bowman.png",
+     "ninja-adventure/items/arrow.png",
+     "보류/western-fps-2d/item/weapons/arrow.png"
+    ]
+   },
+   {
+    "id": "q48",
+    "query": "pixel art of armored knight",
+    "hit": false,
+    "top": [
+     "rpg-battle-system/char/warrior/faceset-b.png",
+     "ninja-adventure/characters/faceset/18.png",
+     "ninja-adventure/characters/15.png",
+     "medieval-fantasy/background-elements/14.png",
+     "ninja-adventure/characters/18.png"
+    ]
+   },
+   {
+    "id": "q49",
+    "query": "pixel art of wind swirl effect",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/fx/14-b.png",
+     "foozle/Icons/tile009.png",
+     "ninja-adventure/fx/14.png",
+     "ninja-adventure/fx/9.png",
+     "보류/western-fps-2d/fx/smoke-1.png"
+    ]
+   }
+  ]
+ },
+ "E. D + 확장(1순위 우선)": {
+  "hit": 0.7959183673469388,
+  "groups": 5.0,
+  "detail": [
+   {
+    "id": "q01",
+    "query": "fireball | burning orb",
+    "hit": true,
+    "top": [
+     "보류/top-down-shooter/weapons/shoot/9.png",
+     "보류/top-down-shooter/effects/explosion.png",
+     "보류/top-down-shooter/effects/4.png",
+     "보류/top-down-shooter/weapons/shoot/8.png",
+     "ninja-adventure/items/fireball.png"
+    ]
+   },
+   {
+    "id": "q02",
+    "query": "explosion effect | explosion | fireworks",
+    "hit": true,
+    "top": [
+     "cs5475/hit-sparks/hit-spark-fire-48.png",
+     "cs5475/explosions/explosion-fire-48-b.png",
+     "rpg-battle-system/fx/13.png",
+     "cs5475/explosions/explosion-fire-64-b.png",
+     "cs5475/explosions/explosion-gold-48.png"
+    ]
+   },
+   {
+    "id": "q03",
+    "query": "lightning effect | spark shock",
+    "hit": true,
+    "top": [
+     "보류/backgrounds/layers/83.png",
+     "rpg-battle-system/fx/2.png",
+     "medieval-fantasy/items/element/3.png",
+     "prehistoric-platformer/items/9.png",
+     "rpg-battle-system/char/mage/sprite-sheet-151x100.png"
+    ]
+   },
+   {
+    "id": "q04",
+    "query": "green cross heal effect | green crossheal effect | healing cross",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/fx/7-b.png",
+     "rpg-battle-system/fx/12-b.png",
+     "cs5475/explosions/explosion-toxic-48.png",
+     "prehistoric-platformer/fx/particles/leaf-3.png",
+     "medieval-fantasy/items/projectile/3.png"
+    ]
+   },
+   {
+    "id": "q05",
+    "query": "red cross heal effect | red cross healing effect",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/fx/7.png",
+     "보류/western-fps-2d/item/cards/little-icon-3.png",
+     "medieval-fantasy/hud/2.png",
+     "보류/western-fps-2d/item/cards/icon-3.png",
+     "보류/western-fps-2d/particles/blood-1.png"
+    ]
+   },
+   {
+    "id": "q06",
+    "query": "claw scratch mark | claw marks | scratch marks",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/fx/10.png",
+     "prehistoric-platformer/items/41.png",
+     "ninja-adventure/fx/20.png",
+     "ninja-adventure/fx/16.png",
+     "보류/top-down-shooter/weapons/shoot/bullets.png"
+    ]
+   },
+   {
+    "id": "q07",
+    "query": "sword slash effect | sword slice effect | blade cut animation",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/fx/5-b.png",
+     "rpg-battle-system/fx/4-b.png",
+     "보류/western-fps-2d/fx/5.png",
+     "ninja-adventure/fx/19.png",
+     "ninja-adventure/fx/6.png"
+    ]
+   },
+   {
+    "id": "q08",
+    "query": "purple slicing crescent moon effect | crescent moon purple slice | purple crescent blade",
+    "hit": true,
+    "top": [
+     "보류/space-shooter/backgrounds/moon.png",
+     "rpg-battle-system/fx/4-b.png",
+     "보류/top-down-shooter/weapons/shoot/bullets.png",
+     "보류/top-down-shooter/weapons/shoot/5.png",
+     "보류/space-shooter/shots/9.png"
+    ]
+   },
+   {
+    "id": "q09",
+    "query": "smoke effect | fog effect",
+    "hit": true,
+    "top": [
+     "cs5475/explosions/explosion-frost-64.png",
+     "rpg-battle-system/fx/13.png",
+     "보류/backgrounds/layers/61.png",
+     "rpg-battle-system/fx/1-b.png",
+     "ninja-adventure/fx/19.png"
+    ]
+   },
+   {
+    "id": "q10",
+    "query": "water ripple effect | wavy water | ripple effect",
+    "hit": false,
+    "top": [
+     "보류/space-shooter/effects/shield-1.png",
+     "rpg-battle-system/fx/1-b.png",
+     "보류/backgrounds/layers/74.png",
+     "보류/backgrounds/layers/40.png",
+     "보류/backgrounds/layers/56.png"
+    ]
+   },
+   {
+    "id": "q11",
+    "query": "ice effect | ice block | frost effect",
+    "hit": true,
+    "top": [
+     "medieval-fantasy/fx/7.png",
+     "cs5475/hit-sparks/hit-spark-frost-32.png",
+     "cs5475/explosions/explosion-frost-32.png",
+     "prehistoric-platformer/items/27.png",
+     "medieval-fantasy/fx/9.png"
+    ]
+   },
+   {
+    "id": "q12",
+    "query": "holy cross light effect | holy cross light | radiant cross effect",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/fx/12.png",
+     "cs5475/hit-sparks/hit-spark-32-a.png",
+     "보류/space-shooter/backgrounds/stars.png",
+     "prehistoric-platformer/fx/particles/snow-particle-6.png",
+     "cs5475/hit-sparks/hit-spark-fire-24.png"
+    ]
+   },
+   {
+    "id": "q13",
+    "query": "glowing circular ring effect",
+    "hit": false,
+    "top": [
+     "ninja-adventure/fx/2.png",
+     "보류/western-fps-2d/item/weapons/bullet-5.png",
+     "보류/top-down-shooter/weapons/shoot/10.png",
+     "보류/western-fps-2d/item/weapons/bullet-2.png",
+     "cs5475/magic/magic-holy-48.png"
+    ]
+   },
+   {
+    "id": "q14",
+    "query": "red healing potion",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/10.png",
+     "rpg-battle-system/item/47.png",
+     "ninja-adventure/weapons/hammer.png",
+     "보류/top-down-shooter/effects/alert-sign.png",
+     "medieval-fantasy/items/weapon/4.png"
+    ]
+   },
+   {
+    "id": "q15",
+    "query": "blue potion | healing potion",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/12.png",
+     "foozle/Icons/tile008.png",
+     "rpg-battle-system/item/36.png",
+     "보류/western-fps-2d/background-elements/bottle-2.png",
+     "ninja-adventure/items/water-pot.png"
+    ]
+   },
+   {
+    "id": "q16",
+    "query": "helmet | armor headpiece",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/1.png",
+     "ninja-adventure/characters/faceset/18.png",
+     "보류/western-fps-2d/item/weapons/1-in-game.png",
+     "rpg-battle-system/item/70.png",
+     "ninja-adventure/characters/18.png"
+    ]
+   },
+   {
+    "id": "q17",
+    "query": "armor | shield | chestplate",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/2.png",
+     "medieval-fantasy/items/emblem/1.png",
+     "rpg-battle-system/item/70.png",
+     "ninja-adventure/items/heart.png",
+     "ninja-adventure/characters/faceset/18.png"
+    ]
+   },
+   {
+    "id": "q18",
+    "query": "footwear | shoe | boot",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/3.png",
+     "보류/western-fps-2d/item/boot.png",
+     "prehistoric-platformer/fx/particles/wood-particle-2.png",
+     "prehistoric-platformer/items/16.png",
+     "rpg-battle-system/item/54.png"
+    ]
+   },
+   {
+    "id": "q19",
+    "query": "dagger | short sword",
+    "hit": true,
+    "top": [
+     "보류/western-fps-2d/item/weapons/6-in-game.png",
+     "rpg-battle-system/item/31.png",
+     "보류/western-fps-2d/item/weapons/6-icon.png",
+     "ninja-adventure/fx/6.png",
+     "rpg-battle-system/item/67.png"
+    ]
+   },
+   {
+    "id": "q20",
+    "query": "bow | arrow | bow effect",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/34.png",
+     "보류/top-down-shooter/hud/wrench.png",
+     "rpg-battle-system/fx/4-b.png",
+     "prehistoric-platformer/items/20.png",
+     "보류/western-fps-2d/item/weapons/5-in-game.png"
+    ]
+   },
+   {
+    "id": "q21",
+    "query": "arrow | window | pane",
+    "hit": false,
+    "top": [
+     "보류/western-fps-2d/background-elements/3D-wall/wall-texture-2.png",
+     "rpg-battle-system/item/35.png",
+     "보류/western-fps-2d/item/weapons/arrow.png",
+     "ninja-adventure/items/arrow.png",
+     "보류/western-fps-2d/hud/icons/arrow.png"
+    ]
+   },
+   {
+    "id": "q22",
+    "query": "ring | jewel",
+    "hit": false,
+    "top": [
+     "prehistoric-platformer/items/6.png",
+     "ninja-adventure/fx/2.png",
+     "보류/western-fps-2d/item/weapons/bullet-1.png",
+     "medieval-fantasy/items/3.png",
+     "rpg-battle-system/item/39.png"
+    ]
+   },
+   {
+    "id": "q23",
+    "query": "necklace | pendant",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/39.png",
+     "rpg-battle-system/item/68.png",
+     "rpg-battle-system/item/74.png",
+     "medieval-fantasy/items/3.png",
+     "보류/western-fps-2d/item/horseshoe.png"
+    ]
+   },
+   {
+    "id": "q24",
+    "query": "magic book effect | magic book | spellbook",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/62.png",
+     "rpg-battle-system/item/40.png",
+     "foozle/Icons/tile006.png",
+     "prehistoric-platformer/hud/inventory-case.png",
+     "ninja-adventure/items/scroll-thunder.png"
+    ]
+   },
+   {
+    "id": "q25",
+    "query": "scroll | parchment",
+    "hit": true,
+    "top": [
+     "ninja-adventure/items/scroll-empty.png",
+     "rpg-battle-system/item/25.png",
+     "rpg-battle-system/item/22.png",
+     "보류/western-fps-2d/hud/map-tileset-32x32.png",
+     "보류/top-down-shooter/hud/life-box.png"
+    ]
+   },
+   {
+    "id": "q26",
+    "query": "wizard hat",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/44.png",
+     "foozle/Earth_Spike/004.png",
+     "medieval-fantasy/characters/10.png",
+     "medieval-fantasy/characters/9.png",
+     "medieval-fantasy/characters/7.png"
+    ]
+   },
+   {
+    "id": "q27",
+    "query": "shield | defender plate",
+    "hit": true,
+    "top": [
+     "medieval-fantasy/items/emblem/1.png",
+     "medieval-fantasy/items/4.png",
+     "rpg-battle-system/item/66.png",
+     "medieval-fantasy/items/5.png",
+     "rpg-battle-system/item/74.png"
+    ]
+   },
+   {
+    "id": "q28",
+    "query": "bread | loaf | slice",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/14.png",
+     "보류/western-fps-2d/background-elements/rock-5.png",
+     "ninja-adventure/items/food/beaf.png",
+     "ninja-adventure/items/food/onigiri.png",
+     "보류/space-shooter/shots/12.png"
+    ]
+   },
+   {
+    "id": "q29",
+    "query": "key | treasure key",
+    "hit": true,
+    "top": [
+     "prehistoric-platformer/items/23.png",
+     "보류/western-fps-2d/hud/icons/key.png",
+     "보류/western-fps-2d/item/key-silver.png",
+     "prehistoric-platformer/items/item.png",
+     "prehistoric-platformer/items/1.png"
+    ]
+   },
+   {
+    "id": "q30",
+    "query": "gold coin effect | gold coin | treasure coin",
+    "hit": false,
+    "top": [
+     "보류/western-fps-2d/item/weapons/bullet-1.png",
+     "prehistoric-platformer/hud/inventory-left.png",
+     "prehistoric-platformer/hud/inventory-right.png",
+     "prehistoric-platformer/items/39.png",
+     "ninja-adventure/fx/2.png"
+    ]
+   },
+   {
+    "id": "q31",
+    "query": "gem effect | gem | jewel",
+    "hit": true,
+    "top": [
+     "보류/space-shooter/shots/2.png",
+     "보류/western-fps-2d/item/rubis.png",
+     "보류/top-down-shooter/characters/turret/base.png",
+     "medieval-fantasy/items/gold-&-gem/gem-1.png",
+     "보류/space-shooter/shots/7.png"
+    ]
+   },
+   {
+    "id": "q32",
+    "query": "treasure chest | chest | loot box",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/chest/sprite-sheet-2-127x88.png",
+     "prehistoric-platformer/items/chest.png",
+     "rpg-battle-system/monster/chest.png",
+     "medieval-fantasy/items/gold-chest-close.png",
+     "보류/western-fps-2d/hud/icons/chest.png"
+    ]
+   },
+   {
+    "id": "q33",
+    "query": "trophy cup | trophy stand",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/26.png",
+     "medieval-fantasy/items/gold-&-gem/gold-cup.png",
+     "보류/western-fps-2d/hud/ammo-2.png",
+     "보류/top-down-shooter/weapons/attach-to-body/2.png",
+     "prehistoric-platformer/items/1.png"
+    ]
+   },
+   {
+    "id": "q34",
+    "query": "shuriken | arrow | projectile",
+    "hit": false,
+    "top": [
+     "보류/top-down-shooter/weapons/shoot/4.png",
+     "보류/western-fps-2d/item/weapons/4-in-game.png",
+     "ninja-adventure/hud/shuriken.png",
+     "prehistoric-platformer/items/5.png",
+     "보류/western-fps-2d/hud/health-bar-box.png"
+    ]
+   },
+   {
+    "id": "q35",
+    "query": "axe | sword",
+    "hit": true,
+    "top": [
+     "prehistoric-platformer/items/14.png",
+     "보류/western-fps-2d/item/weapons/9-icon.png",
+     "보류/western-fps-2d/hud/icons/flag.png",
+     "medieval-fantasy/items/weapon/5.png",
+     "prehistoric-platformer/items/13.png"
+    ]
+   },
+   {
+    "id": "q36",
+    "query": "hammer effect | hammer | smash effect",
+    "hit": false,
+    "top": [
+     "cs5475/hit-sparks/hit-spark-fire-48.png",
+     "medieval-fantasy/items/weapon/6.png",
+     "rpg-battle-system/item/77.png",
+     "prehistoric-platformer/items/14.png",
+     "cs5475/magic/magic-fire-48.png"
+    ]
+   },
+   {
+    "id": "q37",
+    "query": "wood crate | wooden chest",
+    "hit": false,
+    "top": [
+     "보류/western-fps-2d/item/ammo.png",
+     "prehistoric-platformer/items/chest.png",
+     "보류/western-fps-2d/background-elements/3D-wall/wall-texture-3.png",
+     "rpg-battle-system/item/chest/sprite-sheet-2-127x88.png",
+     "보류/western-fps-2d/background-elements/water-trough.png"
+    ]
+   },
+   {
+    "id": "q38",
+    "query": "dragon | fire dragon | winged dragon",
+    "hit": true,
+    "top": [
+     "medieval-fantasy/monsters/dragon.png",
+     "prehistoric-platformer/monsters/dragon-2.png",
+     "prehistoric-platformer/monsters/pterodactyl-1.png",
+     "rpg-battle-system/monster/dragon/sprite-sheet-258x209 - Copie.png",
+     "medieval-fantasy/items/emblem/4.png"
+    ]
+   },
+   {
+    "id": "q39",
+    "query": "skull soldier | bone warrior",
+    "hit": true,
+    "top": [
+     "ninja-adventure/characters/23.png",
+     "rpg-battle-system/monster/yeti.png",
+     "medieval-fantasy/monsters/skeleton.png",
+     "ninja-adventure/characters/faceset/23.png",
+     "보류/western-fps-2d/background-elements/explosive-barrel.png"
+    ]
+   },
+   {
+    "id": "q40",
+    "query": "bat | flying monster",
+    "hit": true,
+    "top": [
+     "ninja-adventure/weapons/axe.png",
+     "medieval-fantasy/monsters/bat.png",
+     "prehistoric-platformer/monsters/pterodactyl-1.png",
+     "prehistoric-platformer/monsters/dragon-2.png",
+     "medieval-fantasy/monsters/dragon.png"
+    ]
+   },
+   {
+    "id": "q41",
+    "query": "slime | gel blob",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/monster/slime/sprite-sheet-2-141x107.png",
+     "medieval-fantasy/monsters/slim.png",
+     "cs5475/explosions/explosion-frost-48.png",
+     "medieval-fantasy/fx/9.png",
+     "ninja-adventure/monsters/18.png"
+    ]
+   },
+   {
+    "id": "q42",
+    "query": "snake | serpent",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/monster/snake/sprite-sheet-2-147x94.png",
+     "ninja-adventure/monsters/6.png",
+     "medieval-fantasy/monsters/snake.png",
+     "ninja-adventure/monsters/20.png",
+     "medieval-fantasy/characters/8.png"
+    ]
+   },
+   {
+    "id": "q43",
+    "query": "ghost | phantom",
+    "hit": false,
+    "top": [
+     "보류/space-shooter/ships/5.png",
+     "medieval-fantasy/fx/9.png",
+     "ninja-adventure/characters/23.png",
+     "ninja-adventure/characters/faceset/13.png",
+     "ninja-adventure/monsters/7.png"
+    ]
+   },
+   {
+    "id": "q44",
+    "query": "mushroom monster | mushroom beast | fungi monster",
+    "hit": true,
+    "top": [
+     "ninja-adventure/monsters/15.png",
+     "medieval-fantasy/characters/0-characters.png",
+     "medieval-fantasy/characters/6.png",
+     "보류/western-fps-2d/hud/facesets/10.png",
+     "rpg-battle-system/monster/mushroom/sprite-sheet-192x163.png"
+    ]
+   },
+   {
+    "id": "q45",
+    "query": "tyrannosaurus | t-rex | dino king",
+    "hit": true,
+    "top": [
+     "prehistoric-platformer/monsters/tyrannosaurus-2.png",
+     "prehistoric-platformer/monsters/lizard-1.png",
+     "prehistoric-platformer/monsters/mini-tyrannosaurus-1.png",
+     "prehistoric-platformer/monsters/mini-tyrannosaurus-2.png",
+     "ninja-adventure/monsters/12.png"
+    ]
+   },
+   {
+    "id": "q46",
+    "query": "mage character | wizard | mage sprite",
+    "hit": true,
+    "top": [
+     "medieval-fantasy/characters/9.png",
+     "rpg-battle-system/char/Wizard.png",
+     "medieval-fantasy/characters/10.png",
+     "rpg-battle-system/char/Wizard/sprite-sheet-161x106.png",
+     "rpg-battle-system/char/Wizard/sprite-sheet-b-161x106.png"
+    ]
+   },
+   {
+    "id": "q47",
+    "query": "archer shooting arrow | archery archer | bowman sprite",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/char/bowman/sprite-sheet-b-158x173.png",
+     "rpg-battle-system/char/bowman.png",
+     "ninja-adventure/characters/faceset/17.png",
+     "보류/western-fps-2d/characters/6.png",
+     "prehistoric-platformer/characters/npc/girl-1.png"
+    ]
+   },
+   {
+    "id": "q48",
+    "query": "armored knight",
+    "hit": false,
+    "top": [
+     "rpg-battle-system/char/warrior/faceset-b.png",
+     "ninja-adventure/characters/faceset/18.png",
+     "ninja-adventure/characters/15.png",
+     "medieval-fantasy/background-elements/14.png",
+     "ninja-adventure/characters/18.png"
+    ]
+   },
+   {
+    "id": "q49",
+    "query": "wind swirl effect | wind whirl | effect spiral",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/fx/14-b.png",
+     "foozle/Icons/tile009.png",
+     "ninja-adventure/fx/14.png",
+     "ninja-adventure/fx/9.png",
+     "보류/western-fps-2d/fx/smoke-1.png"
+    ]
+   }
+  ]
+ },
+ "F. E + 배경 필터": {
+  "hit": 0.8367346938775511,
+  "groups": 5.0,
+  "detail": [
+   {
+    "id": "q01",
+    "query": "fireball | burning orb",
+    "hit": true,
+    "top": [
+     "보류/top-down-shooter/weapons/shoot/9.png",
+     "보류/top-down-shooter/effects/explosion.png",
+     "보류/top-down-shooter/effects/4.png",
+     "보류/top-down-shooter/weapons/shoot/8.png",
+     "ninja-adventure/items/fireball.png"
+    ]
+   },
+   {
+    "id": "q02",
+    "query": "explosion effect | explosion | fireworks",
+    "hit": true,
+    "top": [
+     "cs5475/hit-sparks/hit-spark-fire-48.png",
+     "cs5475/explosions/explosion-fire-48-b.png",
+     "rpg-battle-system/fx/13.png",
+     "cs5475/explosions/explosion-fire-64-b.png",
+     "cs5475/explosions/explosion-gold-48.png"
+    ]
+   },
+   {
+    "id": "q03",
+    "query": "lightning effect | spark shock",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/fx/2.png",
+     "medieval-fantasy/items/element/3.png",
+     "prehistoric-platformer/items/9.png",
+     "rpg-battle-system/char/mage/sprite-sheet-151x100.png",
+     "보류/space-shooter/shots/8.png"
+    ]
+   },
+   {
+    "id": "q04",
+    "query": "green cross heal effect | green crossheal effect | healing cross",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/fx/7-b.png",
+     "rpg-battle-system/fx/12-b.png",
+     "cs5475/explosions/explosion-toxic-48.png",
+     "prehistoric-platformer/fx/particles/leaf-3.png",
+     "medieval-fantasy/items/projectile/3.png"
+    ]
+   },
+   {
+    "id": "q05",
+    "query": "red cross heal effect | red cross healing effect",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/fx/7.png",
+     "보류/western-fps-2d/item/cards/little-icon-3.png",
+     "medieval-fantasy/hud/2.png",
+     "보류/western-fps-2d/item/cards/icon-3.png",
+     "보류/western-fps-2d/particles/blood-1.png"
+    ]
+   },
+   {
+    "id": "q06",
+    "query": "claw scratch mark | claw marks | scratch marks",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/fx/10.png",
+     "prehistoric-platformer/items/41.png",
+     "ninja-adventure/fx/20.png",
+     "ninja-adventure/fx/16.png",
+     "보류/top-down-shooter/weapons/shoot/5.png"
+    ]
+   },
+   {
+    "id": "q07",
+    "query": "sword slash effect | sword slice effect | blade cut animation",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/fx/5-b.png",
+     "rpg-battle-system/fx/4-b.png",
+     "보류/western-fps-2d/fx/5.png",
+     "ninja-adventure/fx/19.png",
+     "ninja-adventure/fx/6.png"
+    ]
+   },
+   {
+    "id": "q08",
+    "query": "purple slicing crescent moon effect | crescent moon purple slice | purple crescent blade",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/fx/4-b.png",
+     "보류/top-down-shooter/weapons/shoot/5.png",
+     "보류/top-down-shooter/weapons/shoot/bullets.png",
+     "보류/space-shooter/shots/9.png",
+     "보류/space-shooter/backgrounds/moon.png"
+    ]
+   },
+   {
+    "id": "q09",
+    "query": "smoke effect | fog effect",
+    "hit": true,
+    "top": [
+     "cs5475/explosions/explosion-frost-64.png",
+     "rpg-battle-system/fx/13.png",
+     "rpg-battle-system/fx/1-b.png",
+     "ninja-adventure/fx/19.png",
+     "prehistoric-platformer/fx/effects/2.png"
+    ]
+   },
+   {
+    "id": "q10",
+    "query": "water ripple effect | wavy water | ripple effect",
+    "hit": true,
+    "top": [
+     "보류/space-shooter/effects/shield-1.png",
+     "rpg-battle-system/fx/1-b.png",
+     "ninja-adventure/fx/14.png",
+     "prehistoric-platformer/fx/effects/water.png",
+     "cs5475/explosions/explosion-frost-32.png"
+    ]
+   },
+   {
+    "id": "q11",
+    "query": "ice effect | ice block | frost effect",
+    "hit": true,
+    "top": [
+     "medieval-fantasy/fx/7.png",
+     "cs5475/hit-sparks/hit-spark-frost-32.png",
+     "cs5475/explosions/explosion-frost-32.png",
+     "prehistoric-platformer/items/27.png",
+     "medieval-fantasy/fx/9.png"
+    ]
+   },
+   {
+    "id": "q12",
+    "query": "holy cross light effect | holy cross light | radiant cross effect",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/fx/12.png",
+     "cs5475/hit-sparks/hit-spark-32-a.png",
+     "prehistoric-platformer/fx/particles/snow-particle-6.png",
+     "cs5475/hit-sparks/hit-spark-fire-24.png",
+     "cs5475/hit-sparks/hit-spark-24.png"
+    ]
+   },
+   {
+    "id": "q13",
+    "query": "glowing circular ring effect",
+    "hit": false,
+    "top": [
+     "ninja-adventure/fx/2.png",
+     "보류/western-fps-2d/item/weapons/bullet-5.png",
+     "보류/top-down-shooter/weapons/shoot/10.png",
+     "보류/western-fps-2d/item/weapons/bullet-2.png",
+     "cs5475/magic/magic-holy-48.png"
+    ]
+   },
+   {
+    "id": "q14",
+    "query": "red healing potion",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/10.png",
+     "rpg-battle-system/item/47.png",
+     "ninja-adventure/weapons/hammer.png",
+     "보류/top-down-shooter/effects/alert-sign.png",
+     "medieval-fantasy/items/weapon/4.png"
+    ]
+   },
+   {
+    "id": "q15",
+    "query": "blue potion | healing potion",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/12.png",
+     "foozle/Icons/tile008.png",
+     "rpg-battle-system/item/36.png",
+     "보류/western-fps-2d/background-elements/bottle-2.png",
+     "ninja-adventure/items/water-pot.png"
+    ]
+   },
+   {
+    "id": "q16",
+    "query": "helmet | armor headpiece",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/1.png",
+     "ninja-adventure/characters/faceset/18.png",
+     "보류/western-fps-2d/item/weapons/1-in-game.png",
+     "rpg-battle-system/item/70.png",
+     "ninja-adventure/characters/18.png"
+    ]
+   },
+   {
+    "id": "q17",
+    "query": "armor | shield | chestplate",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/2.png",
+     "medieval-fantasy/items/emblem/1.png",
+     "rpg-battle-system/item/70.png",
+     "ninja-adventure/items/heart.png",
+     "ninja-adventure/characters/faceset/18.png"
+    ]
+   },
+   {
+    "id": "q18",
+    "query": "footwear | shoe | boot",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/3.png",
+     "보류/western-fps-2d/item/boot.png",
+     "prehistoric-platformer/fx/particles/wood-particle-2.png",
+     "prehistoric-platformer/items/16.png",
+     "rpg-battle-system/item/54.png"
+    ]
+   },
+   {
+    "id": "q19",
+    "query": "dagger | short sword",
+    "hit": true,
+    "top": [
+     "보류/western-fps-2d/item/weapons/6-in-game.png",
+     "rpg-battle-system/item/31.png",
+     "보류/western-fps-2d/item/weapons/6-icon.png",
+     "ninja-adventure/fx/6.png",
+     "rpg-battle-system/item/67.png"
+    ]
+   },
+   {
+    "id": "q20",
+    "query": "bow | arrow | bow effect",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/34.png",
+     "보류/top-down-shooter/hud/wrench.png",
+     "rpg-battle-system/fx/4-b.png",
+     "prehistoric-platformer/items/20.png",
+     "보류/western-fps-2d/item/weapons/5-in-game.png"
+    ]
+   },
+   {
+    "id": "q21",
+    "query": "arrow | window | pane",
+    "hit": false,
+    "top": [
+     "rpg-battle-system/item/35.png",
+     "보류/western-fps-2d/item/weapons/arrow.png",
+     "ninja-adventure/items/arrow.png",
+     "보류/western-fps-2d/hud/icons/arrow.png",
+     "medieval-fantasy/hud/1.png"
+    ]
+   },
+   {
+    "id": "q22",
+    "query": "ring | jewel",
+    "hit": false,
+    "top": [
+     "prehistoric-platformer/items/6.png",
+     "ninja-adventure/fx/2.png",
+     "보류/western-fps-2d/item/weapons/bullet-1.png",
+     "medieval-fantasy/items/3.png",
+     "rpg-battle-system/item/39.png"
+    ]
+   },
+   {
+    "id": "q23",
+    "query": "necklace | pendant",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/39.png",
+     "rpg-battle-system/item/68.png",
+     "rpg-battle-system/item/74.png",
+     "medieval-fantasy/items/3.png",
+     "보류/western-fps-2d/item/horseshoe.png"
+    ]
+   },
+   {
+    "id": "q24",
+    "query": "magic book effect | magic book | spellbook",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/62.png",
+     "rpg-battle-system/item/40.png",
+     "foozle/Icons/tile006.png",
+     "prehistoric-platformer/hud/inventory-case.png",
+     "ninja-adventure/items/scroll-thunder.png"
+    ]
+   },
+   {
+    "id": "q25",
+    "query": "scroll | parchment",
+    "hit": true,
+    "top": [
+     "ninja-adventure/items/scroll-empty.png",
+     "rpg-battle-system/item/25.png",
+     "rpg-battle-system/item/22.png",
+     "보류/top-down-shooter/hud/life-box.png",
+     "prehistoric-platformer/hud/inventory-left.png"
+    ]
+   },
+   {
+    "id": "q26",
+    "query": "wizard hat",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/44.png",
+     "foozle/Earth_Spike/004.png",
+     "medieval-fantasy/characters/10.png",
+     "medieval-fantasy/characters/9.png",
+     "medieval-fantasy/characters/7.png"
+    ]
+   },
+   {
+    "id": "q27",
+    "query": "shield | defender plate",
+    "hit": true,
+    "top": [
+     "medieval-fantasy/items/emblem/1.png",
+     "medieval-fantasy/items/4.png",
+     "rpg-battle-system/item/66.png",
+     "medieval-fantasy/items/5.png",
+     "rpg-battle-system/item/74.png"
+    ]
+   },
+   {
+    "id": "q28",
+    "query": "bread | loaf | slice",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/14.png",
+     "보류/western-fps-2d/background-elements/rock-5.png",
+     "ninja-adventure/items/food/beaf.png",
+     "ninja-adventure/items/food/onigiri.png",
+     "보류/space-shooter/shots/12.png"
+    ]
+   },
+   {
+    "id": "q29",
+    "query": "key | treasure key",
+    "hit": true,
+    "top": [
+     "prehistoric-platformer/items/23.png",
+     "보류/western-fps-2d/hud/icons/key.png",
+     "보류/western-fps-2d/item/key-silver.png",
+     "prehistoric-platformer/items/1.png",
+     "prehistoric-platformer/items/item.png"
+    ]
+   },
+   {
+    "id": "q30",
+    "query": "gold coin effect | gold coin | treasure coin",
+    "hit": false,
+    "top": [
+     "보류/western-fps-2d/item/weapons/bullet-1.png",
+     "prehistoric-platformer/hud/inventory-left.png",
+     "prehistoric-platformer/hud/inventory-right.png",
+     "prehistoric-platformer/items/39.png",
+     "ninja-adventure/fx/2.png"
+    ]
+   },
+   {
+    "id": "q31",
+    "query": "gem effect | gem | jewel",
+    "hit": true,
+    "top": [
+     "보류/space-shooter/shots/2.png",
+     "보류/western-fps-2d/item/rubis.png",
+     "보류/top-down-shooter/characters/turret/base.png",
+     "medieval-fantasy/items/gold-&-gem/gem-1.png",
+     "보류/space-shooter/shots/7.png"
+    ]
+   },
+   {
+    "id": "q32",
+    "query": "treasure chest | chest | loot box",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/chest/sprite-sheet-2-127x88.png",
+     "prehistoric-platformer/items/chest.png",
+     "rpg-battle-system/monster/chest.png",
+     "medieval-fantasy/items/gold-chest-close.png",
+     "보류/western-fps-2d/hud/icons/chest.png"
+    ]
+   },
+   {
+    "id": "q33",
+    "query": "trophy cup | trophy stand",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/26.png",
+     "medieval-fantasy/items/gold-&-gem/gold-cup.png",
+     "보류/western-fps-2d/hud/ammo-2.png",
+     "보류/top-down-shooter/weapons/attach-to-body/2.png",
+     "prehistoric-platformer/items/item.png"
+    ]
+   },
+   {
+    "id": "q34",
+    "query": "shuriken | arrow | projectile",
+    "hit": false,
+    "top": [
+     "보류/top-down-shooter/weapons/shoot/4.png",
+     "보류/western-fps-2d/item/weapons/4-in-game.png",
+     "ninja-adventure/hud/shuriken.png",
+     "prehistoric-platformer/items/5.png",
+     "보류/western-fps-2d/hud/health-bar-box.png"
+    ]
+   },
+   {
+    "id": "q35",
+    "query": "axe | sword",
+    "hit": true,
+    "top": [
+     "prehistoric-platformer/items/14.png",
+     "보류/western-fps-2d/item/weapons/9-icon.png",
+     "보류/western-fps-2d/hud/icons/flag.png",
+     "medieval-fantasy/items/weapon/5.png",
+     "prehistoric-platformer/items/13.png"
+    ]
+   },
+   {
+    "id": "q36",
+    "query": "hammer effect | hammer | smash effect",
+    "hit": false,
+    "top": [
+     "cs5475/hit-sparks/hit-spark-fire-48.png",
+     "medieval-fantasy/items/weapon/6.png",
+     "rpg-battle-system/item/77.png",
+     "prehistoric-platformer/items/14.png",
+     "cs5475/magic/magic-fire-48.png"
+    ]
+   },
+   {
+    "id": "q37",
+    "query": "wood crate | wooden chest",
+    "hit": true,
+    "top": [
+     "보류/western-fps-2d/item/ammo.png",
+     "prehistoric-platformer/items/chest.png",
+     "rpg-battle-system/item/chest/sprite-sheet-2-127x88.png",
+     "보류/western-fps-2d/background-elements/water-trough.png",
+     "보류/space-shooter/items/crate-1.png"
+    ]
+   },
+   {
+    "id": "q38",
+    "query": "dragon | fire dragon | winged dragon",
+    "hit": true,
+    "top": [
+     "medieval-fantasy/monsters/dragon.png",
+     "prehistoric-platformer/monsters/dragon-2.png",
+     "prehistoric-platformer/monsters/pterodactyl-1.png",
+     "rpg-battle-system/monster/dragon/sprite-sheet-258x209 - Copie.png",
+     "medieval-fantasy/items/emblem/4.png"
+    ]
+   },
+   {
+    "id": "q39",
+    "query": "skull soldier | bone warrior",
+    "hit": true,
+    "top": [
+     "ninja-adventure/characters/23.png",
+     "rpg-battle-system/monster/yeti.png",
+     "medieval-fantasy/monsters/skeleton.png",
+     "ninja-adventure/characters/faceset/23.png",
+     "보류/western-fps-2d/background-elements/explosive-barrel.png"
+    ]
+   },
+   {
+    "id": "q40",
+    "query": "bat | flying monster",
+    "hit": true,
+    "top": [
+     "ninja-adventure/weapons/axe.png",
+     "medieval-fantasy/monsters/bat.png",
+     "prehistoric-platformer/monsters/pterodactyl-1.png",
+     "prehistoric-platformer/monsters/dragon-2.png",
+     "medieval-fantasy/monsters/dragon.png"
+    ]
+   },
+   {
+    "id": "q41",
+    "query": "slime | gel blob",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/monster/slime/sprite-sheet-2-141x107.png",
+     "medieval-fantasy/monsters/slim.png",
+     "cs5475/explosions/explosion-frost-48.png",
+     "medieval-fantasy/fx/9.png",
+     "ninja-adventure/monsters/18.png"
+    ]
+   },
+   {
+    "id": "q42",
+    "query": "snake | serpent",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/monster/snake/sprite-sheet-2-147x94.png",
+     "ninja-adventure/monsters/6.png",
+     "medieval-fantasy/monsters/snake.png",
+     "ninja-adventure/monsters/20.png",
+     "medieval-fantasy/characters/8.png"
+    ]
+   },
+   {
+    "id": "q43",
+    "query": "ghost | phantom",
+    "hit": false,
+    "top": [
+     "보류/space-shooter/ships/5.png",
+     "medieval-fantasy/fx/9.png",
+     "ninja-adventure/characters/23.png",
+     "ninja-adventure/characters/faceset/13.png",
+     "ninja-adventure/monsters/7.png"
+    ]
+   },
+   {
+    "id": "q44",
+    "query": "mushroom monster | mushroom beast | fungi monster",
+    "hit": true,
+    "top": [
+     "ninja-adventure/monsters/15.png",
+     "medieval-fantasy/characters/0-characters.png",
+     "medieval-fantasy/characters/6.png",
+     "보류/western-fps-2d/hud/facesets/10.png",
+     "rpg-battle-system/monster/mushroom/sprite-sheet-192x163.png"
+    ]
+   },
+   {
+    "id": "q45",
+    "query": "tyrannosaurus | t-rex | dino king",
+    "hit": true,
+    "top": [
+     "prehistoric-platformer/monsters/tyrannosaurus-2.png",
+     "prehistoric-platformer/monsters/lizard-1.png",
+     "prehistoric-platformer/monsters/mini-tyrannosaurus-1.png",
+     "prehistoric-platformer/monsters/mini-tyrannosaurus-2.png",
+     "ninja-adventure/monsters/12.png"
+    ]
+   },
+   {
+    "id": "q46",
+    "query": "mage character | wizard | mage sprite",
+    "hit": true,
+    "top": [
+     "medieval-fantasy/characters/9.png",
+     "rpg-battle-system/char/Wizard.png",
+     "medieval-fantasy/characters/10.png",
+     "rpg-battle-system/char/Wizard/sprite-sheet-161x106.png",
+     "rpg-battle-system/char/Wizard/sprite-sheet-b-161x106.png"
+    ]
+   },
+   {
+    "id": "q47",
+    "query": "archer shooting arrow | archery archer | bowman sprite",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/char/bowman/sprite-sheet-b-158x173.png",
+     "rpg-battle-system/char/bowman.png",
+     "ninja-adventure/characters/faceset/17.png",
+     "보류/western-fps-2d/characters/6.png",
+     "prehistoric-platformer/characters/npc/girl-1.png"
+    ]
+   },
+   {
+    "id": "q48",
+    "query": "armored knight",
+    "hit": false,
+    "top": [
+     "rpg-battle-system/char/warrior/faceset-b.png",
+     "ninja-adventure/characters/faceset/18.png",
+     "ninja-adventure/characters/15.png",
+     "medieval-fantasy/background-elements/14.png",
+     "ninja-adventure/characters/18.png"
+    ]
+   },
+   {
+    "id": "q49",
+    "query": "wind swirl effect | wind whirl | effect spiral",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/fx/14-b.png",
+     "foozle/Icons/tile009.png",
+     "ninja-adventure/fx/14.png",
+     "ninja-adventure/fx/9.png",
+     "보류/western-fps-2d/fx/smoke-1.png"
+    ]
+   }
+  ]
+ },
+ "G. F + 색 보정": {
+  "hit": 0.8571428571428571,
+  "groups": 5.0,
+  "detail": [
+   {
+    "id": "q01",
+    "query": "fireball | burning orb",
+    "hit": true,
+    "top": [
+     "보류/top-down-shooter/weapons/shoot/9.png",
+     "보류/top-down-shooter/effects/explosion.png",
+     "보류/top-down-shooter/effects/4.png",
+     "보류/top-down-shooter/weapons/shoot/8.png",
+     "ninja-adventure/items/fireball.png"
+    ]
+   },
+   {
+    "id": "q02",
+    "query": "explosion effect | explosion | fireworks",
+    "hit": true,
+    "top": [
+     "cs5475/hit-sparks/hit-spark-fire-48.png",
+     "cs5475/explosions/explosion-fire-48-b.png",
+     "rpg-battle-system/fx/13.png",
+     "cs5475/explosions/explosion-fire-64-b.png",
+     "cs5475/explosions/explosion-gold-48.png"
+    ]
+   },
+   {
+    "id": "q03",
+    "query": "lightning effect | spark shock",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/fx/2.png",
+     "medieval-fantasy/items/element/3.png",
+     "prehistoric-platformer/items/9.png",
+     "rpg-battle-system/char/mage/sprite-sheet-151x100.png",
+     "보류/space-shooter/shots/8.png"
+    ]
+   },
+   {
+    "id": "q04",
+    "query": "green cross heal effect | green crossheal effect | healing cross [색:green]",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/fx/7-b.png",
+     "cs5475/explosions/explosion-toxic-48.png",
+     "prehistoric-platformer/fx/particles/leaf-3.png",
+     "medieval-fantasy/items/projectile/3.png",
+     "cs5475/explosions/explosion-toxic-64.png"
+    ]
+   },
+   {
+    "id": "q05",
+    "query": "red cross heal effect | red cross healing effect [색:red]",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/fx/7.png",
+     "보류/western-fps-2d/item/cards/little-icon-3.png",
+     "보류/western-fps-2d/item/cards/icon-3.png",
+     "보류/western-fps-2d/particles/blood-1.png",
+     "medieval-fantasy/hud/2.png"
+    ]
+   },
+   {
+    "id": "q06",
+    "query": "claw scratch mark | claw marks | scratch marks",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/fx/10.png",
+     "prehistoric-platformer/items/41.png",
+     "ninja-adventure/fx/20.png",
+     "ninja-adventure/fx/16.png",
+     "보류/top-down-shooter/weapons/shoot/5.png"
+    ]
+   },
+   {
+    "id": "q07",
+    "query": "sword slash effect | sword slice effect | blade cut animation",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/fx/5-b.png",
+     "rpg-battle-system/fx/4-b.png",
+     "보류/western-fps-2d/fx/5.png",
+     "ninja-adventure/fx/19.png",
+     "ninja-adventure/fx/6.png"
+    ]
+   },
+   {
+    "id": "q08",
+    "query": "purple slicing crescent moon effect | crescent moon purple slice | purple crescent blade [색:purple]",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/fx/4-b.png",
+     "보류/top-down-shooter/weapons/shoot/5.png",
+     "보류/top-down-shooter/weapons/shoot/bullets.png",
+     "보류/space-shooter/effects/shield-2.png",
+     "보류/space-shooter/shots/9.png"
+    ]
+   },
+   {
+    "id": "q09",
+    "query": "smoke effect | fog effect",
+    "hit": true,
+    "top": [
+     "cs5475/explosions/explosion-frost-64.png",
+     "rpg-battle-system/fx/13.png",
+     "rpg-battle-system/fx/1-b.png",
+     "ninja-adventure/fx/19.png",
+     "prehistoric-platformer/fx/effects/2.png"
+    ]
+   },
+   {
+    "id": "q10",
+    "query": "water ripple effect | wavy water | ripple effect",
+    "hit": true,
+    "top": [
+     "보류/space-shooter/effects/shield-1.png",
+     "rpg-battle-system/fx/1-b.png",
+     "ninja-adventure/fx/14.png",
+     "prehistoric-platformer/fx/effects/water.png",
+     "cs5475/explosions/explosion-frost-32.png"
+    ]
+   },
+   {
+    "id": "q11",
+    "query": "ice effect | ice block | frost effect",
+    "hit": true,
+    "top": [
+     "medieval-fantasy/fx/7.png",
+     "cs5475/hit-sparks/hit-spark-frost-32.png",
+     "cs5475/explosions/explosion-frost-32.png",
+     "prehistoric-platformer/items/27.png",
+     "medieval-fantasy/fx/9.png"
+    ]
+   },
+   {
+    "id": "q12",
+    "query": "holy cross light effect | holy cross light | radiant cross effect",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/fx/12.png",
+     "cs5475/hit-sparks/hit-spark-32-a.png",
+     "prehistoric-platformer/fx/particles/snow-particle-6.png",
+     "cs5475/hit-sparks/hit-spark-fire-24.png",
+     "cs5475/hit-sparks/hit-spark-24.png"
+    ]
+   },
+   {
+    "id": "q13",
+    "query": "glowing circular ring effect",
+    "hit": false,
+    "top": [
+     "ninja-adventure/fx/2.png",
+     "보류/western-fps-2d/item/weapons/bullet-5.png",
+     "보류/top-down-shooter/weapons/shoot/10.png",
+     "보류/western-fps-2d/item/weapons/bullet-2.png",
+     "cs5475/magic/magic-holy-48.png"
+    ]
+   },
+   {
+    "id": "q14",
+    "query": "red healing potion [색:red]",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/10.png",
+     "rpg-battle-system/item/47.png",
+     "ninja-adventure/weapons/hammer.png",
+     "보류/top-down-shooter/effects/alert-sign.png",
+     "보류/western-fps-2d/background-elements/jar-2.png"
+    ]
+   },
+   {
+    "id": "q15",
+    "query": "blue potion | healing potion [색:blue]",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/12.png",
+     "보류/western-fps-2d/background-elements/bottle-2.png",
+     "medieval-fantasy/items/projectile/2.png",
+     "medieval-fantasy/items/element/2.png",
+     "foozle/Icons/tile008.png"
+    ]
+   },
+   {
+    "id": "q16",
+    "query": "helmet | armor headpiece",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/1.png",
+     "ninja-adventure/characters/faceset/18.png",
+     "보류/western-fps-2d/item/weapons/1-in-game.png",
+     "rpg-battle-system/item/70.png",
+     "ninja-adventure/characters/18.png"
+    ]
+   },
+   {
+    "id": "q17",
+    "query": "armor | shield | chestplate",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/2.png",
+     "medieval-fantasy/items/emblem/1.png",
+     "rpg-battle-system/item/70.png",
+     "ninja-adventure/items/heart.png",
+     "ninja-adventure/characters/faceset/18.png"
+    ]
+   },
+   {
+    "id": "q18",
+    "query": "footwear | shoe | boot",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/3.png",
+     "보류/western-fps-2d/item/boot.png",
+     "prehistoric-platformer/fx/particles/wood-particle-2.png",
+     "prehistoric-platformer/items/16.png",
+     "rpg-battle-system/item/54.png"
+    ]
+   },
+   {
+    "id": "q19",
+    "query": "dagger | short sword",
+    "hit": true,
+    "top": [
+     "보류/western-fps-2d/item/weapons/6-in-game.png",
+     "rpg-battle-system/item/31.png",
+     "보류/western-fps-2d/item/weapons/6-icon.png",
+     "ninja-adventure/fx/6.png",
+     "rpg-battle-system/item/67.png"
+    ]
+   },
+   {
+    "id": "q20",
+    "query": "bow | arrow | bow effect",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/34.png",
+     "보류/top-down-shooter/hud/wrench.png",
+     "rpg-battle-system/fx/4-b.png",
+     "prehistoric-platformer/items/20.png",
+     "보류/western-fps-2d/item/weapons/5-in-game.png"
+    ]
+   },
+   {
+    "id": "q21",
+    "query": "arrow | window | pane",
+    "hit": false,
+    "top": [
+     "rpg-battle-system/item/35.png",
+     "보류/western-fps-2d/item/weapons/arrow.png",
+     "ninja-adventure/items/arrow.png",
+     "보류/western-fps-2d/hud/icons/arrow.png",
+     "medieval-fantasy/hud/1.png"
+    ]
+   },
+   {
+    "id": "q22",
+    "query": "ring | jewel",
+    "hit": false,
+    "top": [
+     "prehistoric-platformer/items/6.png",
+     "ninja-adventure/fx/2.png",
+     "보류/western-fps-2d/item/weapons/bullet-1.png",
+     "medieval-fantasy/items/3.png",
+     "rpg-battle-system/item/39.png"
+    ]
+   },
+   {
+    "id": "q23",
+    "query": "necklace | pendant",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/39.png",
+     "rpg-battle-system/item/68.png",
+     "rpg-battle-system/item/74.png",
+     "medieval-fantasy/items/3.png",
+     "보류/western-fps-2d/item/horseshoe.png"
+    ]
+   },
+   {
+    "id": "q24",
+    "query": "magic book effect | magic book | spellbook",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/62.png",
+     "rpg-battle-system/item/40.png",
+     "foozle/Icons/tile006.png",
+     "prehistoric-platformer/hud/inventory-case.png",
+     "ninja-adventure/items/scroll-thunder.png"
+    ]
+   },
+   {
+    "id": "q25",
+    "query": "scroll | parchment",
+    "hit": true,
+    "top": [
+     "ninja-adventure/items/scroll-empty.png",
+     "rpg-battle-system/item/25.png",
+     "rpg-battle-system/item/22.png",
+     "보류/top-down-shooter/hud/life-box.png",
+     "prehistoric-platformer/hud/inventory-left.png"
+    ]
+   },
+   {
+    "id": "q26",
+    "query": "wizard hat",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/44.png",
+     "foozle/Earth_Spike/004.png",
+     "medieval-fantasy/characters/10.png",
+     "medieval-fantasy/characters/9.png",
+     "medieval-fantasy/characters/7.png"
+    ]
+   },
+   {
+    "id": "q27",
+    "query": "shield | defender plate",
+    "hit": true,
+    "top": [
+     "medieval-fantasy/items/emblem/1.png",
+     "medieval-fantasy/items/4.png",
+     "rpg-battle-system/item/66.png",
+     "medieval-fantasy/items/5.png",
+     "rpg-battle-system/item/74.png"
+    ]
+   },
+   {
+    "id": "q28",
+    "query": "bread | loaf | slice",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/14.png",
+     "보류/western-fps-2d/background-elements/rock-5.png",
+     "ninja-adventure/items/food/beaf.png",
+     "ninja-adventure/items/food/onigiri.png",
+     "보류/space-shooter/shots/12.png"
+    ]
+   },
+   {
+    "id": "q29",
+    "query": "key | treasure key",
+    "hit": true,
+    "top": [
+     "prehistoric-platformer/items/23.png",
+     "보류/western-fps-2d/hud/icons/key.png",
+     "보류/western-fps-2d/item/key-silver.png",
+     "prehistoric-platformer/items/1.png",
+     "prehistoric-platformer/items/item.png"
+    ]
+   },
+   {
+    "id": "q30",
+    "query": "gold coin effect | gold coin | treasure coin [색:gold]",
+    "hit": true,
+    "top": [
+     "보류/western-fps-2d/item/weapons/bullet-1.png",
+     "ninja-adventure/fx/2.png",
+     "prehistoric-platformer/items/39.png",
+     "보류/western-fps-2d/item/coin.png",
+     "rpg-battle-system/item/19.png"
+    ]
+   },
+   {
+    "id": "q31",
+    "query": "gem effect | gem | jewel",
+    "hit": true,
+    "top": [
+     "보류/space-shooter/shots/2.png",
+     "보류/western-fps-2d/item/rubis.png",
+     "보류/top-down-shooter/characters/turret/base.png",
+     "medieval-fantasy/items/gold-&-gem/gem-1.png",
+     "보류/space-shooter/shots/7.png"
+    ]
+   },
+   {
+    "id": "q32",
+    "query": "treasure chest | chest | loot box",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/chest/sprite-sheet-2-127x88.png",
+     "prehistoric-platformer/items/chest.png",
+     "rpg-battle-system/monster/chest.png",
+     "medieval-fantasy/items/gold-chest-close.png",
+     "보류/western-fps-2d/hud/icons/chest.png"
+    ]
+   },
+   {
+    "id": "q33",
+    "query": "trophy cup | trophy stand",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/26.png",
+     "medieval-fantasy/items/gold-&-gem/gold-cup.png",
+     "보류/western-fps-2d/hud/ammo-2.png",
+     "보류/top-down-shooter/weapons/attach-to-body/2.png",
+     "prehistoric-platformer/items/item.png"
+    ]
+   },
+   {
+    "id": "q34",
+    "query": "shuriken | arrow | projectile",
+    "hit": false,
+    "top": [
+     "보류/top-down-shooter/weapons/shoot/4.png",
+     "보류/western-fps-2d/item/weapons/4-in-game.png",
+     "ninja-adventure/hud/shuriken.png",
+     "prehistoric-platformer/items/5.png",
+     "보류/western-fps-2d/hud/health-bar-box.png"
+    ]
+   },
+   {
+    "id": "q35",
+    "query": "axe | sword",
+    "hit": true,
+    "top": [
+     "prehistoric-platformer/items/14.png",
+     "보류/western-fps-2d/item/weapons/9-icon.png",
+     "보류/western-fps-2d/hud/icons/flag.png",
+     "medieval-fantasy/items/weapon/5.png",
+     "prehistoric-platformer/items/13.png"
+    ]
+   },
+   {
+    "id": "q36",
+    "query": "hammer effect | hammer | smash effect",
+    "hit": false,
+    "top": [
+     "cs5475/hit-sparks/hit-spark-fire-48.png",
+     "medieval-fantasy/items/weapon/6.png",
+     "rpg-battle-system/item/77.png",
+     "prehistoric-platformer/items/14.png",
+     "cs5475/magic/magic-fire-48.png"
+    ]
+   },
+   {
+    "id": "q37",
+    "query": "wood crate | wooden chest",
+    "hit": true,
+    "top": [
+     "보류/western-fps-2d/item/ammo.png",
+     "prehistoric-platformer/items/chest.png",
+     "rpg-battle-system/item/chest/sprite-sheet-2-127x88.png",
+     "보류/western-fps-2d/background-elements/water-trough.png",
+     "보류/space-shooter/items/crate-1.png"
+    ]
+   },
+   {
+    "id": "q38",
+    "query": "dragon | fire dragon | winged dragon",
+    "hit": true,
+    "top": [
+     "medieval-fantasy/monsters/dragon.png",
+     "prehistoric-platformer/monsters/dragon-2.png",
+     "prehistoric-platformer/monsters/pterodactyl-1.png",
+     "rpg-battle-system/monster/dragon/sprite-sheet-258x209 - Copie.png",
+     "medieval-fantasy/items/emblem/4.png"
+    ]
+   },
+   {
+    "id": "q39",
+    "query": "skull soldier | bone warrior",
+    "hit": true,
+    "top": [
+     "ninja-adventure/characters/23.png",
+     "rpg-battle-system/monster/yeti.png",
+     "medieval-fantasy/monsters/skeleton.png",
+     "ninja-adventure/characters/faceset/23.png",
+     "보류/western-fps-2d/background-elements/explosive-barrel.png"
+    ]
+   },
+   {
+    "id": "q40",
+    "query": "bat | flying monster",
+    "hit": true,
+    "top": [
+     "ninja-adventure/weapons/axe.png",
+     "medieval-fantasy/monsters/bat.png",
+     "prehistoric-platformer/monsters/pterodactyl-1.png",
+     "prehistoric-platformer/monsters/dragon-2.png",
+     "medieval-fantasy/monsters/dragon.png"
+    ]
+   },
+   {
+    "id": "q41",
+    "query": "slime | gel blob",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/monster/slime/sprite-sheet-2-141x107.png",
+     "medieval-fantasy/monsters/slim.png",
+     "cs5475/explosions/explosion-frost-48.png",
+     "medieval-fantasy/fx/9.png",
+     "ninja-adventure/monsters/18.png"
+    ]
+   },
+   {
+    "id": "q42",
+    "query": "snake | serpent",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/monster/snake/sprite-sheet-2-147x94.png",
+     "ninja-adventure/monsters/6.png",
+     "medieval-fantasy/monsters/snake.png",
+     "ninja-adventure/monsters/20.png",
+     "medieval-fantasy/characters/8.png"
+    ]
+   },
+   {
+    "id": "q43",
+    "query": "ghost | phantom",
+    "hit": false,
+    "top": [
+     "보류/space-shooter/ships/5.png",
+     "medieval-fantasy/fx/9.png",
+     "ninja-adventure/characters/23.png",
+     "ninja-adventure/characters/faceset/13.png",
+     "ninja-adventure/monsters/7.png"
+    ]
+   },
+   {
+    "id": "q44",
+    "query": "mushroom monster | mushroom beast | fungi monster",
+    "hit": true,
+    "top": [
+     "ninja-adventure/monsters/15.png",
+     "medieval-fantasy/characters/0-characters.png",
+     "medieval-fantasy/characters/6.png",
+     "보류/western-fps-2d/hud/facesets/10.png",
+     "rpg-battle-system/monster/mushroom/sprite-sheet-192x163.png"
+    ]
+   },
+   {
+    "id": "q45",
+    "query": "tyrannosaurus | t-rex | dino king",
+    "hit": true,
+    "top": [
+     "prehistoric-platformer/monsters/tyrannosaurus-2.png",
+     "prehistoric-platformer/monsters/lizard-1.png",
+     "prehistoric-platformer/monsters/mini-tyrannosaurus-1.png",
+     "prehistoric-platformer/monsters/mini-tyrannosaurus-2.png",
+     "ninja-adventure/monsters/12.png"
+    ]
+   },
+   {
+    "id": "q46",
+    "query": "mage character | wizard | mage sprite",
+    "hit": true,
+    "top": [
+     "medieval-fantasy/characters/9.png",
+     "rpg-battle-system/char/Wizard.png",
+     "medieval-fantasy/characters/10.png",
+     "rpg-battle-system/char/Wizard/sprite-sheet-161x106.png",
+     "rpg-battle-system/char/Wizard/sprite-sheet-b-161x106.png"
+    ]
+   },
+   {
+    "id": "q47",
+    "query": "archer shooting arrow | archery archer | bowman sprite",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/char/bowman/sprite-sheet-b-158x173.png",
+     "rpg-battle-system/char/bowman.png",
+     "ninja-adventure/characters/faceset/17.png",
+     "보류/western-fps-2d/characters/6.png",
+     "prehistoric-platformer/characters/npc/girl-1.png"
+    ]
+   },
+   {
+    "id": "q48",
+    "query": "armored knight [색:red]",
+    "hit": false,
+    "top": [
+     "rpg-battle-system/char/warrior/faceset-b.png",
+     "ninja-adventure/characters/faceset/18.png",
+     "rpg-battle-system/char/warrior2.png",
+     "medieval-fantasy/background-elements/14.png",
+     "ninja-adventure/characters/15.png"
+    ]
+   },
+   {
+    "id": "q49",
+    "query": "wind swirl effect | wind whirl | effect spiral",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/fx/14-b.png",
+     "foozle/Icons/tile009.png",
+     "ninja-adventure/fx/14.png",
+     "ninja-adventure/fx/9.png",
+     "보류/western-fps-2d/fx/smoke-1.png"
+    ]
+   }
+  ]
+ },
+ "N. 이름만(탐색기식)": {
+  "hit": 0.46938775510204084,
+  "detail": [
+   {
+    "id": "q01",
+    "query": "fireball",
+    "hit": true,
+    "top": [
+     "ninja-adventure/items/fireball.png"
+    ]
+   },
+   {
+    "id": "q02",
+    "query": "explosion effect",
+    "hit": true,
+    "top": [
+     "cs5475/explosions/explosion-fire-32-a.png",
+     "cs5475/explosions/explosion-fire-32-b.png",
+     "cs5475/explosions/explosion-fire-48-a.png",
+     "cs5475/explosions/explosion-fire-48-b.png",
+     "cs5475/explosions/explosion-fire-64-a.png"
+    ]
+   },
+   {
+    "id": "q03",
+    "query": "lightning effect",
+    "hit": false,
+    "top": [
+     "prehistoric-platformer/fx/effects/1.png",
+     "prehistoric-platformer/fx/effects/2.png",
+     "prehistoric-platformer/fx/effects/3.png",
+     "prehistoric-platformer/fx/effects/4.png",
+     "prehistoric-platformer/fx/effects/smoke.png"
+    ]
+   },
+   {
+    "id": "q04",
+    "query": "green cross heal effect",
+    "hit": false,
+    "top": [
+     "prehistoric-platformer/fx/effects/1.png",
+     "prehistoric-platformer/fx/effects/2.png",
+     "prehistoric-platformer/fx/effects/3.png",
+     "prehistoric-platformer/fx/effects/4.png",
+     "prehistoric-platformer/fx/effects/smoke.png"
+    ]
+   },
+   {
+    "id": "q05",
+    "query": "red cross heal effect",
+    "hit": false,
+    "top": [
+     "prehistoric-platformer/fx/effects/1.png",
+     "prehistoric-platformer/fx/effects/2.png",
+     "prehistoric-platformer/fx/effects/3.png",
+     "prehistoric-platformer/fx/effects/4.png",
+     "prehistoric-platformer/fx/effects/smoke.png"
+    ]
+   },
+   {
+    "id": "q06",
+    "query": "claw scratch mark",
+    "hit": false,
+    "top": []
+   },
+   {
+    "id": "q07",
+    "query": "sword slash effect",
+    "hit": false,
+    "top": [
+     "ninja-adventure/weapons/sword.png",
+     "prehistoric-platformer/fx/effects/1.png",
+     "prehistoric-platformer/fx/effects/2.png",
+     "prehistoric-platformer/fx/effects/3.png",
+     "prehistoric-platformer/fx/effects/4.png"
+    ]
+   },
+   {
+    "id": "q08",
+    "query": "purple slicing crescent moon effect",
+    "hit": false,
+    "top": [
+     "prehistoric-platformer/fx/effects/1.png",
+     "prehistoric-platformer/fx/effects/2.png",
+     "prehistoric-platformer/fx/effects/3.png",
+     "prehistoric-platformer/fx/effects/4.png",
+     "prehistoric-platformer/fx/effects/smoke.png"
+    ]
+   },
+   {
+    "id": "q09",
+    "query": "smoke effect",
+    "hit": true,
+    "top": [
+     "prehistoric-platformer/fx/effects/1.png",
+     "prehistoric-platformer/fx/effects/2.png",
+     "prehistoric-platformer/fx/effects/3.png",
+     "prehistoric-platformer/fx/effects/4.png",
+     "prehistoric-platformer/fx/effects/smoke.png"
+    ]
+   },
+   {
+    "id": "q10",
+    "query": "water ripple effect",
+    "hit": false,
+    "top": [
+     "foozle/Water/006.png",
+     "foozle/Water_Geyser/006.png",
+     "ninja-adventure/items/water-pot.png",
+     "prehistoric-platformer/fx/effects/1.png",
+     "prehistoric-platformer/fx/effects/2.png"
+    ]
+   },
+   {
+    "id": "q11",
+    "query": "ice effect",
+    "hit": true,
+    "top": [
+     "cs5475/magic/magic-ice-48.png",
+     "ninja-adventure/items/ice-spike.png",
+     "ninja-adventure/items/scroll-ice.png",
+     "prehistoric-platformer/fx/effects/1.png",
+     "prehistoric-platformer/fx/effects/2.png"
+    ]
+   },
+   {
+    "id": "q12",
+    "query": "holy cross light effect",
+    "hit": false,
+    "top": [
+     "cs5475/magic/magic-holy-32.png",
+     "cs5475/magic/magic-holy-48.png",
+     "prehistoric-platformer/fx/effects/1.png",
+     "prehistoric-platformer/fx/effects/2.png",
+     "prehistoric-platformer/fx/effects/3.png"
+    ]
+   },
+   {
+    "id": "q13",
+    "query": "glowing circular ring effect",
+    "hit": false,
+    "top": [
+     "prehistoric-platformer/fx/effects/1.png",
+     "prehistoric-platformer/fx/effects/2.png",
+     "prehistoric-platformer/fx/effects/3.png",
+     "prehistoric-platformer/fx/effects/4.png",
+     "prehistoric-platformer/fx/effects/smoke.png"
+    ]
+   },
+   {
+    "id": "q14",
+    "query": "red healing potion",
+    "hit": false,
+    "top": [
+     "medieval-fantasy/items/food-&-potion/food.png",
+     "medieval-fantasy/items/food-&-potion/potion.png"
+    ]
+   },
+   {
+    "id": "q15",
+    "query": "blue potion",
+    "hit": false,
+    "top": [
+     "medieval-fantasy/items/food-&-potion/food.png",
+     "medieval-fantasy/items/food-&-potion/potion.png"
+    ]
+   },
+   {
+    "id": "q16",
+    "query": "helmet",
+    "hit": false,
+    "top": []
+   },
+   {
+    "id": "q17",
+    "query": "armor",
+    "hit": false,
+    "top": []
+   },
+   {
+    "id": "q18",
+    "query": "footwear",
+    "hit": false,
+    "top": []
+   },
+   {
+    "id": "q19",
+    "query": "dagger",
+    "hit": false,
+    "top": []
+   },
+   {
+    "id": "q20",
+    "query": "bow",
+    "hit": true,
+    "top": [
+     "ninja-adventure/weapons/bow.png"
+    ]
+   },
+   {
+    "id": "q21",
+    "query": "arrow",
+    "hit": false,
+    "top": [
+     "ninja-adventure/hud/arrow.png",
+     "ninja-adventure/items/arrow.png",
+     "rpg-battle-system/HUD/arrow-down.png",
+     "rpg-battle-system/HUD/arrow-left.png",
+     "rpg-battle-system/HUD/arrow-right.png"
+    ]
+   },
+   {
+    "id": "q22",
+    "query": "ring",
+    "hit": false,
+    "top": []
+   },
+   {
+    "id": "q23",
+    "query": "necklace",
+    "hit": false,
+    "top": []
+   },
+   {
+    "id": "q24",
+    "query": "magic book effect",
+    "hit": false,
+    "top": [
+     "cs5475/magic/magic-arcane-32.png",
+     "cs5475/magic/magic-arcane-48.png",
+     "cs5475/magic/magic-arcane-64.png",
+     "cs5475/magic/magic-fire-48.png",
+     "cs5475/magic/magic-holy-32.png"
+    ]
+   },
+   {
+    "id": "q25",
+    "query": "scroll",
+    "hit": true,
+    "top": [
+     "ninja-adventure/items/scroll-empty.png"
+    ]
+   },
+   {
+    "id": "q26",
+    "query": "wizard hat",
+    "hit": false,
+    "top": [
+     "rpg-battle-system/char/Wizard.png",
+     "rpg-battle-system/char/Wizard/faceset-b.png",
+     "rpg-battle-system/char/Wizard/faceset.png",
+     "rpg-battle-system/char/Wizard/sprite-sheet-161x106.png",
+     "rpg-battle-system/char/Wizard/sprite-sheet-b-161x106.png"
+    ]
+   },
+   {
+    "id": "q27",
+    "query": "shield",
+    "hit": true,
+    "top": [
+     "보류/space-shooter/effects/shield-1.png"
+    ]
+   },
+   {
+    "id": "q28",
+    "query": "bread",
+    "hit": false,
+    "top": []
+   },
+   {
+    "id": "q29",
+    "query": "key",
+    "hit": true,
+    "top": [
+     "ninja-adventure/items/gold-key.png",
+     "보류/western-fps-2d/hud/icons/key.png",
+     "보류/western-fps-2d/item/key-gold.png"
+    ]
+   },
+   {
+    "id": "q30",
+    "query": "gold coin effect",
+    "hit": true,
+    "top": [
+     "medieval-fantasy/items/gold-&-gem/coin.png",
+     "ninja-adventure/items/coin-2.png",
+     "ninja-adventure/items/silver-coin.png",
+     "prehistoric-platformer/fx/effects/1.png",
+     "prehistoric-platformer/fx/effects/2.png"
+    ]
+   },
+   {
+    "id": "q31",
+    "query": "gem effect",
+    "hit": true,
+    "top": [
+     "medieval-fantasy/items/gold-&-gem/coin.png",
+     "medieval-fantasy/items/gold-&-gem/gem-1.png",
+     "medieval-fantasy/items/gold-&-gem/gem-2.png",
+     "medieval-fantasy/items/gold-&-gem/gem-3.png",
+     "medieval-fantasy/items/gold-&-gem/gem-4.png"
+    ]
+   },
+   {
+    "id": "q32",
+    "query": "treasure chest",
+    "hit": true,
+    "top": [
+     "medieval-fantasy/items/gold-chest-close.png",
+     "medieval-fantasy/items/gold-chest-open.png",
+     "medieval-fantasy/items/wood-chest-close.png",
+     "medieval-fantasy/items/wood-chest-open.png",
+     "ninja-adventure/items/big-treasure-chest.png"
+    ]
+   },
+   {
+    "id": "q33",
+    "query": "trophy cup",
+    "hit": true,
+    "top": [
+     "medieval-fantasy/items/gold-&-gem/gold-cup.png",
+     "ninja-adventure/items/gold-cup.png"
+    ]
+   },
+   {
+    "id": "q34",
+    "query": "shuriken",
+    "hit": true,
+    "top": [
+     "ninja-adventure/hud/shuriken.png",
+     "ninja-adventure/items/shuriken.png"
+    ]
+   },
+   {
+    "id": "q35",
+    "query": "axe",
+    "hit": true,
+    "top": [
+     "ninja-adventure/weapons/axe.png"
+    ]
+   },
+   {
+    "id": "q36",
+    "query": "hammer effect",
+    "hit": true,
+    "top": [
+     "ninja-adventure/weapons/hammer.png",
+     "prehistoric-platformer/fx/effects/1.png",
+     "prehistoric-platformer/fx/effects/2.png",
+     "prehistoric-platformer/fx/effects/3.png",
+     "prehistoric-platformer/fx/effects/4.png"
+    ]
+   },
+   {
+    "id": "q37",
+    "query": "wood crate",
+    "hit": true,
+    "top": [
+     "medieval-fantasy/items/crate.png",
+     "medieval-fantasy/items/wood-chest-close.png",
+     "medieval-fantasy/items/wood-chest-open.png",
+     "prehistoric-platformer/fx/particles/wood-particle-1.png",
+     "prehistoric-platformer/fx/particles/wood-particle-2.png"
+    ]
+   },
+   {
+    "id": "q38",
+    "query": "dragon",
+    "hit": true,
+    "top": [
+     "medieval-fantasy/monsters/dragon.png",
+     "prehistoric-platformer/characters/npc/dragon-man.png",
+     "prehistoric-platformer/monsters/dragon-1.png",
+     "rpg-battle-system/monster/dragon/sprite-sheet-2-258x209.png"
+    ]
+   },
+   {
+    "id": "q39",
+    "query": "skull soldier",
+    "hit": false,
+    "top": [
+     "보류/western-fps-2d/background-elements/skull.png"
+    ]
+   },
+   {
+    "id": "q40",
+    "query": "bat",
+    "hit": true,
+    "top": [
+     "medieval-fantasy/monsters/bat.png",
+     "prehistoric-platformer/monsters/bat-1.png",
+     "rpg-battle-system/monster/bat/sprite-sheet-2-121x89.png"
+    ]
+   },
+   {
+    "id": "q41",
+    "query": "slime",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/monster/slime/sprite-sheet-2-141x107.png"
+    ]
+   },
+   {
+    "id": "q42",
+    "query": "snake",
+    "hit": true,
+    "top": [
+     "medieval-fantasy/monsters/snake.png",
+     "rpg-battle-system/monster/snake/sprite-sheet-2-147x94.png"
+    ]
+   },
+   {
+    "id": "q43",
+    "query": "ghost",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/monster/ghost/sprite-sheet-2-112x93.png"
+    ]
+   },
+   {
+    "id": "q44",
+    "query": "mushroom monster",
+    "hit": false,
+    "top": [
+     "medieval-fantasy/monsters/bat.png",
+     "medieval-fantasy/monsters/cyclop.png",
+     "medieval-fantasy/monsters/dragon.png",
+     "medieval-fantasy/monsters/goblin.png",
+     "medieval-fantasy/monsters/king skeleton.png"
+    ]
+   },
+   {
+    "id": "q45",
+    "query": "tyrannosaurus",
+    "hit": true,
+    "top": [
+     "prehistoric-platformer/monsters/mini-tyrannosaurus-1.png",
+     "prehistoric-platformer/monsters/mini-tyrannosaurus-2.png",
+     "prehistoric-platformer/monsters/tyrannosaurus-1.png"
+    ]
+   },
+   {
+    "id": "q46",
+    "query": "mage character",
+    "hit": false,
+    "top": [
+     "medieval-fantasy/characters/0-characters.png",
+     "medieval-fantasy/characters/1.png",
+     "medieval-fantasy/characters/2.png",
+     "medieval-fantasy/characters/3.png",
+     "medieval-fantasy/characters/4.png"
+    ]
+   },
+   {
+    "id": "q47",
+    "query": "archer shooting arrow",
+    "hit": false,
+    "top": [
+     "ninja-adventure/hud/arrow.png",
+     "ninja-adventure/items/arrow.png",
+     "rpg-battle-system/HUD/arrow-down.png",
+     "rpg-battle-system/HUD/arrow-left.png",
+     "rpg-battle-system/HUD/arrow-right.png"
+    ]
+   },
+   {
+    "id": "q48",
+    "query": "armored knight",
+    "hit": false,
+    "top": []
+   },
+   {
+    "id": "q49",
+    "query": "wind swirl effect",
+    "hit": true,
+    "top": [
+     "foozle/Wind/002.png",
+     "prehistoric-platformer/fx/effects/1.png",
+     "prehistoric-platformer/fx/effects/2.png",
+     "prehistoric-platformer/fx/effects/3.png",
+     "prehistoric-platformer/fx/effects/4.png"
+    ]
+   }
+  ]
+ },
+ "I. F + 이름 점수": {
+  "hit": 0.8979591836734694,
+  "detail": [
+   {
+    "id": "q01",
+    "query": "fireball | burning orb",
+    "hit": true,
+    "top": [
+     "ninja-adventure/items/fireball.png",
+     "보류/top-down-shooter/weapons/shoot/9.png",
+     "보류/top-down-shooter/effects/explosion.png",
+     "보류/top-down-shooter/effects/4.png",
+     "보류/top-down-shooter/weapons/shoot/8.png"
+    ]
+   },
+   {
+    "id": "q02",
+    "query": "explosion effect | explosion | fireworks",
+    "hit": true,
+    "top": [
+     "cs5475/explosions/explosion-fire-48-b.png",
+     "cs5475/explosions/explosion-fire-64-b.png",
+     "cs5475/explosions/explosion-gold-48.png",
+     "cs5475/explosions/explosion-fire-64-a.png",
+     "cs5475/explosions/explosion-fire-48-a.png"
+    ]
+   },
+   {
+    "id": "q03",
+    "query": "lightning effect | spark shock",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/fx/2.png",
+     "medieval-fantasy/items/element/3.png",
+     "보류/space-shooter/effects/shield-1.png",
+     "cs5475/hit-sparks/hit-spark-fire-48.png",
+     "cs5475/hit-sparks/hit-spark-frost-32.png"
+    ]
+   },
+   {
+    "id": "q04",
+    "query": "green cross heal effect | green crossheal effect | healing cross",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/fx/7-b.png",
+     "rpg-battle-system/fx/12-b.png",
+     "보류/top-down-shooter/effects/1.png",
+     "cs5475/explosions/explosion-toxic-48.png",
+     "보류/space-shooter/effects/fx-2.png"
+    ]
+   },
+   {
+    "id": "q05",
+    "query": "red cross heal effect | red cross healing effect",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/fx/7.png",
+     "보류/western-fps-2d/item/cards/little-icon-3.png",
+     "medieval-fantasy/hud/2.png",
+     "보류/western-fps-2d/item/cards/icon-3.png",
+     "보류/western-fps-2d/particles/blood-1.png"
+    ]
+   },
+   {
+    "id": "q06",
+    "query": "claw scratch mark | claw marks | scratch marks",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/fx/10.png",
+     "prehistoric-platformer/items/41.png",
+     "ninja-adventure/fx/20.png",
+     "ninja-adventure/fx/16.png",
+     "보류/top-down-shooter/weapons/shoot/5.png"
+    ]
+   },
+   {
+    "id": "q07",
+    "query": "sword slash effect | sword slice effect | blade cut animation",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/fx/5-b.png",
+     "rpg-battle-system/fx/4-b.png",
+     "보류/western-fps-2d/fx/5.png",
+     "ninja-adventure/fx/19.png",
+     "ninja-adventure/fx/6.png"
+    ]
+   },
+   {
+    "id": "q08",
+    "query": "purple slicing crescent moon effect | crescent moon purple slice | purple crescent blade",
+    "hit": true,
+    "top": [
+     "보류/space-shooter/backgrounds/moon.png",
+     "rpg-battle-system/fx/4-b.png",
+     "보류/top-down-shooter/weapons/shoot/bullets.png",
+     "보류/top-down-shooter/weapons/shoot/5.png",
+     "보류/space-shooter/effects/shield-2.png"
+    ]
+   },
+   {
+    "id": "q09",
+    "query": "smoke effect | fog effect",
+    "hit": true,
+    "top": [
+     "prehistoric-platformer/fx/effects/2.png",
+     "cs5475/explosions/explosion-frost-64.png",
+     "rpg-battle-system/fx/13.png",
+     "보류/top-down-shooter/effects/4.png",
+     "rpg-battle-system/fx/1-b.png"
+    ]
+   },
+   {
+    "id": "q10",
+    "query": "water ripple effect | wavy water | ripple effect",
+    "hit": true,
+    "top": [
+     "보류/space-shooter/effects/shield-1.png",
+     "prehistoric-platformer/fx/effects/water.png",
+     "rpg-battle-system/fx/1-b.png",
+     "foozle/Water_Geyser/006.png",
+     "보류/space-shooter/effects/fx-6.png"
+    ]
+   },
+   {
+    "id": "q11",
+    "query": "ice effect | ice block | frost effect",
+    "hit": true,
+    "top": [
+     "cs5475/hit-sparks/hit-spark-frost-32.png",
+     "cs5475/explosions/explosion-frost-32.png",
+     "medieval-fantasy/fx/7.png",
+     "cs5475/magic/magic-ice-48.png",
+     "cs5475/explosions/explosion-frost-64.png"
+    ]
+   },
+   {
+    "id": "q12",
+    "query": "holy cross light effect | holy cross light | radiant cross effect",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/fx/12.png",
+     "cs5475/magic/magic-holy-48.png",
+     "cs5475/magic/magic-holy-32.png",
+     "cs5475/hit-sparks/hit-spark-32-a.png",
+     "보류/top-down-shooter/effects/1.png"
+    ]
+   },
+   {
+    "id": "q13",
+    "query": "glowing circular ring effect",
+    "hit": false,
+    "top": [
+     "ninja-adventure/fx/2.png",
+     "보류/space-shooter/effects/shield-1.png",
+     "보류/western-fps-2d/item/weapons/bullet-5.png",
+     "prehistoric-platformer/fx/effects/4.png",
+     "보류/top-down-shooter/weapons/shoot/10.png"
+    ]
+   },
+   {
+    "id": "q14",
+    "query": "red healing potion",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/10.png",
+     "rpg-battle-system/item/47.png",
+     "medieval-fantasy/items/food-&-potion/potion.png",
+     "ninja-adventure/weapons/hammer.png",
+     "보류/top-down-shooter/effects/alert-sign.png"
+    ]
+   },
+   {
+    "id": "q15",
+    "query": "blue potion | healing potion",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/12.png",
+     "medieval-fantasy/items/food-&-potion/potion.png",
+     "foozle/Icons/tile008.png",
+     "rpg-battle-system/item/36.png",
+     "보류/western-fps-2d/background-elements/bottle-2.png"
+    ]
+   },
+   {
+    "id": "q16",
+    "query": "helmet | armor headpiece",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/1.png",
+     "ninja-adventure/characters/faceset/18.png",
+     "보류/western-fps-2d/item/weapons/1-in-game.png",
+     "rpg-battle-system/item/70.png",
+     "ninja-adventure/characters/18.png"
+    ]
+   },
+   {
+    "id": "q17",
+    "query": "armor | shield | chestplate",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/2.png",
+     "medieval-fantasy/items/emblem/1.png",
+     "rpg-battle-system/item/70.png",
+     "ninja-adventure/items/heart.png",
+     "ninja-adventure/characters/faceset/18.png"
+    ]
+   },
+   {
+    "id": "q18",
+    "query": "footwear | shoe | boot",
+    "hit": true,
+    "top": [
+     "보류/western-fps-2d/item/boot.png",
+     "rpg-battle-system/item/3.png",
+     "prehistoric-platformer/fx/particles/wood-particle-2.png",
+     "prehistoric-platformer/items/16.png",
+     "rpg-battle-system/item/54.png"
+    ]
+   },
+   {
+    "id": "q19",
+    "query": "dagger | short sword",
+    "hit": true,
+    "top": [
+     "보류/western-fps-2d/item/weapons/6-in-game.png",
+     "rpg-battle-system/item/31.png",
+     "보류/western-fps-2d/item/weapons/6-icon.png",
+     "ninja-adventure/fx/6.png",
+     "rpg-battle-system/item/67.png"
+    ]
+   },
+   {
+    "id": "q20",
+    "query": "bow | arrow | bow effect",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/34.png",
+     "보류/western-fps-2d/item/weapons/arrow.png",
+     "ninja-adventure/items/arrow.png",
+     "보류/top-down-shooter/hud/wrench.png",
+     "rpg-battle-system/fx/4-b.png"
+    ]
+   },
+   {
+    "id": "q21",
+    "query": "arrow | window | pane",
+    "hit": false,
+    "top": [
+     "보류/western-fps-2d/item/weapons/arrow.png",
+     "ninja-adventure/items/arrow.png",
+     "보류/western-fps-2d/hud/icons/arrow.png",
+     "보류/top-down-shooter/hud/arrow.png",
+     "rpg-battle-system/item/35.png"
+    ]
+   },
+   {
+    "id": "q22",
+    "query": "ring | jewel",
+    "hit": false,
+    "top": [
+     "prehistoric-platformer/items/6.png",
+     "ninja-adventure/fx/2.png",
+     "보류/western-fps-2d/item/weapons/bullet-1.png",
+     "medieval-fantasy/items/3.png",
+     "rpg-battle-system/item/39.png"
+    ]
+   },
+   {
+    "id": "q23",
+    "query": "necklace | pendant",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/39.png",
+     "rpg-battle-system/item/68.png",
+     "rpg-battle-system/item/74.png",
+     "medieval-fantasy/items/3.png",
+     "보류/western-fps-2d/item/horseshoe.png"
+    ]
+   },
+   {
+    "id": "q24",
+    "query": "magic book effect | magic book | spellbook",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/62.png",
+     "rpg-battle-system/item/40.png",
+     "foozle/Icons/tile006.png",
+     "prehistoric-platformer/hud/inventory-case.png",
+     "cs5475/magic/magic-fire-48.png"
+    ]
+   },
+   {
+    "id": "q25",
+    "query": "scroll | parchment",
+    "hit": true,
+    "top": [
+     "ninja-adventure/items/scroll-empty.png",
+     "rpg-battle-system/item/25.png",
+     "rpg-battle-system/item/22.png",
+     "보류/top-down-shooter/hud/life-box.png",
+     "prehistoric-platformer/hud/inventory-left.png"
+    ]
+   },
+   {
+    "id": "q26",
+    "query": "wizard hat",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/44.png",
+     "foozle/Earth_Spike/004.png",
+     "medieval-fantasy/characters/10.png",
+     "medieval-fantasy/characters/9.png",
+     "rpg-battle-system/char/Wizard.png"
+    ]
+   },
+   {
+    "id": "q27",
+    "query": "shield | defender plate",
+    "hit": true,
+    "top": [
+     "medieval-fantasy/items/emblem/1.png",
+     "medieval-fantasy/items/4.png",
+     "rpg-battle-system/item/66.png",
+     "medieval-fantasy/items/5.png",
+     "rpg-battle-system/item/74.png"
+    ]
+   },
+   {
+    "id": "q28",
+    "query": "bread | loaf | slice",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/14.png",
+     "보류/western-fps-2d/background-elements/rock-5.png",
+     "ninja-adventure/items/food/beaf.png",
+     "ninja-adventure/items/food/onigiri.png",
+     "보류/space-shooter/shots/12.png"
+    ]
+   },
+   {
+    "id": "q29",
+    "query": "key | treasure key",
+    "hit": true,
+    "top": [
+     "보류/western-fps-2d/hud/icons/key.png",
+     "보류/western-fps-2d/item/key-silver.png",
+     "ninja-adventure/items/gold-key.png",
+     "prehistoric-platformer/items/23.png",
+     "prehistoric-platformer/items/item.png"
+    ]
+   },
+   {
+    "id": "q30",
+    "query": "gold coin effect | gold coin | treasure coin",
+    "hit": true,
+    "top": [
+     "보류/western-fps-2d/item/coin.png",
+     "ninja-adventure/items/coin-2.png",
+     "medieval-fantasy/items/gold-&-gem/coin.png",
+     "보류/western-fps-2d/item/weapons/bullet-1.png",
+     "prehistoric-platformer/fx/effects/3.png"
+    ]
+   },
+   {
+    "id": "q31",
+    "query": "gem effect | gem | jewel",
+    "hit": true,
+    "top": [
+     "medieval-fantasy/items/gold-&-gem/gem-1.png",
+     "보류/space-shooter/items/gem-1.png",
+     "medieval-fantasy/items/gold-&-gem/gem-3.png",
+     "보류/space-shooter/shots/2.png",
+     "보류/western-fps-2d/item/rubis.png"
+    ]
+   },
+   {
+    "id": "q32",
+    "query": "treasure chest | chest | loot box",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/chest/sprite-sheet-2-127x88.png",
+     "prehistoric-platformer/items/chest.png",
+     "rpg-battle-system/monster/chest.png",
+     "medieval-fantasy/items/gold-chest-close.png",
+     "보류/western-fps-2d/hud/icons/chest.png"
+    ]
+   },
+   {
+    "id": "q33",
+    "query": "trophy cup | trophy stand",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/26.png",
+     "medieval-fantasy/items/gold-&-gem/gold-cup.png",
+     "ninja-adventure/items/gold-cup.png",
+     "보류/western-fps-2d/hud/ammo-2.png",
+     "보류/top-down-shooter/weapons/attach-to-body/2.png"
+    ]
+   },
+   {
+    "id": "q34",
+    "query": "shuriken | arrow | projectile",
+    "hit": true,
+    "top": [
+     "ninja-adventure/hud/shuriken.png",
+     "ninja-adventure/items/shuriken.png",
+     "보류/top-down-shooter/weapons/shoot/4.png",
+     "보류/western-fps-2d/item/weapons/4-in-game.png",
+     "보류/western-fps-2d/item/weapons/arrow.png"
+    ]
+   },
+   {
+    "id": "q35",
+    "query": "axe | sword",
+    "hit": true,
+    "top": [
+     "prehistoric-platformer/items/14.png",
+     "보류/western-fps-2d/item/weapons/9-icon.png",
+     "보류/western-fps-2d/hud/icons/flag.png",
+     "medieval-fantasy/items/weapon/5.png",
+     "prehistoric-platformer/items/13.png"
+    ]
+   },
+   {
+    "id": "q36",
+    "query": "hammer effect | hammer | smash effect",
+    "hit": false,
+    "top": [
+     "보류/top-down-shooter/effects/4.png",
+     "보류/top-down-shooter/effects/explosion.png",
+     "prehistoric-platformer/fx/effects/2.png",
+     "cs5475/hit-sparks/hit-spark-fire-48.png",
+     "medieval-fantasy/items/weapon/6.png"
+    ]
+   },
+   {
+    "id": "q37",
+    "query": "wood crate | wooden chest",
+    "hit": true,
+    "top": [
+     "prehistoric-platformer/items/chest.png",
+     "rpg-battle-system/item/chest/sprite-sheet-2-127x88.png",
+     "보류/space-shooter/items/crate-1.png",
+     "보류/western-fps-2d/background-elements/chest.png",
+     "medieval-fantasy/items/gold-chest-close.png"
+    ]
+   },
+   {
+    "id": "q38",
+    "query": "dragon | fire dragon | winged dragon",
+    "hit": true,
+    "top": [
+     "medieval-fantasy/monsters/dragon.png",
+     "prehistoric-platformer/monsters/dragon-2.png",
+     "rpg-battle-system/monster/dragon/sprite-sheet-258x209 - Copie.png",
+     "foozle/Fire_Ball/001.png",
+     "prehistoric-platformer/monsters/pterodactyl-1.png"
+    ]
+   },
+   {
+    "id": "q39",
+    "query": "skull soldier | bone warrior",
+    "hit": true,
+    "top": [
+     "ninja-adventure/characters/23.png",
+     "rpg-battle-system/monster/yeti.png",
+     "rpg-battle-system/char/warrior/sprite-sheet-2-240x104.png",
+     "medieval-fantasy/monsters/skeleton.png",
+     "ninja-adventure/characters/faceset/23.png"
+    ]
+   },
+   {
+    "id": "q40",
+    "query": "bat | flying monster",
+    "hit": true,
+    "top": [
+     "medieval-fantasy/monsters/bat.png",
+     "prehistoric-platformer/monsters/pterodactyl-1.png",
+     "prehistoric-platformer/monsters/dragon-2.png",
+     "ninja-adventure/weapons/axe.png",
+     "medieval-fantasy/monsters/dragon.png"
+    ]
+   },
+   {
+    "id": "q41",
+    "query": "slime | gel blob",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/monster/slime/sprite-sheet-2-141x107.png",
+     "medieval-fantasy/monsters/slim.png",
+     "cs5475/explosions/explosion-frost-48.png",
+     "medieval-fantasy/fx/9.png",
+     "ninja-adventure/monsters/18.png"
+    ]
+   },
+   {
+    "id": "q42",
+    "query": "snake | serpent",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/monster/snake/sprite-sheet-2-147x94.png",
+     "medieval-fantasy/monsters/snake.png",
+     "ninja-adventure/monsters/6.png",
+     "ninja-adventure/monsters/20.png",
+     "medieval-fantasy/characters/8.png"
+    ]
+   },
+   {
+    "id": "q43",
+    "query": "ghost | phantom",
+    "hit": true,
+    "top": [
+     "보류/space-shooter/ships/5.png",
+     "rpg-battle-system/monster/ghost/sprite-sheet-2-112x93.png",
+     "medieval-fantasy/fx/9.png",
+     "ninja-adventure/characters/23.png",
+     "ninja-adventure/characters/faceset/13.png"
+    ]
+   },
+   {
+    "id": "q44",
+    "query": "mushroom monster | mushroom beast | fungi monster",
+    "hit": true,
+    "top": [
+     "ninja-adventure/monsters/15.png",
+     "rpg-battle-system/monster/mushroom/sprite-sheet-192x163.png",
+     "ninja-adventure/monsters/10.png",
+     "medieval-fantasy/monsters/cyclop.png",
+     "prehistoric-platformer/monsters/bat-1.png"
+    ]
+   },
+   {
+    "id": "q45",
+    "query": "tyrannosaurus | t-rex | dino king",
+    "hit": true,
+    "top": [
+     "prehistoric-platformer/monsters/tyrannosaurus-2.png",
+     "prehistoric-platformer/monsters/mini-tyrannosaurus-1.png",
+     "prehistoric-platformer/monsters/mini-tyrannosaurus-2.png",
+     "prehistoric-platformer/monsters/lizard-1.png",
+     "rpg-battle-system/monster/dino/sprite-sheet-2-154x118.png"
+    ]
+   },
+   {
+    "id": "q46",
+    "query": "mage character | wizard | mage sprite",
+    "hit": true,
+    "top": [
+     "medieval-fantasy/characters/9.png",
+     "rpg-battle-system/char/Wizard.png",
+     "medieval-fantasy/characters/10.png",
+     "rpg-battle-system/char/Wizard/sprite-sheet-161x106.png",
+     "rpg-battle-system/char/Wizard/sprite-sheet-b-161x106.png"
+    ]
+   },
+   {
+    "id": "q47",
+    "query": "archer shooting arrow | archery archer | bowman sprite",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/char/bowman/sprite-sheet-b-158x173.png",
+     "rpg-battle-system/char/bowman.png",
+     "ninja-adventure/items/arrow.png",
+     "ninja-adventure/characters/faceset/17.png",
+     "보류/western-fps-2d/characters/6.png"
+    ]
+   },
+   {
+    "id": "q48",
+    "query": "armored knight",
+    "hit": false,
+    "top": [
+     "rpg-battle-system/char/warrior/faceset-b.png",
+     "ninja-adventure/characters/faceset/18.png",
+     "ninja-adventure/characters/15.png",
+     "medieval-fantasy/background-elements/14.png",
+     "ninja-adventure/characters/18.png"
+    ]
+   },
+   {
+    "id": "q49",
+    "query": "wind swirl effect | wind whirl | effect spiral",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/fx/14-b.png",
+     "foozle/Wind/002.png",
+     "foozle/Icons/tile009.png",
+     "ninja-adventure/fx/14.png",
+     "ninja-adventure/fx/9.png"
+    ]
+   }
+  ]
+ },
+ "J. F + 이름 먼저(단계)": {
+  "hit": 0.6938775510204082,
+  "detail": [
+   {
+    "id": "q01",
+    "query": "fireball | burning orb",
+    "hit": true,
+    "top": [
+     "ninja-adventure/items/fireball.png",
+     "보류/top-down-shooter/weapons/shoot/9.png",
+     "보류/top-down-shooter/effects/explosion.png",
+     "보류/top-down-shooter/effects/4.png",
+     "보류/top-down-shooter/weapons/shoot/8.png"
+    ]
+   },
+   {
+    "id": "q02",
+    "query": "explosion effect | explosion | fireworks",
+    "hit": true,
+    "top": [
+     "cs5475/explosions/explosion-fire-48-b.png",
+     "cs5475/explosions/explosion-fire-64-b.png",
+     "cs5475/explosions/explosion-gold-48.png",
+     "cs5475/explosions/explosion-fire-64-a.png",
+     "cs5475/explosions/explosion-fire-48-a.png"
+    ]
+   },
+   {
+    "id": "q03",
+    "query": "lightning effect | spark shock",
+    "hit": false,
+    "top": [
+     "보류/space-shooter/effects/shield-1.png",
+     "cs5475/hit-sparks/hit-spark-fire-48.png",
+     "cs5475/hit-sparks/hit-spark-frost-32.png",
+     "cs5475/hit-sparks/hit-spark-32-b.png",
+     "cs5475/hit-sparks/hit-spark-arcane-32.png"
+    ]
+   },
+   {
+    "id": "q04",
+    "query": "green cross heal effect | green crossheal effect | healing cross",
+    "hit": false,
+    "top": [
+     "보류/top-down-shooter/effects/1.png",
+     "보류/space-shooter/effects/fx-2.png",
+     "보류/space-shooter/effects/fx-4.png",
+     "보류/top-down-shooter/effects/2.png",
+     "보류/space-shooter/effects/fx-5.png"
+    ]
+   },
+   {
+    "id": "q05",
+    "query": "red cross heal effect | red cross healing effect",
+    "hit": false,
+    "top": [
+     "보류/top-down-shooter/effects/1.png",
+     "보류/space-shooter/effects/fx-2.png",
+     "보류/top-down-shooter/effects/explosion.png",
+     "보류/space-shooter/effects/fx-4.png",
+     "보류/space-shooter/effects/fx-5.png"
+    ]
+   },
+   {
+    "id": "q06",
+    "query": "claw scratch mark | claw marks | scratch marks",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/fx/10.png",
+     "prehistoric-platformer/items/41.png",
+     "ninja-adventure/fx/20.png",
+     "ninja-adventure/fx/16.png",
+     "보류/top-down-shooter/weapons/shoot/5.png"
+    ]
+   },
+   {
+    "id": "q07",
+    "query": "sword slash effect | sword slice effect | blade cut animation",
+    "hit": false,
+    "top": [
+     "보류/top-down-shooter/effects/4.png",
+     "보류/top-down-shooter/characters/leg-animation.png",
+     "ninja-adventure/weapons/sword.png",
+     "보류/space-shooter/effects/shield-1.png",
+     "prehistoric-platformer/fx/effects/water.png"
+    ]
+   },
+   {
+    "id": "q08",
+    "query": "purple slicing crescent moon effect | crescent moon purple slice | purple crescent blade",
+    "hit": false,
+    "top": [
+     "보류/space-shooter/backgrounds/moon.png",
+     "보류/space-shooter/effects/shield-2.png",
+     "prehistoric-platformer/fx/effects/4.png",
+     "보류/space-shooter/effects/fx-6.png",
+     "보류/space-shooter/effects/fx-4.png"
+    ]
+   },
+   {
+    "id": "q09",
+    "query": "smoke effect | fog effect",
+    "hit": true,
+    "top": [
+     "prehistoric-platformer/fx/effects/2.png",
+     "보류/top-down-shooter/effects/4.png",
+     "prehistoric-platformer/fx/effects/1.png",
+     "보류/space-shooter/effects/shield-1.png",
+     "보류/western-fps-2d/fx/smoke-1.png"
+    ]
+   },
+   {
+    "id": "q10",
+    "query": "water ripple effect | wavy water | ripple effect",
+    "hit": true,
+    "top": [
+     "보류/space-shooter/effects/shield-1.png",
+     "prehistoric-platformer/fx/effects/water.png",
+     "foozle/Water_Geyser/006.png",
+     "보류/space-shooter/effects/fx-6.png",
+     "foozle/Water/006.png"
+    ]
+   },
+   {
+    "id": "q11",
+    "query": "ice effect | ice block | frost effect",
+    "hit": true,
+    "top": [
+     "cs5475/hit-sparks/hit-spark-frost-32.png",
+     "cs5475/explosions/explosion-frost-32.png",
+     "cs5475/magic/magic-ice-48.png",
+     "cs5475/explosions/explosion-frost-64.png",
+     "cs5475/explosions/explosion-frost-48.png"
+    ]
+   },
+   {
+    "id": "q12",
+    "query": "holy cross light effect | holy cross light | radiant cross effect",
+    "hit": false,
+    "top": [
+     "cs5475/magic/magic-holy-48.png",
+     "cs5475/magic/magic-holy-32.png",
+     "보류/top-down-shooter/effects/1.png",
+     "보류/top-down-shooter/effects/explosion.png",
+     "보류/top-down-shooter/effects/3.png"
+    ]
+   },
+   {
+    "id": "q13",
+    "query": "glowing circular ring effect",
+    "hit": false,
+    "top": [
+     "보류/space-shooter/effects/shield-1.png",
+     "prehistoric-platformer/fx/effects/4.png",
+     "보류/top-down-shooter/effects/explosion.png",
+     "보류/top-down-shooter/effects/3.png",
+     "보류/space-shooter/effects/fx-4.png"
+    ]
+   },
+   {
+    "id": "q14",
+    "query": "red healing potion",
+    "hit": true,
+    "top": [
+     "medieval-fantasy/items/food-&-potion/potion.png",
+     "medieval-fantasy/items/food-&-potion/food.png",
+     "rpg-battle-system/item/10.png",
+     "rpg-battle-system/item/47.png",
+     "ninja-adventure/weapons/hammer.png"
+    ]
+   },
+   {
+    "id": "q15",
+    "query": "blue potion | healing potion",
+    "hit": true,
+    "top": [
+     "medieval-fantasy/items/food-&-potion/potion.png",
+     "medieval-fantasy/items/food-&-potion/food.png",
+     "rpg-battle-system/item/12.png",
+     "foozle/Icons/tile008.png",
+     "rpg-battle-system/item/36.png"
+    ]
+   },
+   {
+    "id": "q16",
+    "query": "helmet | armor headpiece",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/1.png",
+     "ninja-adventure/characters/faceset/18.png",
+     "보류/western-fps-2d/item/weapons/1-in-game.png",
+     "rpg-battle-system/item/70.png",
+     "ninja-adventure/characters/18.png"
+    ]
+   },
+   {
+    "id": "q17",
+    "query": "armor | shield | chestplate",
+    "hit": true,
+    "top": [
+     "보류/space-shooter/effects/shield-1.png",
+     "rpg-battle-system/item/2.png",
+     "medieval-fantasy/items/emblem/1.png",
+     "rpg-battle-system/item/70.png",
+     "ninja-adventure/items/heart.png"
+    ]
+   },
+   {
+    "id": "q18",
+    "query": "footwear | shoe | boot",
+    "hit": true,
+    "top": [
+     "보류/western-fps-2d/item/boot.png",
+     "rpg-battle-system/item/3.png",
+     "prehistoric-platformer/fx/particles/wood-particle-2.png",
+     "prehistoric-platformer/items/16.png",
+     "rpg-battle-system/item/54.png"
+    ]
+   },
+   {
+    "id": "q19",
+    "query": "dagger | short sword",
+    "hit": true,
+    "top": [
+     "ninja-adventure/weapons/sword.png",
+     "보류/western-fps-2d/item/weapons/6-in-game.png",
+     "rpg-battle-system/item/31.png",
+     "보류/western-fps-2d/item/weapons/6-icon.png",
+     "ninja-adventure/fx/6.png"
+    ]
+   },
+   {
+    "id": "q20",
+    "query": "bow | arrow | bow effect",
+    "hit": false,
+    "top": [
+     "보류/western-fps-2d/item/weapons/arrow.png",
+     "ninja-adventure/items/arrow.png",
+     "보류/top-down-shooter/effects/4.png",
+     "보류/western-fps-2d/hud/icons/arrow.png",
+     "보류/top-down-shooter/hud/arrow.png"
+    ]
+   },
+   {
+    "id": "q21",
+    "query": "arrow | window | pane",
+    "hit": false,
+    "top": [
+     "보류/western-fps-2d/item/weapons/arrow.png",
+     "ninja-adventure/items/arrow.png",
+     "보류/western-fps-2d/hud/icons/arrow.png",
+     "보류/top-down-shooter/hud/arrow.png",
+     "rpg-battle-system/HUD/arrow-right.png"
+    ]
+   },
+   {
+    "id": "q22",
+    "query": "ring | jewel",
+    "hit": false,
+    "top": [
+     "prehistoric-platformer/items/6.png",
+     "ninja-adventure/fx/2.png",
+     "보류/western-fps-2d/item/weapons/bullet-1.png",
+     "medieval-fantasy/items/3.png",
+     "rpg-battle-system/item/39.png"
+    ]
+   },
+   {
+    "id": "q23",
+    "query": "necklace | pendant",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/39.png",
+     "rpg-battle-system/item/68.png",
+     "rpg-battle-system/item/74.png",
+     "medieval-fantasy/items/3.png",
+     "보류/western-fps-2d/item/horseshoe.png"
+    ]
+   },
+   {
+    "id": "q24",
+    "query": "magic book effect | magic book | spellbook",
+    "hit": false,
+    "top": [
+     "cs5475/magic/magic-fire-48.png",
+     "cs5475/magic/magic-arcane-48.png",
+     "보류/space-shooter/effects/shield-2.png",
+     "cs5475/magic/magic-arcane-64.png",
+     "cs5475/magic/magic-holy-32.png"
+    ]
+   },
+   {
+    "id": "q25",
+    "query": "scroll | parchment",
+    "hit": true,
+    "top": [
+     "ninja-adventure/items/scroll-empty.png",
+     "rpg-battle-system/item/25.png",
+     "rpg-battle-system/item/22.png",
+     "보류/top-down-shooter/hud/life-box.png",
+     "prehistoric-platformer/hud/inventory-left.png"
+    ]
+   },
+   {
+    "id": "q26",
+    "query": "wizard hat",
+    "hit": false,
+    "top": [
+     "rpg-battle-system/char/Wizard.png",
+     "rpg-battle-system/char/Wizard/sprite-sheet-b-161x106.png",
+     "rpg-battle-system/char/Wizard/sprite-sheet-161x106.png",
+     "보류/western-fps-2d/item/hat.png",
+     "rpg-battle-system/char/Wizard/faceset-b.png"
+    ]
+   },
+   {
+    "id": "q27",
+    "query": "shield | defender plate",
+    "hit": true,
+    "top": [
+     "보류/space-shooter/effects/shield-1.png",
+     "medieval-fantasy/items/emblem/1.png",
+     "medieval-fantasy/items/4.png",
+     "rpg-battle-system/item/66.png",
+     "medieval-fantasy/items/5.png"
+    ]
+   },
+   {
+    "id": "q28",
+    "query": "bread | loaf | slice",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/14.png",
+     "보류/western-fps-2d/background-elements/rock-5.png",
+     "ninja-adventure/items/food/beaf.png",
+     "ninja-adventure/items/food/onigiri.png",
+     "보류/space-shooter/shots/12.png"
+    ]
+   },
+   {
+    "id": "q29",
+    "query": "key | treasure key",
+    "hit": true,
+    "top": [
+     "보류/western-fps-2d/hud/icons/key.png",
+     "보류/western-fps-2d/item/key-silver.png",
+     "ninja-adventure/items/gold-key.png",
+     "ninja-adventure/items/little-treasure-chest.png",
+     "ninja-adventure/items/big-treasure-chest.png"
+    ]
+   },
+   {
+    "id": "q30",
+    "query": "gold coin effect | gold coin | treasure coin",
+    "hit": true,
+    "top": [
+     "보류/western-fps-2d/item/coin.png",
+     "ninja-adventure/items/coin-2.png",
+     "medieval-fantasy/items/gold-&-gem/coin.png",
+     "prehistoric-platformer/fx/effects/3.png",
+     "prehistoric-platformer/fx/effects/smoke.png"
+    ]
+   },
+   {
+    "id": "q31",
+    "query": "gem effect | gem | jewel",
+    "hit": true,
+    "top": [
+     "medieval-fantasy/items/gold-&-gem/gem-1.png",
+     "보류/space-shooter/items/gem-1.png",
+     "medieval-fantasy/items/gold-&-gem/gem-3.png",
+     "보류/space-shooter/effects/shield-2.png",
+     "medieval-fantasy/items/gold-&-gem/coin.png"
+    ]
+   },
+   {
+    "id": "q32",
+    "query": "treasure chest | chest | loot box",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/item/chest/sprite-sheet-2-127x88.png",
+     "prehistoric-platformer/items/chest.png",
+     "rpg-battle-system/monster/chest.png",
+     "medieval-fantasy/items/gold-chest-close.png",
+     "보류/western-fps-2d/hud/icons/chest.png"
+    ]
+   },
+   {
+    "id": "q33",
+    "query": "trophy cup | trophy stand",
+    "hit": true,
+    "top": [
+     "medieval-fantasy/items/gold-&-gem/gold-cup.png",
+     "ninja-adventure/items/gold-cup.png",
+     "rpg-battle-system/item/26.png",
+     "보류/western-fps-2d/hud/ammo-2.png",
+     "보류/top-down-shooter/weapons/attach-to-body/2.png"
+    ]
+   },
+   {
+    "id": "q34",
+    "query": "shuriken | arrow | projectile",
+    "hit": true,
+    "top": [
+     "ninja-adventure/hud/shuriken.png",
+     "ninja-adventure/items/shuriken.png",
+     "보류/western-fps-2d/item/weapons/arrow.png",
+     "ninja-adventure/items/arrow.png",
+     "medieval-fantasy/items/projectile/8.png"
+    ]
+   },
+   {
+    "id": "q35",
+    "query": "axe | sword",
+    "hit": true,
+    "top": [
+     "ninja-adventure/weapons/axe.png",
+     "ninja-adventure/weapons/sword.png",
+     "prehistoric-platformer/items/14.png",
+     "보류/western-fps-2d/item/weapons/9-icon.png",
+     "보류/western-fps-2d/hud/icons/flag.png"
+    ]
+   },
+   {
+    "id": "q36",
+    "query": "hammer effect | hammer | smash effect",
+    "hit": false,
+    "top": [
+     "보류/top-down-shooter/effects/4.png",
+     "보류/top-down-shooter/effects/explosion.png",
+     "prehistoric-platformer/fx/effects/2.png",
+     "보류/space-shooter/effects/shield-1.png",
+     "prehistoric-platformer/fx/effects/3.png"
+    ]
+   },
+   {
+    "id": "q37",
+    "query": "wood crate | wooden chest",
+    "hit": true,
+    "top": [
+     "prehistoric-platformer/items/chest.png",
+     "rpg-battle-system/item/chest/sprite-sheet-2-127x88.png",
+     "보류/space-shooter/items/crate-1.png",
+     "보류/western-fps-2d/background-elements/chest.png",
+     "medieval-fantasy/items/gold-chest-close.png"
+    ]
+   },
+   {
+    "id": "q38",
+    "query": "dragon | fire dragon | winged dragon",
+    "hit": true,
+    "top": [
+     "medieval-fantasy/monsters/dragon.png",
+     "prehistoric-platformer/monsters/dragon-2.png",
+     "rpg-battle-system/monster/dragon/sprite-sheet-258x209 - Copie.png",
+     "foozle/Fire_Ball/001.png",
+     "cs5475/magic/magic-fire-48.png"
+    ]
+   },
+   {
+    "id": "q39",
+    "query": "skull soldier | bone warrior",
+    "hit": false,
+    "top": [
+     "rpg-battle-system/char/warrior/sprite-sheet-2-240x104.png",
+     "rpg-battle-system/char/warrior/faceset-b.png",
+     "rpg-battle-system/char/warrior/faceset.png",
+     "rpg-battle-system/char/warrior2/faceset-b.png",
+     "rpg-battle-system/char/warrior2/faceset.png"
+    ]
+   },
+   {
+    "id": "q40",
+    "query": "bat | flying monster",
+    "hit": true,
+    "top": [
+     "medieval-fantasy/monsters/bat.png",
+     "prehistoric-platformer/monsters/pterodactyl-1.png",
+     "prehistoric-platformer/monsters/dragon-2.png",
+     "medieval-fantasy/monsters/dragon.png",
+     "rpg-battle-system/monster/bat/sprite-sheet-121x89.png"
+    ]
+   },
+   {
+    "id": "q41",
+    "query": "slime | gel blob",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/monster/slime/sprite-sheet-2-141x107.png",
+     "medieval-fantasy/monsters/slim.png",
+     "cs5475/explosions/explosion-frost-48.png",
+     "medieval-fantasy/fx/9.png",
+     "ninja-adventure/monsters/18.png"
+    ]
+   },
+   {
+    "id": "q42",
+    "query": "snake | serpent",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/monster/snake/sprite-sheet-2-147x94.png",
+     "medieval-fantasy/monsters/snake.png",
+     "ninja-adventure/monsters/6.png",
+     "ninja-adventure/monsters/20.png",
+     "medieval-fantasy/characters/8.png"
+    ]
+   },
+   {
+    "id": "q43",
+    "query": "ghost | phantom",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/monster/ghost/sprite-sheet-2-112x93.png",
+     "보류/space-shooter/ships/5.png",
+     "medieval-fantasy/fx/9.png",
+     "ninja-adventure/characters/23.png",
+     "ninja-adventure/characters/faceset/13.png"
+    ]
+   },
+   {
+    "id": "q44",
+    "query": "mushroom monster | mushroom beast | fungi monster",
+    "hit": true,
+    "top": [
+     "ninja-adventure/monsters/15.png",
+     "rpg-battle-system/monster/mushroom/sprite-sheet-192x163.png",
+     "ninja-adventure/monsters/10.png",
+     "medieval-fantasy/monsters/cyclop.png",
+     "prehistoric-platformer/monsters/bat-1.png"
+    ]
+   },
+   {
+    "id": "q45",
+    "query": "tyrannosaurus | t-rex | dino king",
+    "hit": true,
+    "top": [
+     "prehistoric-platformer/monsters/tyrannosaurus-2.png",
+     "prehistoric-platformer/monsters/mini-tyrannosaurus-1.png",
+     "prehistoric-platformer/monsters/mini-tyrannosaurus-2.png",
+     "rpg-battle-system/monster/dino/sprite-sheet-2-154x118.png",
+     "medieval-fantasy/monsters/king skeleton.png"
+    ]
+   },
+   {
+    "id": "q46",
+    "query": "mage character | wizard | mage sprite",
+    "hit": true,
+    "top": [
+     "medieval-fantasy/characters/9.png",
+     "rpg-battle-system/char/Wizard.png",
+     "medieval-fantasy/characters/10.png",
+     "rpg-battle-system/char/Wizard/sprite-sheet-161x106.png",
+     "rpg-battle-system/char/Wizard/sprite-sheet-b-161x106.png"
+    ]
+   },
+   {
+    "id": "q47",
+    "query": "archer shooting arrow | archery archer | bowman sprite",
+    "hit": true,
+    "top": [
+     "rpg-battle-system/char/bowman/sprite-sheet-b-158x173.png",
+     "rpg-battle-system/char/bowman.png",
+     "ninja-adventure/items/arrow.png",
+     "보류/western-fps-2d/item/weapons/arrow.png",
+     "rpg-battle-system/char/bowman/faceset.png"
+    ]
+   },
+   {
+    "id": "q48",
+    "query": "armored knight",
+    "hit": false,
+    "top": [
+     "rpg-battle-system/char/warrior/faceset-b.png",
+     "ninja-adventure/characters/faceset/18.png",
+     "ninja-adventure/characters/15.png",
+     "medieval-fantasy/background-elements/14.png",
+     "ninja-adventure/characters/18.png"
+    ]
+   },
+   {
+    "id": "q49",
+    "query": "wind swirl effect | wind whirl | effect spiral",
+    "hit": true,
+    "top": [
+     "foozle/Wind/002.png",
+     "prehistoric-platformer/fx/effects/2.png",
+     "prehistoric-platformer/fx/effects/smoke.png",
+     "보류/space-shooter/effects/shield-1.png",
+     "보류/space-shooter/effects/fx-6.png"
+    ]
+   }
+  ]
+ },
+ "_named": {
+  "q01": true,
+  "q02": true,
+  "q03": false,
+  "q04": false,
+  "q05": false,
+  "q06": false,
+  "q07": false,
+  "q08": false,
+  "q09": true,
+  "q10": true,
+  "q11": true,
+  "q12": false,
+  "q13": false,
+  "q14": false,
+  "q15": false,
+  "q16": false,
+  "q17": false,
+  "q18": false,
+  "q19": false,
+  "q20": true,
+  "q21": false,
+  "q22": false,
+  "q23": false,
+  "q24": false,
+  "q25": true,
+  "q26": false,
+  "q27": true,
+  "q28": false,
+  "q29": true,
+  "q30": true,
+  "q31": true,
+  "q32": true,
+  "q33": true,
+  "q34": true,
+  "q35": true,
+  "q36": true,
+  "q37": true,
+  "q38": true,
+  "q39": false,
+  "q40": true,
+  "q41": true,
+  "q42": true,
+  "q43": true,
+  "q44": true,
+  "q45": true,
+  "q46": true,
+  "q47": false,
+  "q48": false,
+  "q49": true
+ }
+}

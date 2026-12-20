@@ -1,0 +1,21 @@
+﻿id,query_ko,query_en,answers,유형,확인,정답_기준
+n01,김 붙은 삼각 주먹밥,,ninja-adventure/items/food/onigiri.png,구체적 물체,확실,삼각형 흰 밥에 검은 김이 붙어 있는 음식 아이콘
+n02,술집에 놓을 피아노,,보류/western-fps-2d/background-elements/piano.png,구체적 물체,확실,건반과 몸체가 보이는 독립된 피아노 소품
+n03,동물,,medieval-fantasy/animals/1.png;medieval-fantasy/animals/2.png;medieval-fantasy/animals/3.png;medieval-fantasy/animals/4.png;medieval-fantasy/animals/5.png;medieval-fantasy/animals/6.png;ninja-adventure/characters/dog.png,포괄 단어,확실,"실제 동물로 식별되는 생물의 전신, 가축과 야생동물 모두 포함하고 식재료는 제외"
+n04,땅을 뚫고 솟는 바위 가시,,foozle/Earth_Spike/,이펙트 묘사,확실,지면에서 뾰족한 암석이 위로 솟아오르는 동작이나 그 형상이 보이는 프레임
+n05,빨간 하트 아이콘,,ninja-adventure/items/heart.png,색+물체,확실,"붉은색이 주된 색인 하트 모양 아이콘, 십자가만 있는 회복 아이템은 제외"
+n06,엄니 달린 멧돼지 몬스터,,rpg-battle-system/monster/boar/,캐릭터·몬스터,확실,돼지형 몸통과 주둥이 옆으로 돌출된 엄니가 보이는 적 캐릭터
+n07,무덤 앞 비석,,보류/western-fps-2d/background-elements/grave-2.png;보류/western-fps-2d/background-elements/grave-3.png,구체적 물체,확실,"무덤 표식으로 놓는 돌 비석이나 십자형 묘비, 단순 표지판은 제외"
+n08,타격 순간 하얗게 튀는 불꽃,,cs5475/hit-sparks/hit-spark-white-32.png,이펙트 묘사,확실,충돌 지점에서 흰색 섬광이나 짧은 흰 파편이 퍼지는 피격 효과
+n09,초록색 선인장,,보류/western-fps-2d/background-elements/cactus-1.png;보류/western-fps-2d/background-elements/cactus-2.png;보류/western-fps-2d/background-elements/cactus-3.png,색+물체,확실,초록색 몸체에 가시나 위로 뻗은 가지가 보이는 선인장
+n10,두 바퀴 자전거,,,구체적 물체,정답없음,"두 바퀴와 안장, 페달로 움직이는 자전거 본체가 보여야 함"
+n11,해산물,,ninja-adventure/items/food/fish.png;ninja-adventure/items/food/shrimp.png;ninja-adventure/items/food/octopus.png;ninja-adventure/items/food/calamari.png,포괄 단어,확실,"생선, 새우, 문어, 오징어 등 해산물이 식재료나 요리로 표현된 아이콘"
+n12,입 벌리는 미믹,,rpg-battle-system/monster/mimic/,캐릭터·몬스터,확실,상자 형태의 몬스터가 뚜껑을 입처럼 벌려 이빨이나 혀를 드러내는 장면 포함
+n13,바닥에서 물기둥이 솟구치는 스킬,,foozle/Water_Geyser/,이펙트 묘사,확실,"아래에서 위로 물이 분출해 기둥을 이루는 효과, 수평 파도는 제외"
+n14,해골 표시 있는 나무통,,보류/western-fps-2d/background-elements/explosive-barrel.png,구체적 물체,확실,나무통 앞면에 해골 모양 경고 표식이 보이는 소품
+n15,주황색 닌자,,ninja-adventure/characters/2.png,캐릭터·몬스터,확실,"주황색 복면과 닌자 복장을 갖춘 전신 캐릭터, 얼굴 초상만 있는 경우 제외"
+n16,갈색 나무통,,medieval-fantasy/items/barrel.png;보류/western-fps-2d/background-elements/barrel.png;보류/western-fps-2d/background-elements/explosive-barrel.png,색+물체,확실,"갈색 나무 판자와 둘레를 감싼 띠가 보이는 통, 표식 유무 무관"
+n17,구름 사이로 나는 프로펠러 헬기,,,구체적 물체,정답없음,구름이 있는 하늘에 주 회전날개와 헬기 동체가 함께 보이는 장면
+n18,순간이동 포탈 열리는 효과,,foozle/Portal/,이펙트 묘사,확실,"통과할 수 있는 출입구 형태가 나타나는 공간 이동 효과, 단순 타격 섬광은 제외"
+n19,초밥,,ninja-adventure/items/food/sushi.png;ninja-adventure/items/food/sushi-2.png,구체적 물체,확실,"밥 위에 재료를 얹거나 김으로 말아 만든 초밥 아이콘, 주먹밥은 제외"
+n20,초록 거북이,,medieval-fantasy/animals/1.png,색+물체,확실,초록색 등딱지와 머리 또는 다리가 구분되는 거북이 전신

@@ -1,0 +1,431 @@
+{
+ "불덩이": [
+  "fireball",
+  "burning orb"
+ ],
+ "불꽃이 터지는 이펙트": [
+  "explosion",
+  "fireworks",
+  "spark effect"
+ ],
+ "번개 이펙트": [
+  "lightning effect",
+  "spark shock"
+ ],
+ "초록색 십자 회복 이펙트": [
+  "green crossheal effect",
+  "healing cross"
+ ],
+ "빨간 십자 회복 이펙트": [
+  "red cross healing effect"
+ ],
+ "할퀴는 발톱 자국": [
+  "claw marks",
+  "scratch marks"
+ ],
+ "칼로 베는 검기 이펙트": [
+  "sword slice effect",
+  "blade cut animation"
+ ],
+ "초승달 모양 보라색 베기": [
+  "crescent moon purple slice",
+  "purple crescent blade"
+ ],
+ "연기": [
+  "smoke effect",
+  "fog effect"
+ ],
+ "물결치는 수면": [
+  "wavy water",
+  "ripple effect"
+ ],
+ "얼음": [
+  "ice block",
+  "frost effect"
+ ],
+ "성스러운 십자가 빛": [
+  "holy cross light",
+  "radiant cross effect"
+ ],
+ "빛나는 원형 고리 이펙트": [
+  "glowing circular ring effect"
+ ],
+ "빨간 회복 물약": [
+  "red healing potion"
+ ],
+ "파란 물약": [
+  "blue potion",
+  "healing potion"
+ ],
+ "투구": [
+  "helmet",
+  "armor headpiece"
+ ],
+ "갑옷": [
+  "armor",
+  "shield",
+  "chestplate"
+ ],
+ "신발": [
+  "shoe",
+  "boot",
+  "sneaker"
+ ],
+ "단검": [
+  "short sword",
+  "dagger"
+ ],
+ "활": [
+  "arrow",
+  "bow effect"
+ ],
+ "창": [
+  "window",
+  "pane",
+  "shield"
+ ],
+ "반지": [
+  "ring",
+  "jewel"
+ ],
+ "목걸이": [
+  "necklace",
+  "pendant"
+ ],
+ "마법책": [
+  "magic book",
+  "spellbook"
+ ],
+ "두루마리": [
+  "scroll",
+  "parchment"
+ ],
+ "마법사 모자": [
+  "wizard hat"
+ ],
+ "방패": [
+  "shield",
+  "defender plate"
+ ],
+ "빵": [
+  "bread",
+  "loaf",
+  "slice"
+ ],
+ "열쇠": [
+  "key",
+  "treasure key"
+ ],
+ "금화": [
+  "gold coin",
+  "treasure coin"
+ ],
+ "보석": [
+  "gem",
+  "jewel",
+  "sparkle effect"
+ ],
+ "보물상자": [
+  "treasure chest",
+  "chest",
+  "loot box"
+ ],
+ "트로피 컵": [
+  "trophy cup",
+  "trophy stand"
+ ],
+ "표창": [
+  "arrow",
+  "projectile"
+ ],
+ "도끼": [
+  "axe",
+  "sword"
+ ],
+ "망치": [
+  "hammer",
+  "smash effect"
+ ],
+ "나무 상자": [
+  "wood crate",
+  "wooden chest"
+ ],
+ "드래곤": [
+  "dragon",
+  "fire dragon",
+  "winged dragon"
+ ],
+ "해골 병사": [
+  "skull soldier",
+  "bone warrior"
+ ],
+ "박쥐": [
+  "bat",
+  "flying monster"
+ ],
+ "슬라임": [
+  "slime",
+  "gel blob"
+ ],
+ "뱀": [
+  "snake",
+  "serpent"
+ ],
+ "유령": [
+  "ghost",
+  "phantom"
+ ],
+ "버섯 몬스터": [
+  "mushroom beast",
+  "fungi monster"
+ ],
+ "티라노사우루스": [
+  "t-rex",
+  "dino king"
+ ],
+ "마법사 캐릭터": [
+  "wizard",
+  "mage sprite"
+ ],
+ "활 쏘는 궁수": [
+  "archery archer",
+  "bowman sprite"
+ ],
+ "갑옷 입은 성기사": [
+  "armored knight"
+ ],
+ "바람 소용돌이 이펙트": [
+  "wind whirl",
+  "effect spiral"
+ ],
+ "상자": [
+  "box",
+  "crate"
+ ],
+ "무기": [
+  "weapon",
+  "sword",
+  "gun"
+ ],
+ "물약": [
+  "potion",
+  "healing sprite"
+ ],
+ "몬스터": [
+  "monster",
+  "enemy sprite"
+ ],
+ "이펙트": [
+  "effect",
+  "glow",
+  "shimmer"
+ ],
+ "음식": [
+  "food icon",
+  "meal sprite"
+ ],
+ "붉은 반지": [
+  "red ring"
+ ],
+ "파란 보석": [
+  "blue gem",
+  "sapphire gem"
+ ],
+ "초록 물약": [
+  "green potion",
+  "healing sprite"
+ ],
+ "금색 열쇠": [
+  "golden key"
+ ],
+ "빨간 하트": [
+  "red heart",
+  "love symbol"
+ ],
+ "보라색 버섯": [
+  "purple mushroom",
+  "enchanted fungus"
+ ],
+ "하트": [
+  "heart",
+  "love symbol"
+ ],
+ "버섯": [
+  "mushroom",
+  "fungus",
+  "spore"
+ ],
+ "십자 회복 이펙트": [
+  "crossheal effect",
+  "healing cross"
+ ],
+ "초승달 모양 베기": [
+  "crescent slice",
+  "moon slice"
+ ],
+ "회복 물약": [
+  "healing potion",
+  "health bottle"
+ ],
+ "fireball": [
+  "fireball",
+  "energy orb"
+ ],
+ "나무 방패": [
+  "wood shield",
+  "tree guard"
+ ],
+ "금화 더미": [
+  "gold pile",
+  "treasure heap"
+ ],
+ "얼음 기둥": [
+  "ice pillar",
+  "frost column"
+ ],
+ "번개 구름": [
+  "lightning cloud",
+  "thunderbolt sprite"
+ ],
+ "초록 슬라임": [
+  "green slime",
+  "toxic blob"
+ ],
+ "붉은 드래곤": [
+  "red dragon",
+  "fire breath effect"
+ ],
+ "횃불": [
+  "torch",
+  "flame effect"
+ ],
+ "마법 책": [
+  "magic spellbook"
+ ],
+ "깃발": [
+  "flag",
+  "banner"
+ ],
+ "통나무": [
+  "log",
+  "tree trunk"
+ ],
+ "분홍 꽃": [
+  "pink flower",
+  "rose bloom"
+ ],
+ "물고기": [
+  "fish",
+  "aquatic creature"
+ ],
+ "폭탄": [
+  "explosion",
+  "bomb",
+  "blast effect"
+ ],
+ "화살": [
+  "arrow",
+  "projectile"
+ ],
+ "구운 고기": [
+  "grilled meat",
+  "roasted meat slice"
+ ],
+ "노란 별": [
+  "yellow star",
+  "golden star"
+ ],
+ "나무 문": [
+  "wood door",
+  "tree gate"
+ ],
+ "사다리": [
+  "ladder",
+  "climbing gear"
+ ],
+ "보물 지도": [
+  "treasure map",
+  "compass",
+  "chest mark"
+ ],
+ "김 붙은 삼각 주먹밥": [
+  "kimchi triangle rice ball"
+ ],
+ "술집에 놓을 피아노": [
+  "vintage piano",
+  "pub piano"
+ ],
+ "동물": [
+  "animal",
+  "creature",
+  "mascot"
+ ],
+ "땅을 뚫고 솟는 바위 가시": [
+  "spike eruption",
+  "rock thorns"
+ ],
+ "빨간 하트 아이콘": [
+  "red heart icon",
+  "love symbol"
+ ],
+ "엄니 달린 멧돼지 몬스터": [
+  "wild pig monster",
+  "tusked wild pig"
+ ],
+ "무덤 앞 비석": [
+  "tombstone",
+  "gravestone"
+ ],
+ "타격 순간 하얗게 튀는 불꽃": [
+  "explosion spark",
+  "white blast"
+ ],
+ "초록색 선인장": [
+  "green cactus",
+  "desert plant"
+ ],
+ "두 바퀴 자전거": [
+  "bicycle",
+  "two-wheeler"
+ ],
+ "해산물": [
+  "sea creature",
+  "fish sprite"
+ ],
+ "입 벌리는 미믹": [
+  "opening mimic",
+  "gap-mouth mimic"
+ ],
+ "바닥에서 물기둥이 솟구치는 스킬": [
+  "water jet",
+  "spraying effect"
+ ],
+ "해골 표시 있는 나무통": [
+  "skull-marked barrel",
+  "bone-decorated drum"
+ ],
+ "주황색 닌자": [
+  "orange ninja",
+  "shadow warrior"
+ ],
+ "갈색 나무통": [
+  "wooden barrel",
+  "brown drum"
+ ],
+ "구름 사이로 나는 프로펠러 헬기": [
+  "propeller plane",
+  "flying silhouette"
+ ],
+ "순간이동 포탈 열리는 효과": [
+  "teleport portal effect",
+  "portal glitch effect"
+ ],
+ "초밥": [
+  "sushi plate",
+  "delicious dish"
+ ],
+ "초록 거북이": [
+  "green turtle",
+  "forest turtle"
+ ]
+}

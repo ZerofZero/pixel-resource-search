@@ -1,0 +1,280 @@
+{
+ "x07": {
+  "query": "붉은 반지",
+  "color": "red",
+  "by_cond": {
+   "I+색": [
+    "보류/western-fps-2d/item/weapons/bullet-2.png",
+    "보류/western-fps-2d/item/weapons/bullet-5.png",
+    "rpg-battle-system/item/68.png",
+    "보류/western-fps-2d/item/weapons/bullet-4.png",
+    "ninja-adventure/fx/2.png"
+   ],
+   "H+색": [
+    "rpg-battle-system/item/68.png",
+    "prehistoric-platformer/items/6.png",
+    "ninja-adventure/fx/2.png",
+    "rpg-battle-system/item/38.png",
+    "rpg-battle-system/item/39.png"
+   ],
+   "M+색": [
+    "보류/western-fps-2d/item/weapons/bullet-2.png",
+    "보류/western-fps-2d/item/weapons/bullet-5.png",
+    "rpg-battle-system/item/68.png",
+    "prehistoric-platformer/items/6.png",
+    "ninja-adventure/fx/2.png"
+   ]
+  },
+  "numbers": {
+   "보류/western-fps-2d/item/weapons/bullet-2.png": 1,
+   "보류/western-fps-2d/item/weapons/bullet-5.png": 2,
+   "rpg-battle-system/item/68.png": 3,
+   "보류/western-fps-2d/item/weapons/bullet-4.png": 4,
+   "ninja-adventure/fx/2.png": 5,
+   "prehistoric-platformer/items/6.png": 6,
+   "rpg-battle-system/item/38.png": 7,
+   "rpg-battle-system/item/39.png": 8
+  },
+  "deg": {
+   "보류/western-fps-2d/item/weapons/bullet-2.png": 345.0,
+   "보류/western-fps-2d/item/weapons/bullet-5.png": 355.0,
+   "rpg-battle-system/item/68.png": 305.0,
+   "보류/western-fps-2d/item/weapons/bullet-4.png": 335.0,
+   "ninja-adventure/fx/2.png": 315.0,
+   "prehistoric-platformer/items/6.png": 335.0,
+   "rpg-battle-system/item/38.png": 305.0,
+   "rpg-battle-system/item/39.png": 305.0
+  }
+ },
+ "x08": {
+  "query": "파란 보석",
+  "color": "blue",
+  "by_cond": {
+   "I+색": [
+    "cs5475/magic/magic-arcane-48.png",
+    "medieval-fantasy/fx/7.png",
+    "보류/space-shooter/effects/shield-1.png",
+    "cs5475/magic/magic-ice-48.png",
+    "cs5475/magic/magic-arcane-32.png"
+   ],
+   "H+색": [
+    "보류/space-shooter/items/gem-1.png",
+    "medieval-fantasy/fx/7.png",
+    "보류/top-down-shooter/effects/2.png",
+    "보류/top-down-shooter/effects/explosion.png",
+    "prehistoric-platformer/fx/effects/smoke.png"
+   ],
+   "M+색": [
+    "cs5475/magic/magic-arcane-48.png",
+    "medieval-fantasy/fx/7.png",
+    "보류/space-shooter/effects/shield-1.png",
+    "cs5475/magic/magic-ice-48.png",
+    "cs5475/magic/magic-arcane-32.png"
+   ]
+  },
+  "numbers": {
+   "cs5475/magic/magic-arcane-48.png": 1,
+   "medieval-fantasy/fx/7.png": 2,
+   "보류/space-shooter/effects/shield-1.png": 3,
+   "cs5475/magic/magic-ice-48.png": 4,
+   "cs5475/magic/magic-arcane-32.png": 5,
+   "보류/space-shooter/items/gem-1.png": 6,
+   "보류/top-down-shooter/effects/2.png": 7,
+   "보류/top-down-shooter/effects/explosion.png": 8,
+   "prehistoric-platformer/fx/effects/smoke.png": 9
+  },
+  "deg": {
+   "cs5475/magic/magic-arcane-48.png": 25.0,
+   "medieval-fantasy/fx/7.png": 35.0,
+   "보류/space-shooter/effects/shield-1.png": 305.0,
+   "cs5475/magic/magic-ice-48.png": 25.0,
+   "cs5475/magic/magic-arcane-32.png": 25.0,
+   "보류/space-shooter/items/gem-1.png": 265.0,
+   "보류/top-down-shooter/effects/2.png": 35.0,
+   "보류/top-down-shooter/effects/explosion.png": 215.0,
+   "prehistoric-platformer/fx/effects/smoke.png": 185.0
+  }
+ },
+ "x09": {
+  "query": "초록 물약",
+  "color": "green",
+  "by_cond": {
+   "I+색": [
+    "rpg-battle-system/item/11.png",
+    "보류/western-fps-2d/background-elements/bottle-3.png",
+    "보류/top-down-shooter/characters/turret/1.png",
+    "보류/top-down-shooter/characters/turret/2.png",
+    "보류/western-fps-2d/particles/bottle-1.png"
+   ],
+   "H+색": [
+    "prehistoric-platformer/fx/effects/smoke.png",
+    "보류/space-shooter/effects/shield-1.png",
+    "rpg-battle-system/item/13.png",
+    "보류/top-down-shooter/effects/explosion.png",
+    "medieval-fantasy/items/food-&-potion/potion.png"
+   ],
+   "M+색": [
+    "rpg-battle-system/item/11.png",
+    "보류/western-fps-2d/background-elements/bottle-3.png",
+    "보류/top-down-shooter/characters/turret/1.png",
+    "보류/top-down-shooter/characters/turret/2.png",
+    "보류/western-fps-2d/particles/bottle-1.png"
+   ]
+  },
+  "numbers": {
+   "rpg-battle-system/item/11.png": 1,
+   "보류/western-fps-2d/background-elements/bottle-3.png": 2,
+   "보류/top-down-shooter/characters/turret/1.png": 3,
+   "보류/top-down-shooter/characters/turret/2.png": 4,
+   "보류/western-fps-2d/particles/bottle-1.png": 5,
+   "prehistoric-platformer/fx/effects/smoke.png": 6,
+   "보류/space-shooter/effects/shield-1.png": 7,
+   "rpg-battle-system/item/13.png": 8,
+   "보류/top-down-shooter/effects/explosion.png": 9,
+   "medieval-fantasy/items/food-&-potion/potion.png": 10
+  },
+  "deg": {
+   "rpg-battle-system/item/11.png": 285.0,
+   "보류/western-fps-2d/background-elements/bottle-3.png": 5.0,
+   "보류/top-down-shooter/characters/turret/1.png": 315.0,
+   "보류/top-down-shooter/characters/turret/2.png": 315.0,
+   "보류/western-fps-2d/particles/bottle-1.png": 5.0,
+   "prehistoric-platformer/fx/effects/smoke.png": 85.0,
+   "보류/space-shooter/effects/shield-1.png": 205.0,
+   "rpg-battle-system/item/13.png": 85.0,
+   "보류/top-down-shooter/effects/explosion.png": 115.0,
+   "medieval-fantasy/items/food-&-potion/potion.png": 285.0
+  }
+ },
+ "x10": {
+  "query": "금색 열쇠",
+  "color": "gold",
+  "by_cond": {
+   "I+색": [
+    "보류/western-fps-2d/hud/icons/key.png",
+    "보류/western-fps-2d/item/key-gold.png",
+    "ninja-adventure/items/gold-key.png",
+    "prehistoric-platformer/items/item.png",
+    "prehistoric-platformer/items/1.png"
+   ],
+   "H+색": [
+    "보류/western-fps-2d/hud/icons/key.png",
+    "보류/western-fps-2d/item/key-gold.png",
+    "ninja-adventure/items/gold-key.png",
+    "prehistoric-platformer/items/22.png",
+    "prehistoric-platformer/items/1.png"
+   ],
+   "M+색": [
+    "보류/western-fps-2d/hud/icons/key.png",
+    "보류/western-fps-2d/item/key-gold.png",
+    "ninja-adventure/items/gold-key.png",
+    "prehistoric-platformer/items/item.png",
+    "prehistoric-platformer/items/1.png"
+   ]
+  },
+  "numbers": {
+   "보류/western-fps-2d/hud/icons/key.png": 1,
+   "보류/western-fps-2d/item/key-gold.png": 2,
+   "ninja-adventure/items/gold-key.png": 3,
+   "prehistoric-platformer/items/item.png": 4,
+   "prehistoric-platformer/items/1.png": 5,
+   "prehistoric-platformer/items/22.png": 6
+  },
+  "deg": {
+   "보류/western-fps-2d/hud/icons/key.png": 10.0,
+   "보류/western-fps-2d/item/key-gold.png": 0.0,
+   "ninja-adventure/items/gold-key.png": 20.0,
+   "prehistoric-platformer/items/item.png": 20.0,
+   "prehistoric-platformer/items/1.png": 20.0,
+   "prehistoric-platformer/items/22.png": 20.0
+  }
+ },
+ "x11": {
+  "query": "빨간 하트",
+  "color": "red",
+  "by_cond": {
+   "I+색": [
+    "ninja-adventure/hud/heart.png",
+    "medieval-fantasy/hud/full-heart.png",
+    "ninja-adventure/items/heart.png",
+    "보류/western-fps-2d/item/cards/icon-2.png",
+    "보류/western-fps-2d/item/cards/little-icon-2.png"
+   ],
+   "H+색": [
+    "ninja-adventure/hud/heart.png",
+    "medieval-fantasy/hud/full-heart.png",
+    "보류/western-fps-2d/item/cards/icon-2.png",
+    "ninja-adventure/items/heart.png",
+    "보류/western-fps-2d/item/cards/little-icon-2.png"
+   ],
+   "M+색": [
+    "ninja-adventure/hud/heart.png",
+    "medieval-fantasy/hud/full-heart.png",
+    "ninja-adventure/items/heart.png",
+    "보류/western-fps-2d/item/cards/icon-2.png",
+    "보류/western-fps-2d/item/cards/little-icon-2.png"
+   ]
+  },
+  "numbers": {
+   "ninja-adventure/hud/heart.png": 1,
+   "medieval-fantasy/hud/full-heart.png": 2,
+   "ninja-adventure/items/heart.png": 3,
+   "보류/western-fps-2d/item/cards/icon-2.png": 4,
+   "보류/western-fps-2d/item/cards/little-icon-2.png": 5
+  },
+  "deg": {
+   "ninja-adventure/hud/heart.png": 5.0,
+   "medieval-fantasy/hud/full-heart.png": 355.0,
+   "ninja-adventure/items/heart.png": 355.0,
+   "보류/western-fps-2d/item/cards/icon-2.png": 355.0,
+   "보류/western-fps-2d/item/cards/little-icon-2.png": 355.0
+  }
+ },
+ "x12": {
+  "query": "보라색 버섯",
+  "color": "purple",
+  "by_cond": {
+   "I+색": [
+    "rpg-battle-system/monster/mushroom/sprite-sheet-2-192x163.png",
+    "ninja-adventure/monsters/15.png",
+    "rpg-battle-system/item/2.png",
+    "보류/western-fps-2d/hud/facesets/10.png",
+    "medieval-fantasy/background-elements/19.png"
+   ],
+   "H+색": [
+    "rpg-battle-system/monster/mushroom/sprite-sheet-2-192x163.png",
+    "ninja-adventure/monsters/15.png",
+    "medieval-fantasy/monsters/leonard.png",
+    "medieval-fantasy/characters/6.png",
+    "medieval-fantasy/characters/0-characters.png"
+   ],
+   "M+색": [
+    "rpg-battle-system/monster/mushroom/sprite-sheet-2-192x163.png",
+    "ninja-adventure/monsters/15.png",
+    "rpg-battle-system/item/2.png",
+    "보류/western-fps-2d/hud/facesets/10.png",
+    "medieval-fantasy/background-elements/19.png"
+   ]
+  },
+  "numbers": {
+   "rpg-battle-system/monster/mushroom/sprite-sheet-2-192x163.png": 1,
+   "ninja-adventure/monsters/15.png": 2,
+   "rpg-battle-system/item/2.png": 3,
+   "보류/western-fps-2d/hud/facesets/10.png": 4,
+   "medieval-fantasy/background-elements/19.png": 5,
+   "medieval-fantasy/monsters/leonard.png": 6,
+   "medieval-fantasy/characters/6.png": 7,
+   "medieval-fantasy/characters/0-characters.png": 8
+  },
+  "deg": {
+   "rpg-battle-system/monster/mushroom/sprite-sheet-2-192x163.png": 50.0,
+   "ninja-adventure/monsters/15.png": 280.0,
+   "rpg-battle-system/item/2.png": 90.0,
+   "보류/western-fps-2d/hud/facesets/10.png": 250.0,
+   "medieval-fantasy/background-elements/19.png": 260.0,
+   "medieval-fantasy/monsters/leonard.png": 130.0,
+   "medieval-fantasy/characters/6.png": 250.0,
+   "medieval-fantasy/characters/0-characters.png": 250.0
+  }
+ }
+}

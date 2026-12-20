@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+data/registered/
+results/swap/
+results/app_saved/
+results/_check/
+*.zip
+.DS_Store

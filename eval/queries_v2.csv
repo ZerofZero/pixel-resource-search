@@ -1,0 +1,50 @@
+﻿id,query_ko,query_en,answers,유형,확인
+q01,불덩이,fireball,rpg-battle-system/fx/9.png;ninja-adventure/items/fireball.png;foozle/Fire_Ball/;foozle/Icons/tile000.png;보류/top-down-shooter/effects/4.png,이펙트,확실
+q02,불꽃이 터지는 이펙트,fire burst effect,rpg-battle-system/fx/11.png;rpg-battle-system/fx/11-b.png;cs5475/explosions/explosion-fire-32-a.png;cs5475/explosions/explosion-fire-32-b.png;cs5475/explosions/explosion-fire-48-a.png;cs5475/explosions/explosion-fire-48-b.png;cs5475/explosions/explosion-fire-64-a.png;cs5475/explosions/explosion-fire-64-b.png;foozle/Explosion/;foozle/Icons/tile005.png;보류/western-fps-2d/fx/explosion.png;보류/top-down-shooter/effects/explosion.png,이펙트,확실
+q03,번개 이펙트,lightning bolt effect,rpg-battle-system/fx/2.png;rpg-battle-system/fx/2-b.png;medieval-fantasy/items/element/3.png,이펙트,확실
+q04,초록색 십자 회복 이펙트,green plus heal effect,rpg-battle-system/fx/7-b.png,이펙트,확실
+q05,빨간 십자 회복 이펙트,red plus heal effect,rpg-battle-system/fx/7.png,이펙트,확실
+q06,할퀴는 발톱 자국,claw scratch effect,rpg-battle-system/fx/10.png,이펙트,확실
+q07,칼로 베는 검기 이펙트,sword slash effect,rpg-battle-system/fx/5.png;rpg-battle-system/fx/5-b.png;rpg-battle-system/fx/6.png;rpg-battle-system/fx/6-b.png;ninja-adventure/fx/8.png;ninja-adventure/fx/9.png;ninja-adventure/fx/10.png;ninja-adventure/fx/11.png,이펙트,확실
+q08,초승달 모양 보라색 베기,purple crescent slash,rpg-battle-system/fx/4.png;rpg-battle-system/fx/4-b.png,이펙트,확실
+q09,연기,smoke puff,prehistoric-platformer/fx/effects/smoke.png;rpg-battle-system/fx/13.png;rpg-battle-system/fx/13-b.png;ninja-adventure/fx/18.png;보류/western-fps-2d/fx/smoke-1.png;보류/western-fps-2d/fx/smoke-2.png,이펙트,확실
+q10,물결치는 수면,water surface wave,prehistoric-platformer/fx/effects/water.png,이펙트,확실
+q11,얼음,ice,ninja-adventure/items/ice-spike.png;ninja-adventure/items/scroll-ice.png;medieval-fantasy/items/element/6.png;cs5475/explosions/explosion-frost-32.png;cs5475/explosions/explosion-frost-48.png;cs5475/explosions/explosion-frost-64.png;cs5475/hit-sparks/hit-spark-frost-32.png;cs5475/magic/magic-ice-48.png,이펙트,확실
+q12,성스러운 십자가 빛,holy cross light,rpg-battle-system/fx/12.png;rpg-battle-system/fx/12-b.png;medieval-fantasy/fx/10.png,이펙트,확실
+q13,빛나는 원형 고리 이펙트,glowing ring effect,rpg-battle-system/fx/1.png;rpg-battle-system/fx/1-b.png,이펙트,확실
+q14,빨간 회복 물약,red health potion,rpg-battle-system/item/10.png;ninja-adventure/items/life-pot.png,아이템,확실
+q15,파란 물약,blue potion,rpg-battle-system/item/12.png;ninja-adventure/items/water-pot.png,아이템,확실
+q16,투구,helmet,rpg-battle-system/item/1.png;rpg-battle-system/item/4.png;rpg-battle-system/item/48.png;rpg-battle-system/item/71.png,아이템,확실
+q17,갑옷,armor,rpg-battle-system/item/2.png;rpg-battle-system/item/5.png;rpg-battle-system/item/69.png;rpg-battle-system/item/70.png,아이템,확실
+q18,신발,boots,rpg-battle-system/item/3.png;rpg-battle-system/item/6.png;rpg-battle-system/item/54.png;보류/western-fps-2d/item/boot.png;보류/western-fps-2d/item/all.png,아이템,확실
+q19,단검,dagger,rpg-battle-system/item/31.png;rpg-battle-system/item/32.png;rpg-battle-system/item/33.png;보류/western-fps-2d/item/weapons/6-icon.png;보류/western-fps-2d/item/weapons/6-in-game.png,아이템,확실
+q20,활,bow,rpg-battle-system/item/34.png;ninja-adventure/weapons/bow.png,아이템,확실
+q21,창,spear,rpg-battle-system/item/16.png;rpg-battle-system/item/46.png;ninja-adventure/weapons/lance.png,아이템,확실
+q22,반지,ring,rpg-battle-system/item/37.png;rpg-battle-system/item/38.png;rpg-battle-system/item/68.png,아이템,확실
+q23,목걸이,necklace,rpg-battle-system/item/39.png,아이템,확실
+q24,마법책,spell book,rpg-battle-system/item/40.png;rpg-battle-system/item/41.png;rpg-battle-system/item/42.png;rpg-battle-system/item/62.png,아이템,확실
+q25,두루마리,scroll,rpg-battle-system/item/22.png;rpg-battle-system/item/23.png;rpg-battle-system/item/24.png;rpg-battle-system/item/25.png;ninja-adventure/items/scroll-empty.png;ninja-adventure/items/scroll-fire.png;ninja-adventure/items/scroll-ice.png;ninja-adventure/items/scroll-plant.png;ninja-adventure/items/scroll-rock.png;ninja-adventure/items/scroll-thunder.png,아이템,확실
+q26,마법사 모자,wizard hat,rpg-battle-system/item/44.png,아이템,확실
+q27,방패,shield,rpg-battle-system/item/66.png;rpg-battle-system/item/74.png;rpg-battle-system/item/28.png;rpg-battle-system/item/29.png;보류/space-shooter/effects/shield-1.png;보류/space-shooter/effects/shield-2.png,아이템,확실
+q28,빵,bread,rpg-battle-system/item/14.png;rpg-battle-system/item/15.png,아이템,확실
+q29,열쇠,key,ninja-adventure/items/gold-key.png;ninja-adventure/items/silver-key.png;보류/western-fps-2d/item/key-gold.png;보류/western-fps-2d/item/key-silver.png;보류/western-fps-2d/hud/icons/key.png,아이템,확실
+q30,금화,gold coin,ninja-adventure/items/gold-coin.png;ninja-adventure/items/coin-2.png;medieval-fantasy/items/gold-&-gem/coin.png;medieval-fantasy/items/gold-&-gem/gold.png;보류/western-fps-2d/item/coin.png,아이템,확실
+q31,보석,gem,medieval-fantasy/items/gold-&-gem/gem-1.png;medieval-fantasy/items/gold-&-gem/gem-2.png;medieval-fantasy/items/gold-&-gem/gem-3.png;medieval-fantasy/items/gold-&-gem/gem-4.png;rpg-battle-system/item/57.png;보류/space-shooter/items/gem-1.png;보류/space-shooter/items/gem-4.png;보류/western-fps-2d/item/rubis.png,아이템,확실
+q32,보물상자,treasure chest,ninja-adventure/items/big-treasure-chest.png;ninja-adventure/items/little-treasure-chest.png;medieval-fantasy/items/gold-chest-close.png;medieval-fantasy/items/gold-chest-open.png;medieval-fantasy/items/wood-chest-close.png;medieval-fantasy/items/wood-chest-open.png;rpg-battle-system/item/chest/;보류/western-fps-2d/background-elements/chest.png;보류/western-fps-2d/hud/icons/chest.png,아이템,확실
+q33,트로피 컵,golden cup trophy,ninja-adventure/items/gold-cup.png;ninja-adventure/items/silver-cup.png;medieval-fantasy/items/gold-&-gem/gold-cup.png;rpg-battle-system/item/26.png,아이템,확실
+q34,표창,shuriken,ninja-adventure/items/shuriken.png,아이템,확실
+q35,도끼,axe,ninja-adventure/weapons/axe.png;보류/western-fps-2d/item/weapons/9-icon.png;보류/western-fps-2d/item/weapons/9-in-game.png,아이템,확실
+q36,망치,hammer,ninja-adventure/weapons/hammer.png,아이템,확실
+q37,나무 상자,wooden crate,medieval-fantasy/items/crate.png;보류/western-fps-2d/background-elements/crate-1.png;보류/western-fps-2d/background-elements/crate-2.png;보류/western-fps-2d/hud/icons/crate.png;보류/space-shooter/items/crate-1.png,아이템,확실
+q38,드래곤,dragon,rpg-battle-system/monster/dragon/;medieval-fantasy/monsters/dragon.png;prehistoric-platformer/monsters/dragon-1.png;prehistoric-platformer/monsters/dragon-2.png,몬스터,확실
+q39,해골 병사,skeleton,medieval-fantasy/monsters/skeleton.png;medieval-fantasy/monsters/king skeleton.png,몬스터,확실
+q40,박쥐,bat,rpg-battle-system/monster/bat/;medieval-fantasy/monsters/bat.png;prehistoric-platformer/monsters/bat-1.png;prehistoric-platformer/monsters/bat-2.png,몬스터,확실
+q41,슬라임,slime,rpg-battle-system/monster/slime/;medieval-fantasy/monsters/slim.png,몬스터,확실
+q42,뱀,snake,rpg-battle-system/monster/snake/;medieval-fantasy/monsters/snake.png,몬스터,확실
+q43,유령,ghost,rpg-battle-system/monster/ghost/,몬스터,확실
+q44,버섯 몬스터,mushroom monster,rpg-battle-system/monster/mushroom/,몬스터,확실
+q45,티라노사우루스,tyrannosaurus dinosaur,prehistoric-platformer/monsters/tyrannosaurus-1.png;prehistoric-platformer/monsters/tyrannosaurus-2.png;prehistoric-platformer/monsters/mini-tyrannosaurus-1.png;prehistoric-platformer/monsters/mini-tyrannosaurus-2.png;rpg-battle-system/monster/dino/,몬스터,확실
+q46,마법사 캐릭터,wizard character,rpg-battle-system/char/Wizard/;rpg-battle-system/char/mage/,캐릭터,확실
+q47,활 쏘는 궁수,archer character,rpg-battle-system/char/bowman/,캐릭터,확실
+q48,갑옷 입은 성기사,paladin knight,rpg-battle-system/char/paladin/,캐릭터,확실
+q49,바람 소용돌이 이펙트,wind swirl effect,rpg-battle-system/fx/14.png;rpg-battle-system/fx/14-b.png;foozle/Tornado/;foozle/Wind/;foozle/Icons/tile009.png;foozle/Icons/tile003.png,이펙트,확실
