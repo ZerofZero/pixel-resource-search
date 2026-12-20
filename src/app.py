@@ -83,7 +83,7 @@ def do_search(query: str, mode: str, expand_on: bool, color_on: bool, bg_on: boo
 
 
 def pick(paths: list[str], degs: list, cur_deg: float, keep_outline: bool, evt: gr.SelectData):
-    # (10:35 크롬 점검에서 발견) 원래는 0도 그림을 먼저 내고 슬라이더 변경이 다시 그리게 해서, 두 갱신이 겹쳐 '색 변형' 칸이 깨진 그림으로 나옴
+    # 원래는 0도 그림을 먼저 내고 슬라이더 변경이 다시 그리게 해서, 두 갱신이 겹쳐 '색 변형' 칸이 깨진 그림으로 나옴
     # → 선택할 때 바로 최종 각도로 한 번만 그림. 슬라이더는 사람이 움직일 때(input)만 다시 그림
     p = paths[evt.index]
     rep, _ = representative(load_rgba(resolve(p)), p)
@@ -121,7 +121,7 @@ with gr.Blocks(title="도트 리소스 검색 + 팔레트 스왑", css=CSS) as d
     with gr.Row():
         query = gr.Textbox(label="검색어", placeholder="예: 불꽃이 터지는 이펙트, 보물상자, 파란 물약", scale=5)
         btn = gr.Button("검색", variant="primary", scale=1)
-    # (11:30 앱 정리) 실험용 설정은 접어 둠. 기본값 = 최종 방식(번역+확장+배경 감점+파일명 가산점)
+    # 실험용 설정은 접어 둠. 기본값 = 최종 방식(번역+확장+배경 감점+파일명 가산점)
     with gr.Accordion("고급 설정 (실험 비교용)", open=False):
         with gr.Row():
             mode = gr.Radio(["한국어 → 번역(EXAONE) → 그림 검색", "번역 없이 다국어 모델"], value="한국어 → 번역(EXAONE) → 그림 검색", label="방식", scale=2)

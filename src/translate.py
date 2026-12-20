@@ -42,7 +42,7 @@ def translate(queries: list[str]) -> list[str]:
         if q not in cache:
             body = json.dumps({"model": MODEL, "prompt": PROMPT.format(q=q), "stream": False,
                                "keep_alive": "30m",
-                               # (10:40 속도) 첫 줄만 쓰므로 줄바꿈에서 멈추고 길이 제한. 결과(첫 줄)는 같음
+                               # 속도: 첫 줄만 쓰므로 줄바꿈에서 멈추고 길이 제한. 결과(첫 줄)는 같음
                                "options": {"temperature": 0, "num_predict": 32, "stop": ["\n"]}}).encode()
             req = urllib.request.Request(URL, data=body, headers={"Content-Type": "application/json"})
             with urllib.request.urlopen(req, timeout=120) as r:

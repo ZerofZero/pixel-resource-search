@@ -1,7 +1,7 @@
 """독립 평가 (12/20 10:50): 설정 동결 후, 다른 AI가 결과를 보지 않고 만든 새 검색어 20개(원본: 별도 작성 파일)
 → eval/queries_independent.csv (경로를 인덱스 형식으로 바꾼 것, 정답 있는 18개 + 정답 없는 2개)
 
-조건(외부 검토 제안대로 3개만): N 파일명만 / D 번역→so400m / I 최종(번역+확장+배경 감점+파일명 가산점)
+조건(3개): N 파일명만 / D 번역→so400m / I 최종(번역+확장+배경 감점+파일명 가산점)
 1) 다른 AI가 적은 정답 후보로 Hit@1, Hit@5
 2) 정답 후보가 빠졌을 수 있으므로 세 조건의 상위 5개를 모아(풀링) 사람이 정답 기준으로 판정할 그림 생성
 
@@ -64,7 +64,7 @@ def main():
     if a.judge:
         pool = json.loads((OUT / "pool.json").read_text(encoding="utf-8"))
         jd = json.loads((PROJECT / "eval" / "indep_judgments.json").read_text(encoding="utf-8"))
-        # (11:10 외부 검토 지적) 최종 보고용은 '사람이 correct로 확정한 그림만' 정답. 최초 정답 후보는 무시, unsure는 정답 아님, 분모 18 고정
+        # 최종 보고용은 '사람이 correct로 확정한 그림만' 정답. 최초 정답 후보는 무시, unsure는 정답 아님, 분모 18 고정
         human = {q: [p for p, n in pool[q]["numbers"].items() if n in v] for q, v in jd["correct"].items()}
         print("[참고: 다른 AI 정답 후보만]"); scores(rows, pool)
         print("[최종: 사람 판정 correct만, 분모 고정]"); scores(rows, pool, human, human_only=True)

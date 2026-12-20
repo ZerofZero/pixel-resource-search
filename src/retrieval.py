@@ -58,7 +58,7 @@ BG_PENALTY = 0.03
 # 크게 주면 'life-box(체력바)'처럼 이름만 맞는 그림이 숫자 이름의 진짜 상자 그림을 밀어내므로 작게 둠
 NAME_BONUS = 0.03
 # J(12/20 08:30): 0.03은 axe.png·hammer.png처럼 이름은 맞는데 그림 점수가 낮은 정답을 못 끌어올림(이름O 80.8 < 이름만 88.5)
-# → 지우가 처음 말한 '단계 정렬'(이름 맞는 것 전부 먼저, 그 안은 그림 점수 순)을 두 번째 후보로 시험. 1.0 = 사실상 단계 정렬
+# → 경로 일치 결과를 우선 배치하는 비교 조건(이름 맞는 것 전부 먼저, 그 안은 그림 점수 순)을 두 번째 후보로 시험. 1.0 = 사실상 단계 정렬
 NAME_TIER = 1.0
 NAME_STOP = {"pixel", "art", "of", "the", "a", "an", "and", "sprite", "icon", "symbol", "png"}
 COLOR_WEIGHT = 0.03  # 색 비율(0~1) × 이 값만큼 점수에 더함. CLIP 점수 차이(보통 0.01~0.05)와 비슷한 크기로 미리 정함
@@ -71,7 +71,7 @@ def expand(queries: list[str]) -> list[list[str]]:
         if q not in cache:
             body = json.dumps({"model": MODEL, "prompt": PROMPT.format(q=q), "stream": False,
                                "keep_alive": "30m",
-                               # (10:40 속도) 첫 줄만 쓰므로 줄바꿈에서 멈추고 길이 제한. 결과(첫 줄)는 같음
+                               # 속도: 첫 줄만 쓰므로 줄바꿈에서 멈추고 길이 제한. 결과(첫 줄)는 같음
                                "options": {"temperature": 0, "num_predict": 32, "stop": ["\n"]}}).encode()
             req = urllib.request.Request(URL, data=body, headers={"Content-Type": "application/json"})
             with urllib.request.urlopen(req, timeout=120) as r:
@@ -206,7 +206,7 @@ def search_plus(index, enc, query_ko: str, k: int = 5, group: bool = True, expan
                 shape_mix: bool = False):
     """한국어 검색어 → (결과 목록, 사용한 영어 이름들, 감지한 색)
 
-    shape_first(12/20, 지우 아이디어): 색은 팔레트 스왑으로 바꿀 수 있으니, 검색어에서 색 단어를 빼고
+    shape_first(색 단어를 제외한 모양 중심 검색 실험): 색은 팔레트 스왑으로 바꿀 수 있으니, 검색어에서 색 단어를 빼고
     모양만으로 찾는다. 감지한 색은 돌려줘서 앱이 스왑 목표 색으로 씀.
     """
     from translate import translate

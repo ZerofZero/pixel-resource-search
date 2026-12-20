@@ -32,7 +32,7 @@ def resolve(rel: str) -> Path:
 EXCLUDE_WORDS = ("preview", "font", "example", "mockup", "logo", "music-art-cover", "color-palette")  # 팩 소개·폰트·사용 예시 그림: 리소스가 아님 (12/20 정리)
 
 
-# 이름에 example/preview가 있어도 실제 리소스인 그림 (12/20 지우 확인: 캐릭터·로봇·체력바·카드·인벤토리 칸)
+# 이름에 example/preview가 있어도 실제 리소스인 그림 (직접 확인: 캐릭터·로봇·체력바·카드·인벤토리 칸)
 KEEP_ANYWAY = {
     "보류/top-down-shooter/characters/example.png",
     "보류/top-down-shooter/characters/robot/example.png",

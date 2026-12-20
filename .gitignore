@@ -6,4 +6,6 @@ results/swap/
 results/app_saved/
 results/_check/
 *.zip
+.env
+.env.*
 .DS_Store
